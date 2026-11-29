@@ -923,7 +923,7 @@
     "description": "Compensation: $900-1200 . Technical Support Specialist в Studiocode – Djinni Помилка Відкрити в застосунку Djinni Ми шукаємо Technical Support Specialist , який відповідатиме за стабільну роботу наших сайтів, доменів, базових серверних процесів та внутрішніх технічних автоматизацій. Ти будеш працювати на стику технічної підтримки, WordPress, доменів, серверів та операційних процесів . У роботі буде багато різнопланових задач, тому нам важлива людина, яка вміє самостійно розібратися в проблемі, уважно працює з деталями та не боїться технічних процесів. Що потрібно буде робити 🌐 Домени та сайти Робота приблизно з 40 доменами на тиждень . Реєстрація та налаштування доменів. Налаштування DNS-записів: A, CNAME, MX, TXT . Робота з панелями реєстраторів та Cloudflare . Деплой сайтів на домени та контроль результату автоматичної розкатки. Діагностика доменів, які не запустилися або перестали працювати. Пошук причин проблем: DNS, SSL, конфігурація веб-сервера, сам сервіс, блокування з боку реєстратора тощо. Відновлення роботи доменів за готовими інструкціями. За необхідності — перенесення сайту на новий домен. Випуск та продовження SSL / Let's Encrypt . Контроль строків продовження та оплати доменів. Ведення актуального реєстру: домен → сайт → сервер → дата оплати → вартість . 🖥️ Сервери та технічна діагностика Базова робота із серверами через SSH або панель керування . Перевірка системних логів. Робота з логами Nginx та PHP-FPM . Перевірка дискового простору та використання пам'яті. Перезапуск сервісів Первинна діагностика помилок 502 / 504 та недоступності сайтів. Виявлення причини падіння сервісу та відновлення роботи за інструкцією. Ескалація проблем розробнику, якщо необхідні зміни в коді. ⚙️ Робота з автоматизаціями Запуск автоматичної розкатки доменів. Контроль того, що автоматизація відпрацювала коректно. Розбір доменів, які не були успішно розгорнуті. Запуск готових Bash/Python-скриптів. Аналіз результату виконання скрипта та визначення місця помилки. Повторний запуск автоматизації за інструкцією. Ескалація проблем, якщо для вирішення потрібні зміни в коді. 💰 Облік Щотижневий розрахунок собівартості хостів і доменів. Складання кошторису на поповнення картки під реєстрації на наступний тиждень і подання його керівнику на затвердження. Контроль коректності роботи внутрішньої автоматизації внесення платежів у Finmap: звірка з фактичними списаннями в платіжних сервісах, виявлення пропущених, дубльованих і некоректно рознесених транзакцій, діагностика збоїв скрипта. 🛠️ Технічна та користувацька підтримка Перша лінія підтримки L1/L2 для внутрішньої команди. Прийом та первинний розбір технічних звернень. Ведення всіх звернень у тікет-системі. Вирішення типових технічних питань за інструкціями. Правки на сайтах WordPress: контент; налаштування; плагіни; теми; доступи; оновлення; відновлення після невдалих оновлень. Щоденна робота з CRM: контроль заявок; актуалізація статусів; перевірка коректності інтеграцій. 🚨 Інциденти та документація Первинне реагування на недоступність сайту, помилки 502/504 та падіння сервісів. Самостійне усунення типових інцидентів за готовими інструкціями. Оперативне інформування команди про статус проблеми. Підготовка bug reports для розробників із необхідною технічною інформацією: логи, конфігурації, кроки відтворення. Підтримка актуальних runbook та інструкцій для повторюваних процесів. Фіксація нових типових проблем та рішень для подальшої автоматизації й оптимізації. Що важливо для цієї позиції WordPress Впевнена робота з WordPress. Плагіни, теми, оновлення, налаштування та доступи. Розуміння, як локалізувати причину помилки без необхідності писати PHP. Буде плюсом знання WP-CLI . Домени, DNS та SSL Практичний досвід роботи з великою кількістю доменів. Розуміння принципів роботи A / CNAME / MX / TXT . Досвід роботи з панелями реєстраторів. Cloudflare . SSL / Let's Encrypt . Розуміння повного циклу роботи з доменом: реєстрація → DNS → деплой → SSL → запуск → продовження . Linux та сервери Базові знання Ubun",
     "region": "Україна",
     "first_seen": "2026-09-09T02:34:37.516745+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/152811-support-engineer-emea-weekends": {
     "title": "Support Engineer (EMEA - Weekends)",
@@ -933,7 +933,7 @@
     "location": "EMEA",
     "posted_at": "2026-09-08T17:26:02+00:00",
     "first_seen": "2026-09-09T02:34:37.516745+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.lever.co/jobgether/345bae2e-87e6-4b30-ae6a-980241f5db81": {
     "title": "Application Integration Developer",
@@ -1020,7 +1020,7 @@
     "location": "London Office",
     "posted_at": "2026-09-08T22:42:56.267000+00:00",
     "first_seen": "2026-09-09T02:34:37.516745+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.dou.ua/companies/oxtech/vacancies/371452/": {
     "title": "Technical support engineer (night)",
@@ -1029,7 +1029,7 @@
     "description": "Compensation: $900–1300, . Technical support engineer (night) в OxTech, $900–1300, віддалено | DOU Join us for a new WAWTech Live workshop with Ivan Lapa, Senior UI Engineer at Netflix 📅 September 10, 19:00 EEST × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію OxTech Всі вакансії компанії OxTech offers a wide range of cutting edge products and flexible gaming solutions. We are focused on optimizing the performance of our partner gaming operators through automation and best-of-breed management tools. Всі вакансії / Support / віддалено 31 серпня 2026 Technical support engineer (night) віддалено $900–1300 *Please indicate your salary expectations. We are currently seeking a qualified and experienced Technical support engineer to join our team. Preferred skills: Working experience in gambling support/tech support teams; Working experience with RMG projects. Must have skills: Strong user of Jira Software/Jira service management/Any desk/ Google workspace, etc. Upper-Intermediate level of spoken and written English; Strong verbal and corporate communication skills; Understanding of the software lifecycle; Ability to learn quickly and work as a part of a team; A challenging and inquiring mind; Attention to detail and tenacity; Quick logical thinking; Sociability, communicability; Responsibilities: Monitoring of high-priority services, Testing: performance and the new functionality used; Diagnostics and solution of user problems when working with the software used; Prioritizing user requests; Providing individual solutions for customers based on their business needs. Working hours from 21:00 to 9:00 (2/2) Ready to offer: Social benefits, paid vacations, sick-leaves Career possibilities with growing team. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії Customer Support Representative в Helpware , від $800 , віддалено Technical Support Specialist (IT) в UniTalk , $600–1200 , Київ Founders Associate | Talent Acquisition в Occam Industries , $1500–3000 , Київ Strong Middle Ops в ПУМБ , $2000–2200 , віддалено Recovery manager в Galaktica , Київ, Львів, Одеса, Ларнака (Кіпр), віддалено UAV Support Engineer | Інженер технічної підтримки в Warbirds , Київ Junior Support Manager в UniTalk , $700–900 , Київ Customer Support Specialist в HealthJoy , $900–1050 , віддалено Всі Support вакансії Схожі вакансії Customer Success Lead в Hurma System , віддалено Customer Support Lead в OBRIO , Київ, Львів, Варшава (Польща), віддалено Fortinet Engineer / Network Security Engineer (Part-time) в IT SmartFlex , віддалено Head of Service Desk в Atlaslive , віддалено Senior Support Engineer в Quod Financial , до $3000 , віддалено Junior IT Helpdesk Specialist в Avenga , Львів, Івано-Франківськ, Полтава, віддалено Support Agent (AI & Automation) в Headway Inc , Київ, за кордоном, віддалено Application Support Engineer (FinTech / Payment Systems) в City24 , Київ, віддалено Всі схожі вакансії Скористайтесь акаунтом × Google LinkedIn GitHub Facebook Увійти за поштою . Вхід Реєстрація Відновлення пароля Пошта Пароль Неправильний пароль Увійти Реєстрацію по email закрито Пошта Скинути пароль Ви неправильно вказали свою пошту Або скористайтесь акаунтом . Для того, щоб зробити ваш профіль повноцінним, вкажіть вашу пошту. Ми відправимо вам лист з посиланням для підтвердження. Пошта Зберегти Ви неправильно вказали свою пошту я згоден(-на) з умовами використання сайту і політикою конфіденційності .",
     "region": "Україна",
     "first_seen": "2026-09-09T08:34:25.499324+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://djinni.co/jobs/841969-middle-senior-system-analyst-integration-data/": {
     "title": "Middle Senior System Analyst Integration Data",
@@ -1365,7 +1365,7 @@
     "description": "Digital Account Manager в Universal Parallel – Djinni Помилка Відкрити в застосунку Djinni As a Digital Growth Account Manager , you will own the relationship with newly acquired clients, ensuring a seamless onboarding experience, successful campaign launches, outstanding communication, and long-term account growth. This role combines strategic consulting, client success, operational excellence, and business development. The ideal candidate enjoys building relationships, loves structured processes, communicates proactively, and can confidently coordinate multiple stakeholders without losing attention to detail. What You’ll Do Client Success & Relationship Management Become the primary point of contact throughout the client lifecycle Lead onboarding and campaign kickoff meetings Build trusted long-term client relationships through proactive communication Ensure every client always knows the current project status Maintain high client satisfaction Campaign Launch & Delivery Coordinate media planning and campaign setup Ensure campaigns launch on time and according to agreed KPIs Coordinate reporting schedules and campaign documentation Strategic Growth Identify opportunities for upselling and expanding services Develop long-term account growth strategies Reporting & Analytics Prepare weekly and monthly client reports Present campaign performance and business insights Track account health and delivery KPIs What We’re Looking For: 3+ years of Digital Account Management experience Agency experience is highly preferred Experience managing multiple client accounts simultaneously Experience with international clients Middle East market experience is a strong advantage Technical Skills Strong understanding of: Google Ads,Meta Ads Familiarity with digital media planning Soft Skills We’re looking for someone who is: Highly organized and detail-oriented Proactive rather than reactive Excellent at stakeholder management Confident communicating with senior client representatives Able to simplify complex information Process-driven and systematic Comfortable making decisions and taking ownership Language Requirements English — Upper-Intermediate (B2+) or higher Why Join Universal Parallel? Remote-first culture: Work from anywhere while collaborating with an international team. Warsaw Office: Prefer an office environment? You’re welcome to work from our Warsaw office. Career Growth: Work directly with experienced Digital leaders and gain exposure to international brands. Real Ownership: You’ll influence not only client success but also how our agency operates and scales. Вимоги до володіння мовами Англійська B2 – Вище середнього Опубліковано 7 серпня · Оновлено 16 вересня 195 переглядів · 65 відгуків Активність рекрутера: Середня Відповідали 4 хвилини тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . від\n        2 років досвіду Також розглядаємо з досвідом 1 рік Тільки віддалено Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Account Manager Зайнятість: Fulltime Домен: Advertising / Marketing Агенція Є тестове завдання Активність рекрутера: Середня Відповідали 4 хвилини тому 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-09-16T09:01:28.345660+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.dou.ua/companies/uvik-software/vacancies/373529/": {
     "title": "Technical Support Engineer (Weekdays)",
@@ -1753,7 +1753,7 @@
     "location": "Bulgaria,  Italy",
     "posted_at": "2026-09-19T12:43:59+00:00",
     "first_seen": "2026-09-20T02:52:03.139413+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.dou.ua/companies/buketexpress/vacancies/373921/": {
     "title": "AI Integration Specialist / LLM Engineer (Gemini, Месенджери, 3CX / SIP)",
@@ -1820,7 +1820,7 @@
     "description": "Data Integration Specialist в ORIL, Львів, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію ORIL Всі вакансії компанії ORIL is a custom software development company dedicated to simplifying digital transformation. Our expertise lies in devising advanced tech solutions that enhance business processes and drive growth. We’re committed to delivering impactful results that positively shape the businesses we work with. Всі вакансії / Data Engineer / Львів 22 вересня 2026 Data Integration Specialist Львів, віддалено ORIL is looking for a Data Integration Specialist to lead and manage the data integration architecture of our AI-driven facilities management platform. The ideal candidate will possess strong expertise in optimizing data pipelines, resolving intricate integration issues, and ensuring uncompromising data quality. About the project A platform shaping the future of facilities management by connecting buildings, occupants, service providers, and operatives. It streamlines soft FM services so property managers and service providers can plan, source, and manage their portfolios more efficiently and at lower cost, delivering real-time transparency across every site. The ecosystem spans FM service workflows, IoT-connected building sensors, third-party FM platforms, mobile and web clients, and event-driven microservices. What will you do? Design, build, and maintain scalable data pipelines and integrations across internal microservices, third-party FM platforms, IoT sensors, and external APIs. Design and implement ETL/ELT pipelines on Azure Databricks, building on Delta Lake and Lakehouse architecture to ingest, model, transform, and serve structured and semi-structured data. Define and own the data modelling layer — schemas and domain models that keep data structured and validated before ingestion, avoiding raw data sprawl. Work with event-driven architectures (message queues, pub/sub, event streams) to enable real-time data propagation and workflow automation. Define and enforce data mapping, transformation rules, and validation standards across all data flows. Collaborate with backend engineers, product managers, and data stakeholders to translate integration requirements into robust solutions. Monitor integration health, set up alerting, and diagnose pipeline failures to maintain high availability and data fidelity. Document integration patterns, data contracts, and API specifications for the wider engineering team. Contribute to platform-wide data quality, observability, and reliability standards. What are we looking for? 4+ years of professional experience in a data integration, data engineering, or backend integration role. Hands-on experience with Azure Databricks for data engineering, pipeline orchestration, and large-scale transformations. Strong proficiency in Python for data engineering, pipeline development, and transformation logic. Strong understanding of data modelling, schema design, and data transformation patterns. Experience with relational and/or NoSQL databases (PostgreSQL, Cosmos DB, or similar). Understanding of distributed systems, microservices architectures, and cloud-native environments. High attention to detail and a strong sense of ownership over data quality and integration reliability. Comfort working across engineering, product, and business teams. English: Upper-Intermediate+ Nice to have: Experience with Azure Service Bus or similar event-driven messaging platforms (pub/sub, message queues, async workflows). Exposure to real-time streaming data and sensor telemetry workflows. Knowledge of data governance, lineage tracking, or observability tooling. We offer: Competitive compensation; Accounting support services; Flexibility to work from anywhere (fully remotely or in our office in Lviv); Comprehensive day-off policy, including public holidays and special even",
     "region": "Україна",
     "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/153898-technical-support-specialist-hospitality-german-speaking-all-genders": {
     "title": "Technical Support Specialist (Hospitality) German speaking- all genders",
@@ -1917,7 +1917,7 @@
     "description": "Compensation: $1500–3000 . IT Support Engineer L2/L3 (BPMS system) в Kyivstar.Tech, Київ, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Kyivstar.Tech Всі вакансії компанії Kyivstar.Tech — нова IT-компанія, резидент Дія City. Компанію створено в січні 2023. Всі вакансії / Support / Київ 23 вересня 2026 IT Support Engineer L2/L3 (BPMS system) Київ, віддалено Команда Київстар.Тех у пошуку нового колеги або коліжанки на роль IT Support Engineer L2/L3 (BPMS system). Ця роль дозволить тобі розвиватися в DevOps-культурі, задіювати та вдосконалювати навички кодування, автоматизації та адміністрування сучасних ІТ-рішень. Про нас Kyivstar.Tech — українська гібридна ІТ-компанія, резидент Дія.City. Ми є дочірньою компанією Київстар, одного з найбільших українських операторів зв’язку. Наша місія — змінювати життя в Україні та у світі, створюючи технологічні рішення і продукти, що реалізують потенціал компаній і потреби користувачів. Понад 700 спеціалістів KS.Tech щодня працюють у різних сферах: мобільні та вебрішення, а також проєктування, розробка, підтримка та технічне обслуговування високопродуктивних систем і сервісів. Ми віримо в інновації, що дійсно приносять якісні зміни, та постійно кидаємо виклик традиційним підходам і рішенням. Кожен з нас є адептом підприємницької культури, яка дозволяє ніколи не зупинятися, розвиватися і створювати нове. Що ти будеш робити Займатись технічною підтримкою системи BPMS (Business Process Management System) Виконувати адміністративні роботи в системі (усунення помилок, інцидентів, відновлення роботи системи, виконання заявок користувачів) Конфігурувати систему BPMS Створювати оперативні звіти з БД (СУБД MS SQL) Розробляти макрокоманди необхідні для автоматизації процесів в системі Налаштовувати метрики моніторингу, контролювати виконання резервування системи Встановлювати та тестувати нові патчі для системи Взаємодіяти з розробниками системи, контролювати виконання поставлених завдань розробникам системи Брати участь в проєктах з розвитку системи Яка кваліфікація та досвід необхідні Не менше 3 років в галузі IT Знання принципів функціонування автоматизованих систем управління підприємством Просунуті навички роботи з Linux OS (написання bash скриптів) Навички роботи з Docker Навички володіння PL/SQL (написання скриптів, процедур) Навички конфігурування системи BPMS (як перевага) Що ми пропонуємо Офіс або ремоут — вирішувати тобі Ремоут онбординг Перформанс бонуси для всіх (річні чи квартальні — залежить від ролі) Навчаємо працівників: є безліч внутрішніх ресурсів і програм від партнерів, власна бібліотека Страхування здоров’я і життя для працівників Wellbeing-програма та корпоративний психолог Компенсація витрат на мобільний зв’язок Київстар Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії UAV Support Engineer | Інженер технічної підтримки в Warbirds , Київ Founders Associate | Talent Acquisition в Occam Industries , $1500–3000 , Київ Customer Support Representative в Helpware , від $800 , віддалено Director of support services в Nova Digital , Київ Junior Technical Support Manager в UniTalk , $600–900 , Київ Customer Support Specialist в HealthJoy , $900–1050 , віддалено Всі Support вакансії Схожі вакансії L3 Support Engineer в Glorium Technologies , Київ, Краків (Польща), Пафос (Кіпр), віддалено Customer Support Lead в OBRIO , Київ, Львів, Варшава (Польща), віддалено Керівник відділу сервісу та технічної підтримки в NETRONIC , Київ Middle Support Engineer (ERP systems) в Kyivstar.Tech , Київ, віддалено Customer Success Manager | EN в Forward® , $1000–1500 , Kalynivka, Київ, віддалено Customer / Technical Support Specialist в Corefy , Київ Керівник служби технічної підтримки (Head of Technical Support) в ІнфоПлюс , Київ Applications Administrator в Quipu , $1200 , Київ, віддалено Всі схожі вакансії Скористайтесь акаун",
     "region": "Україна",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/149574-linux-platform-integration-ubuntu-systems-senior-engineer": {
     "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
@@ -1927,7 +1927,7 @@
     "location": "Anywhere",
     "posted_at": "2026-09-23T04:00:33+00:00",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://job-boards.greenhouse.io/algolia/jobs/6206200004": {
     "title": "Account Manager - Dutch speaking ",
@@ -1937,7 +1937,7 @@
     "location": "Remote - Netherlands",
     "posted_at": "2026-09-23T08:56:53+00:00",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.lever.co/jobgether/0683ab18-b735-4012-b7b7-4e48ef165a16": {
     "title": "Senior Accountant - Technical Accounting",
@@ -2968,7 +2968,7 @@
     "description": "Technical Support Consultant (German) в 3Shape Ukraine, віддалено | DOU ШІ в дронах уже не майбутнє. Розберемо, що реально працює сьогодні → × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію 3Shape Ukraine Всі вакансії компанії 3Shape develops 3D scanners and software solutions that enable dental and hearing professionals to treat more people, more effectively. Our products are market leading innovative solutions that make a real difference in the lives of both patients and dental professionals around the world. Всі вакансії / Support / віддалено 29 вересня 2026 Technical Support Consultant (German) віддалено We’re looking for a Customer Support Consultant to join our dynamic, multicultural team — someone who shares our passion for solving problems and building strong relationships with our reselling partners and end-users worldwide. Areas of responsibility: Provide excellent, efficient technical support on 3Shape hardware (3D scanners) and software — via online sessions, phone, email, and occasional on-site events Manage support cases: gather all relevant information from customers according to company procedures, and record it in the company’s CRM Collaborate with other departments and escalate customer feedback as needed To succeed in this role, you should have: A customer-oriented approach Strong communication skills — the ability to ask the right questions and truly listen Strong verbal and written German (B2 level and higher) Upper-Intermediate English or higher (used for internal communication) Problem-solving and logical thinking skills A results-driven, stress-resistant mindset A genuine drive for self-development and continuous learning Analytical, multitasking, and empathetic skills Being the part of us means: Meaningful work that helps to change the future of dentistry Work in a unique professional, friendly and supportive environment Constant professional growth and development A healthy work-life balance Comprehensive benefits incl. 24 working days of annual vacation; medical insurance; paid sick leaves and child sick leaves; maternity and paternity leaves etc Occasional business trips to Western Europe Opportunity to become a part of the success that 3Shape has created over the past 25 years. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії Customer Support Representative в Helpware , від $800 , віддалено Customer Support Team Lead в Growe , віддалено Всі Support вакансії Схожі вакансії Junior Customer Support Consultant (German) в 3Shape , віддалено Customer Support Agent (GDS/Ticketing Experience Required) в DRCT , віддалено L1/L2 Support Specialist в TrueLabel , Лісабон (Португалія), віддалено IT Support Engineer в Kyivstar.Tech , Київ, віддалено FL Support Team Lead в SEOBROTHERS , за кордоном, віддалено Middle Technical Support Specialist (Rotating shift schedule, including weekends. Shifts are from 4 p.m.—1 a.m. and 1 a.m.—9 a.m) в Agiliway , Львів, Чернівці, віддалено Junior Technical Support Engineer в ICONIC21 , віддалено Customer Support Agent в Kolo Wallet , віддалено Всі схожі вакансії Скористайтесь акаунтом × Google LinkedIn GitHub Facebook Увійти за поштою . Вхід Реєстрація Відновлення пароля Пошта Пароль Неправильний пароль Увійти Реєстрацію по email закрито Пошта Скинути пароль Ви неправильно вказали свою пошту Або скористайтесь акаунтом . я згоден(-на) з умовами використання сайту і політикою конфіденційності .",
     "region": "Україна",
     "first_seen": "2026-09-30T03:29:45.573132+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.lever.co/jobgether/4edba0de-1d93-406b-bcf3-544ae21e47dc": {
     "title": "Account Manager (Email Marketing)",
@@ -3883,7 +3883,7 @@
     "location": "Remote",
     "posted_at": "2026-10-13T17:40:46+00:00",
     "first_seen": "2026-10-14T03:05:35.888130+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/155208-account-manager-dutch-speaking": {
     "title": "Account Manager - Dutch speaking",
@@ -3893,7 +3893,7 @@
     "location": "France",
     "posted_at": "2026-10-13T11:55:00+00:00",
     "first_seen": "2026-10-14T03:05:35.888130+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://djinni.co/jobs/840924-account-manager-facebook-traffic/": {
     "title": "Account Manager Facebook Traffic",
@@ -4706,7 +4706,7 @@
     "location": "Europe / Poland ",
     "posted_at": "2026-10-07T16:19:13.024000+00:00",
     "first_seen": "2026-10-20T02:59:23.220929+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/151014-associate-linux-support-engineer": {
     "title": "Associate Linux Support Engineer",
@@ -4716,7 +4716,7 @@
     "location": "Anywhere",
     "posted_at": "2026-10-20T03:25:16+00:00",
     "first_seen": "2026-10-20T09:05:07.626306+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.lever.co/jobgether/0ae22137-b5b6-44f1-a9d7-4ad9ff11c08f": {
     "title": "Channel Account Manager",
@@ -5034,7 +5034,7 @@
     "location": "Czechia",
     "posted_at": "2026-10-23T00:00:00+00:00",
     "first_seen": "2026-10-24T02:53:04.304553+00:00",
-    "link_checked_at": "2026-11-26T06:20:56.211188+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://apply.workable.com/j/8DC2107C28": {
     "title": "Enterprise Account Manager (Strategic Renewals) - Poland",
@@ -5459,7 +5459,7 @@
     "location": "Berlin",
     "posted_at": "2026-10-27T14:31:07+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/7820446003": {
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -5469,7 +5469,7 @@
     "location": "Remote Spain",
     "posted_at": "2026-10-27T13:54:20+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/7820448003": {
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -5479,7 +5479,7 @@
     "location": "Remote Poland",
     "posted_at": "2026-10-27T13:54:32+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/8006331003": {
     "title": "Software Engineer II, Backend (Card Integrations and Payments Experience)",
@@ -5489,7 +5489,7 @@
     "location": "Remote Poland",
     "posted_at": "2026-10-27T13:55:22+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/8006329003": {
     "title": "Software Engineer II, Backend (Card Integrations and Payments Experience) ",
@@ -5499,7 +5499,7 @@
     "location": "Remote Spain",
     "posted_at": "2026-10-27T13:55:39+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.lever.co/jobgether/02ff2f12-013b-43e7-8e40-84e3edfb0852": {
     "title": "E-Mail Marketing (Klaviyo) / CRM Account Manager",
@@ -6237,7 +6237,7 @@
     "description": "Compensation: $900–1000 . Product Operations Specialist\\Tech support engineer в StartupSoft, віддалено | DOU Хочеш безплатний квиток на WAWTech? Шукай гарбузи на сайті та вигравай🎃 ⮕ Розпочати пошуки × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію StartupSoft Всі вакансії компанії StartupSoft connects top Ukrainian engineers with world-class startups from Silicon Valley and EU Our developers work directly on the product as an integral part of the startup team. We strive to replicate the in-house experience with a remote team. Всі вакансії / Support / віддалено 30 жовтня 2026 Product Operations Specialist\\Tech support engineer віддалено WE ARE StartupSoft is a team of tech experts turning ideas into products people use. PROJECT DESCRIPTION A dynamic wellness tech venture offering innovative tools to support proactive health management. Its primary product is a smart scale equipped with cutting-edge BIA technology, delivering precise data on key body metrics such as fat percentage, lean mass, and hydration. By merging advanced engineering with a seamless digital experience, it empowers users to make informed decisions about their health. STAGE live product TEAM 70+ specialists overall Requirements: You have experience in a technical support, QA, or product operations role where you were regularly required to investigate software behavior and distinguish symptoms from root causes. You are comfortable working in a mobile or web application environment and can navigate logs, device states, and account configurations without hand-holding. You are organized and thorough in documentation — a bug report you write should require no follow-up questions from an engineer before work begins. You communicate precisely. When you escalate something to engineering, it is because you have done everything within your scope to characterize and reproduce the issue. When you close out an escalation as not a bug, you have a clear, documented rationale that you can defend to the CS team and, if needed, to the customer. You are comfortable interfacing with multiple teams simultaneously and can hold context across engineering, QA, product, and customer-facing conversations without losing thread. Experience with mobile app platforms (iOS and Android), Firebase, or health and wellness applications is a plus. Familiarity with Agile/Scrum environments and ticketing tools such as Jira, Linear, or similar is expected. Responsibilities: Receive escalated issues from the Customer Support team that have passed first-line triage. Determine whether each issue is a defect, a misunderstanding of intended functionality, a known limitation, or an environment-specific issue. Document findings clearly, and for confirmed defects, produce complete, reproducible bug reports for engineering. Reproduce issues locally using the same platform, device, account state, or data conditions as the affected user whenever possible. Identify the minimum conditions necessary to recreate a problem before declaring it unreproducible. Collaborate closely with the QA team to ensure confirmed bugs are properly documented and patterns from escalations inform test coverage gaps. Work with Product to ensure engineering tickets accurately reflect intended behavior and resolve ambiguous cases before escalation. Attend relevant engineering syncs to stay current on shipped changes, known issues, and upcoming releases affecting support volume. Directly communicate with customers when escalations require complex data investigation, multi-step analysis, or technical explanations, representing the company credibly. What we offer: 18 business days of paid vacation per year. 10 paid sick days Accounting support and legal consultations. Budget for medical insurance\\sports\\education. Internal English lessons. Professional technical equipment (laptops, monitors etc). Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії H",
     "region": "Україна",
     "first_seen": "2026-10-30T10:42:25.688407+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/152053-support-engineer-emea": {
     "title": "Support Engineer (EMEA)",
@@ -6247,7 +6247,7 @@
     "location": "EMEA",
     "posted_at": "2026-10-30T03:20:10+00:00",
     "first_seen": "2026-10-30T10:42:25.688407+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://djinni.co/jobs/856073-middle-support-engineer/": {
     "title": "Middle Support Engineer",
@@ -6337,7 +6337,7 @@
     "location": "Remote, AMER",
     "posted_at": "2025-01-15T16:41:31.938000+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.ashbyhq.com/supabase/dcf09dfe-55bc-44ba-b5db-1a2de7f33216": {
     "title": "Support Engineer (AMER - Weekends)",
@@ -6347,7 +6347,7 @@
     "location": "Remote, AMER",
     "posted_at": "2026-07-31T22:08:18.588000+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.ashbyhq.com/supabase/f18b1173-51c3-4ff6-bcda-89f8111931f4": {
     "title": "Database Support Engineer (AMER)",
@@ -6357,7 +6357,7 @@
     "location": "Remote, AMER",
     "posted_at": "2025-12-17T21:42:14.767000+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.ashbyhq.com/replit/2b5f50b9-0c83-46de-b795-aa71a50f85ae": {
     "title": "Mid-Market Account Manager",
@@ -6378,7 +6378,7 @@
     "location": "Czechia",
     "posted_at": "2026-07-06T00:00:00+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://apply.workable.com/j/AC84E58B70": {
     "title": "Account Manager (Poland)",
@@ -6388,7 +6388,7 @@
     "location": "Poland",
     "posted_at": "2026-07-06T00:00:00+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://apply.workable.com/j/5620F6A090": {
     "title": "Account Manager (Romania)",
@@ -6398,7 +6398,7 @@
     "location": "Romania",
     "posted_at": "2026-07-06T00:00:00+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://himalayas.app/companies/frends/jobs/senior-integration-developer-55-69k?utm_source=api": {
     "title": "Senior Integration Developer | 55-69K 🇫🇮",
@@ -6408,7 +6408,7 @@
     "location": "Finland",
     "posted_at": "2026-11-03T11:57:04+00:00",
     "first_seen": "2026-11-03T13:29:01.810136+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/aim/remote-dealer-account-manager-165208": {
     "title": "Dealer Account Manager",
@@ -6675,7 +6675,7 @@
     "description": "Compensation: $900–1000 . Technical Support Engineer — night shifts в Playson, за кордоном, віддалено | DOU 300 ₴ 1 ШАНС Ваш квиток до MacBook Pro M5 — це\n    кожні 300 грн донату на НРК для «Азову» Донатити → × Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Playson Всі вакансії компанії 🤘Playson is a B2B game provider with 12+ years of experience on the market.  Since 2012, we have ambitiously developed worldwide recognition in the industry. Nowadays, our main focus is on regulated European markets, and we operate in 27+ different jurisdictions. Всі вакансії / Support / за кордоном 4 листопада 2026 GameDev Technical Support Engineer — night shifts за кордоном, віддалено Due to dynamic growth, we are excited to invite a Technical Support Engineer for night shifts with a relevant background to apply for the role in our Integration Department. Technical Support Engineers at Playson are responsible for a full customer support for our current partner’s integrations. To succeed in the advertised role, you have: ready for night shifts only Familiarity with monitoring tools (e.g., Elastic, Dynatrace, Grafana) A proactive, client-focused attitude and strong work ethic Strong problem-solving and troubleshooting skills Effective communication skills, both written and verbal At least Upper-Intermediate English (written and spoken) Eagerness to learn quickly and grow technically Working knowledge of XML and JSON Basic experience with Git and version control workflows Understanding of API protocols (e.g., REST) Awareness of the software development lifecycle (SDLC) Would be beneficial to know: Familiarity with the iGaming industry Hands-on software development experience with Java, C#, Node.js, or TypeScript Experience with cloud infrastructure (AWS, Azure, or GCP) and Kubernetes Experience using Jira and the Atlassian stack Basic understanding of QA processes and test environments Previous experience in a technical support, DevOps, or site reliability role Practical experience with monitoring systems Exposure to Agile frameworks (Scrum or Kanban) and basic project management skills The importance of the role is in: Understand and analyse issues, be able to find appropriate solutions Integration protocol testing Second-level customer support Delivering excellent customer service with 5 shifts a week What you get in return: Competitive Salary: We offer a competitive salary in EUR, subject to annual performance reviews Quarterly Bonuses: Benefit from a transparent and systematic quarterly bonus system Flexible Schedule: We offer a flexible work schedule to accommodate your needs Remote Work Option: Choose to work remotely, providing greater flexibility and comfort Medical Insurance: Receive comprehensive medical insurance for both you and a significant other Financial Support for Life Events: We provide financial support during special life events Unlimited Paid Vacation: Enjoy unlimited paid vacation leave Unlimited Paid Sick Leave: Take unlimited paid sick leave whenever necessary Professional Development: Get reimbursement for professional courses for your development The recruitment process looks like this: 1. HR interview (30 min) 2. Technical interview (60 min) 3. Final Interview (60 min) Looking forward to welcoming you to the iGaming world! Ambitious goals require a quick ability to manoeuvre through changes in the world. Playson is all about that. 🚀 Join us today! By submitting your application, you acknowledge that your personal data will be processed in accordance with our Privacy Policy . Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії Technical support specialist в IBWT , $900–1000 , Київ Customer Support Specialist в Reintech , Львів Technical Support Engineer — night shifts в Playson , за кордоном, віддалено Customer Care Expert — German в WiX , Київ Head of Customer Experience в Міністерство оборони України , Київ Інженер техпідтримки L2 в Warbirds , Ки",
     "region": "Україна",
     "first_seen": "2026-11-06T13:37:04.050331+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.ashbyhq.com/elevenlabs/c4f86796-2d73-4f0a-b44a-92372c80e25f": {
     "title": "IT Support Engineer",
@@ -6685,7 +6685,7 @@
     "location": "Poland",
     "posted_at": "2026-11-06T11:48:40.225000+00:00",
     "first_seen": "2026-11-06T13:37:04.050331+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.dou.ua/companies/webitel/vacancies/378731/": {
     "title": "L3 Support Engineer (Technical Escalation & Troubleshooting)",
@@ -6777,7 +6777,7 @@
     "description": "Billing Account Manager в Evoplay – Djinni Помилка Відкрити в застосунку Djinni Проект — білінг-платформа для здійснення електронних платежів різними методами з високою пропускною здатністю. Завдання перш за все стоять у високій доступності сервісу та безпеці обробки платежів. Наша платформа сертифікована згідно PCI DSS та розроблена з використанням сучасних технологій. Вимоги до кандидата: Досвід роботи на посаді Account Manager у FinTech індустрії від 2 років; Відмінні комунікаційні навички та вміння будувати довгострокові відносини з клієнтами; Розвинені аналітичні здібності та навички ефективного вирішення проблем; Здатність працювати у швидкому темпі; Вміння самостійно організовувати свою роботу та працювати автономно; Рівень володіння англійською мовою — не нижче Upper-Intermediate. Основні обов’язки: Підтримка та розвиток довгострокових відносин із наявними клієнтами через регулярну комунікацію; Пошук нових бізнес-можливостей шляхом аналізу ринку та галузевих тенденцій; Взаємодія з клієнтами для виявлення їхніх потреб і пропонування відповідних продуктових рішень, включаючи проведення демонстрацій продукту та презентацій; Забезпечення високого рівня задоволеності клієнтів завдяки якісній підтримці та оперативному вирішенню їхніх запитів; Збільшення доходу від існуючих клієнтів через upsell та cross-sell; Тісна співпраця з внутрішніми командами (юридичним відділом, маркетингом, командою розробки продукту) для забезпечення ефективної роботи; Моніторинг результатів роботи з клієнтами, підготовка аналітики та регулярних звітів для керівництва. Ми пропонуємо: Оплачувану щорічну відпустку — 20 робочих днів; 12 оплачуваних лікарняних днів (Sick days); Медичне страхування; Додатковий вихідний у день народження; Доступ до self-learning бібліотеки та платних навчальних курсів; Програму внутрішньої ротації для розвитку кар’єри; L&D центр із навчальними програмами та курсами для співробітників; Гнучкий графік роботи (початок робочого дня між 9:00 та 11:00, 8-годинний робочий день); Турботу про ментальне здоров’я — можливість звернутися до корпоративного психолога; Підтримку та розвиток волонтерської культури — наша команда організовує та бере участь у благодійних ініціативах, допомагаючи робити світ навколо кращим. Необхідний досвід роботи в галузі Fintech 2 роки Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 21 липня · Оновлено 9 листопада За 30 днів: 36 переглядів · 6 відгуків За весь час: 289 переглядів · 57 відгуків Активність рекрутера: Низька Відповідали 3 тижні тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        2 років досвіду Офіс, Віддалена робота, Гібридний формат роботи Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Account Manager Зайнятість: Fulltime Домен: Fintech Продуктова компанія Офіс: Україна (Київ) Активність рекрутера: Низька Відповідали 3 тижні тому 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-09T14:55:45.022722+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.dou.ua/companies/qamadness/vacancies/379374/": {
     "title": "Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON)",
@@ -7250,7 +7250,7 @@
     "location": "France",
     "posted_at": "2026-11-13T07:40:32+00:00",
     "first_seen": "2026-11-13T13:47:59.866568+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/161748-account-manager-18": {
     "title": "Account Manager",
@@ -7260,7 +7260,7 @@
     "location": "Europe",
     "posted_at": "2026-11-13T07:39:22+00:00",
     "first_seen": "2026-11-13T13:47:59.866568+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.lever.co/jobgether/0e06f357-bf7f-4232-8457-09b15584f3be": {
     "title": "Account Manager",
@@ -7418,7 +7418,7 @@
     "location": "San Francisco / Austin / New York City",
     "posted_at": "2026-11-17T00:58:23.654000+00:00",
     "first_seen": "2026-11-17T06:02:17.305800+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.ashbyhq.com/openai/e0e05de8-e313-4249-bb84-2a44b2ed6d8e": {
     "title": "Dedicated Support Engineering Lead",
@@ -7428,7 +7428,7 @@
     "location": "San Francisco",
     "posted_at": "2026-11-17T03:48:28.044000+00:00",
     "first_seen": "2026-11-17T06:02:17.305800+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobs.ashbyhq.com/ElevenLabs/dc9950e5-88da-4070-8fa2-c1813f24fe94": {
     "title": "Account Manager - Nordics ",
@@ -7438,7 +7438,8 @@
     "location": "Sweden",
     "posted_at": "2026-11-16T14:50:25.020000+00:00",
     "first_seen": "2026-11-17T06:02:17.305800+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00",
+    "hidden": true
   },
   "https://jobs.dou.ua/companies/geniusee/vacancies/380250/": {
     "title": "L2 Technical Support Engineer",
@@ -7832,7 +7833,7 @@
     "description": "Compensation: $1500-3000 . Account Manager в Sales'Up – Djinni Помилка Відкрити в застосунку Djinni About the Company Sales'Up is a leading Creatio implementation partner, helping enterprise clients across FMCG, Agro, Finance and Pharma transform their business processes. Over 8+ years, we've delivered 100+ successful CRM projects and built our own industry-specific products: Data Management, FMCG Management, and Agro Management — used by market leaders. We're a team of 50+ professionals, growing fast and building a culture where modern AI tools are part of everyday work. Join us to grow together! Role We are looking for a Account Manager (Customer Growth Manager) to join our team and manage a portfolio of enterprise clients. You'll be the trusted point of contact for C-level and IT decision-makers at market-leading companies, building long-term partnerships and directly shaping how our clients grow with us. Responsibilities: Maintaining and developing long-term relationships with the company's existing enterprise clients Regular communication with clients (C-level, IT directors, business unit heads) to identify new needs and collaboration opportunities Conducting meetings, review sessions, and customer satisfaction analysis Organizing and participating in informal client meetings (business lunches, dinners, industry events) to build long-term partnerships Preparing client development plans (Account Plans) and managing active projects together with the delivery team Participating in the creation and promotion of additional products and services (upsell / cross-sell) in complex, multi-stakeholder deals Overseeing contract execution, invoicing, license renewals, and SLAs Maintaining the full history of communications in Creatio CRM — updating the contact map, logging meetings, ideas, and plans Requirements: Higher education in business, IT, marketing, economics, or a related field 3+ years of experience working with enterprise clients in Account Management, IT sales, or consulting Understanding of IT solutions, digital transformation trends, and the specifics of implementing enterprise systems (ERP, CRM, process automation, etc.) Experience navigating complex client organizational structures and multi-level stakeholders (C-level, IT, procurement, business units) Excellent negotiation skills and experience managing contractual relationships (contracts, SLAs, license renewals) English — Upper-Intermediate level or higher Experience working with CRM systems (Creatio or similar) High level of self-organization, strategic thinking, and accountability We offer: Competitive salary Professional development through internal and external training programs Transparent model of professional and career growth Option to work in the office or remotely English language courses Необхідний досвід з навичками IT sales 3 роки International Sales 1 рік Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 17 серпня · Оновлено 20 листопада За 30 днів: 40 переглядів · 7 відгуків За весь час: 265 переглядів · 90 відгуків Активність рекрутера: Низька Відповідали 3 тижні тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        3 років досвіду Віддалена робота, Гібридний формат роботи Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Sales IT sales 3 роки International Sales 1 рік Зайнятість: Fulltime Домен: SaaS Продуктова компанія Активність рекрутера: Низька Відповідали 3 тижні тому 📊 $1500-3000 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-20T14:46:24.829083+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://www.arbeitnow.co.uk/jobs/companies/tangible/support-engineer-ai-driven-us-timezone-london-38118": {
     "title": "Support Engineer - AI-Driven (US Timezone)",
@@ -7842,7 +7843,7 @@
     "location": "London",
     "posted_at": "2026-11-20T09:30:53+00:00",
     "first_seen": "2026-11-20T14:46:24.829083+00:00",
-    "link_checked_at": "2026-11-25T06:28:25.804284+00:00"
+    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
   },
   "https://jobicy.com/jobs/163631-application-integration-developer-2": {
     "title": "Application Integration Developer",
