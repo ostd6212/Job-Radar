@@ -1754,7 +1754,7 @@
     "location": "Bulgaria,  Italy",
     "posted_at": "2026-09-19T12:43:59+00:00",
     "first_seen": "2026-09-20T02:52:03.139413+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.dou.ua/companies/buketexpress/vacancies/373921/": {
     "title": "AI Integration Specialist / LLM Engineer (Gemini, Месенджери, 3CX / SIP)",
@@ -1821,7 +1821,7 @@
     "description": "Data Integration Specialist в ORIL, Львів, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію ORIL Всі вакансії компанії ORIL is a custom software development company dedicated to simplifying digital transformation. Our expertise lies in devising advanced tech solutions that enhance business processes and drive growth. We’re committed to delivering impactful results that positively shape the businesses we work with. Всі вакансії / Data Engineer / Львів 22 вересня 2026 Data Integration Specialist Львів, віддалено ORIL is looking for a Data Integration Specialist to lead and manage the data integration architecture of our AI-driven facilities management platform. The ideal candidate will possess strong expertise in optimizing data pipelines, resolving intricate integration issues, and ensuring uncompromising data quality. About the project A platform shaping the future of facilities management by connecting buildings, occupants, service providers, and operatives. It streamlines soft FM services so property managers and service providers can plan, source, and manage their portfolios more efficiently and at lower cost, delivering real-time transparency across every site. The ecosystem spans FM service workflows, IoT-connected building sensors, third-party FM platforms, mobile and web clients, and event-driven microservices. What will you do? Design, build, and maintain scalable data pipelines and integrations across internal microservices, third-party FM platforms, IoT sensors, and external APIs. Design and implement ETL/ELT pipelines on Azure Databricks, building on Delta Lake and Lakehouse architecture to ingest, model, transform, and serve structured and semi-structured data. Define and own the data modelling layer — schemas and domain models that keep data structured and validated before ingestion, avoiding raw data sprawl. Work with event-driven architectures (message queues, pub/sub, event streams) to enable real-time data propagation and workflow automation. Define and enforce data mapping, transformation rules, and validation standards across all data flows. Collaborate with backend engineers, product managers, and data stakeholders to translate integration requirements into robust solutions. Monitor integration health, set up alerting, and diagnose pipeline failures to maintain high availability and data fidelity. Document integration patterns, data contracts, and API specifications for the wider engineering team. Contribute to platform-wide data quality, observability, and reliability standards. What are we looking for? 4+ years of professional experience in a data integration, data engineering, or backend integration role. Hands-on experience with Azure Databricks for data engineering, pipeline orchestration, and large-scale transformations. Strong proficiency in Python for data engineering, pipeline development, and transformation logic. Strong understanding of data modelling, schema design, and data transformation patterns. Experience with relational and/or NoSQL databases (PostgreSQL, Cosmos DB, or similar). Understanding of distributed systems, microservices architectures, and cloud-native environments. High attention to detail and a strong sense of ownership over data quality and integration reliability. Comfort working across engineering, product, and business teams. English: Upper-Intermediate+ Nice to have: Experience with Azure Service Bus or similar event-driven messaging platforms (pub/sub, message queues, async workflows). Exposure to real-time streaming data and sensor telemetry workflows. Knowledge of data governance, lineage tracking, or observability tooling. We offer: Competitive compensation; Accounting support services; Flexibility to work from anywhere (fully remotely or in our office in Lviv); Comprehensive day-off policy, including public holidays and special even",
     "region": "Україна",
     "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobicy.com/jobs/153898-technical-support-specialist-hospitality-german-speaking-all-genders": {
     "title": "Technical Support Specialist (Hospitality) German speaking- all genders",
@@ -1918,7 +1918,7 @@
     "description": "Compensation: $1500–3000 . IT Support Engineer L2/L3 (BPMS system) в Kyivstar.Tech, Київ, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Kyivstar.Tech Всі вакансії компанії Kyivstar.Tech — нова IT-компанія, резидент Дія City. Компанію створено в січні 2023. Всі вакансії / Support / Київ 23 вересня 2026 IT Support Engineer L2/L3 (BPMS system) Київ, віддалено Команда Київстар.Тех у пошуку нового колеги або коліжанки на роль IT Support Engineer L2/L3 (BPMS system). Ця роль дозволить тобі розвиватися в DevOps-культурі, задіювати та вдосконалювати навички кодування, автоматизації та адміністрування сучасних ІТ-рішень. Про нас Kyivstar.Tech — українська гібридна ІТ-компанія, резидент Дія.City. Ми є дочірньою компанією Київстар, одного з найбільших українських операторів зв’язку. Наша місія — змінювати життя в Україні та у світі, створюючи технологічні рішення і продукти, що реалізують потенціал компаній і потреби користувачів. Понад 700 спеціалістів KS.Tech щодня працюють у різних сферах: мобільні та вебрішення, а також проєктування, розробка, підтримка та технічне обслуговування високопродуктивних систем і сервісів. Ми віримо в інновації, що дійсно приносять якісні зміни, та постійно кидаємо виклик традиційним підходам і рішенням. Кожен з нас є адептом підприємницької культури, яка дозволяє ніколи не зупинятися, розвиватися і створювати нове. Що ти будеш робити Займатись технічною підтримкою системи BPMS (Business Process Management System) Виконувати адміністративні роботи в системі (усунення помилок, інцидентів, відновлення роботи системи, виконання заявок користувачів) Конфігурувати систему BPMS Створювати оперативні звіти з БД (СУБД MS SQL) Розробляти макрокоманди необхідні для автоматизації процесів в системі Налаштовувати метрики моніторингу, контролювати виконання резервування системи Встановлювати та тестувати нові патчі для системи Взаємодіяти з розробниками системи, контролювати виконання поставлених завдань розробникам системи Брати участь в проєктах з розвитку системи Яка кваліфікація та досвід необхідні Не менше 3 років в галузі IT Знання принципів функціонування автоматизованих систем управління підприємством Просунуті навички роботи з Linux OS (написання bash скриптів) Навички роботи з Docker Навички володіння PL/SQL (написання скриптів, процедур) Навички конфігурування системи BPMS (як перевага) Що ми пропонуємо Офіс або ремоут — вирішувати тобі Ремоут онбординг Перформанс бонуси для всіх (річні чи квартальні — залежить від ролі) Навчаємо працівників: є безліч внутрішніх ресурсів і програм від партнерів, власна бібліотека Страхування здоров’я і життя для працівників Wellbeing-програма та корпоративний психолог Компенсація витрат на мобільний зв’язок Київстар Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії UAV Support Engineer | Інженер технічної підтримки в Warbirds , Київ Founders Associate | Talent Acquisition в Occam Industries , $1500–3000 , Київ Customer Support Representative в Helpware , від $800 , віддалено Director of support services в Nova Digital , Київ Junior Technical Support Manager в UniTalk , $600–900 , Київ Customer Support Specialist в HealthJoy , $900–1050 , віддалено Всі Support вакансії Схожі вакансії L3 Support Engineer в Glorium Technologies , Київ, Краків (Польща), Пафос (Кіпр), віддалено Customer Support Lead в OBRIO , Київ, Львів, Варшава (Польща), віддалено Керівник відділу сервісу та технічної підтримки в NETRONIC , Київ Middle Support Engineer (ERP systems) в Kyivstar.Tech , Київ, віддалено Customer Success Manager | EN в Forward® , $1000–1500 , Kalynivka, Київ, віддалено Customer / Technical Support Specialist в Corefy , Київ Керівник служби технічної підтримки (Head of Technical Support) в ІнфоПлюс , Київ Applications Administrator в Quipu , $1200 , Київ, віддалено Всі схожі вакансії Скористайтесь акаун",
     "region": "Україна",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobicy.com/jobs/149574-linux-platform-integration-ubuntu-systems-senior-engineer": {
     "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
@@ -1928,7 +1928,7 @@
     "location": "Anywhere",
     "posted_at": "2026-09-23T04:00:33+00:00",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://job-boards.greenhouse.io/algolia/jobs/6206200004": {
     "title": "Account Manager - Dutch speaking ",
@@ -1938,7 +1938,7 @@
     "location": "Remote - Netherlands",
     "posted_at": "2026-09-23T08:56:53+00:00",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/0683ab18-b735-4012-b7b7-4e48ef165a16": {
     "title": "Senior Accountant - Technical Accounting",
@@ -2969,7 +2969,7 @@
     "description": "Technical Support Consultant (German) в 3Shape Ukraine, віддалено | DOU ШІ в дронах уже не майбутнє. Розберемо, що реально працює сьогодні → × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію 3Shape Ukraine Всі вакансії компанії 3Shape develops 3D scanners and software solutions that enable dental and hearing professionals to treat more people, more effectively. Our products are market leading innovative solutions that make a real difference in the lives of both patients and dental professionals around the world. Всі вакансії / Support / віддалено 29 вересня 2026 Technical Support Consultant (German) віддалено We’re looking for a Customer Support Consultant to join our dynamic, multicultural team — someone who shares our passion for solving problems and building strong relationships with our reselling partners and end-users worldwide. Areas of responsibility: Provide excellent, efficient technical support on 3Shape hardware (3D scanners) and software — via online sessions, phone, email, and occasional on-site events Manage support cases: gather all relevant information from customers according to company procedures, and record it in the company’s CRM Collaborate with other departments and escalate customer feedback as needed To succeed in this role, you should have: A customer-oriented approach Strong communication skills — the ability to ask the right questions and truly listen Strong verbal and written German (B2 level and higher) Upper-Intermediate English or higher (used for internal communication) Problem-solving and logical thinking skills A results-driven, stress-resistant mindset A genuine drive for self-development and continuous learning Analytical, multitasking, and empathetic skills Being the part of us means: Meaningful work that helps to change the future of dentistry Work in a unique professional, friendly and supportive environment Constant professional growth and development A healthy work-life balance Comprehensive benefits incl. 24 working days of annual vacation; medical insurance; paid sick leaves and child sick leaves; maternity and paternity leaves etc Occasional business trips to Western Europe Opportunity to become a part of the success that 3Shape has created over the past 25 years. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії Customer Support Representative в Helpware , від $800 , віддалено Customer Support Team Lead в Growe , віддалено Всі Support вакансії Схожі вакансії Junior Customer Support Consultant (German) в 3Shape , віддалено Customer Support Agent (GDS/Ticketing Experience Required) в DRCT , віддалено L1/L2 Support Specialist в TrueLabel , Лісабон (Португалія), віддалено IT Support Engineer в Kyivstar.Tech , Київ, віддалено FL Support Team Lead в SEOBROTHERS , за кордоном, віддалено Middle Technical Support Specialist (Rotating shift schedule, including weekends. Shifts are from 4 p.m.—1 a.m. and 1 a.m.—9 a.m) в Agiliway , Львів, Чернівці, віддалено Junior Technical Support Engineer в ICONIC21 , віддалено Customer Support Agent в Kolo Wallet , віддалено Всі схожі вакансії Скористайтесь акаунтом × Google LinkedIn GitHub Facebook Увійти за поштою . Вхід Реєстрація Відновлення пароля Пошта Пароль Неправильний пароль Увійти Реєстрацію по email закрито Пошта Скинути пароль Ви неправильно вказали свою пошту Або скористайтесь акаунтом . я згоден(-на) з умовами використання сайту і політикою конфіденційності .",
     "region": "Україна",
     "first_seen": "2026-09-30T03:29:45.573132+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/4edba0de-1d93-406b-bcf3-544ae21e47dc": {
     "title": "Account Manager (Email Marketing)",
@@ -3884,7 +3884,8 @@
     "location": "Remote",
     "posted_at": "2026-10-13T17:40:46+00:00",
     "first_seen": "2026-10-14T03:05:35.888130+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00",
+    "hidden": true
   },
   "https://jobicy.com/jobs/155208-account-manager-dutch-speaking": {
     "title": "Account Manager - Dutch speaking",
@@ -3894,7 +3895,7 @@
     "location": "France",
     "posted_at": "2026-10-13T11:55:00+00:00",
     "first_seen": "2026-10-14T03:05:35.888130+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://djinni.co/jobs/840924-account-manager-facebook-traffic/": {
     "title": "Account Manager Facebook Traffic",
@@ -4708,7 +4709,7 @@
     "location": "Europe / Poland ",
     "posted_at": "2026-10-07T16:19:13.024000+00:00",
     "first_seen": "2026-10-20T02:59:23.220929+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobicy.com/jobs/151014-associate-linux-support-engineer": {
     "title": "Associate Linux Support Engineer",
@@ -4718,7 +4719,7 @@
     "location": "Anywhere",
     "posted_at": "2026-10-20T03:25:16+00:00",
     "first_seen": "2026-10-20T09:05:07.626306+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/0ae22137-b5b6-44f1-a9d7-4ad9ff11c08f": {
     "title": "Channel Account Manager",
@@ -5036,7 +5037,7 @@
     "location": "Czechia",
     "posted_at": "2026-10-23T00:00:00+00:00",
     "first_seen": "2026-10-24T02:53:04.304553+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://apply.workable.com/j/8DC2107C28": {
     "title": "Enterprise Account Manager (Strategic Renewals) - Poland",
@@ -5461,7 +5462,7 @@
     "location": "Berlin",
     "posted_at": "2026-10-27T14:31:07+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/7820446003": {
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -5471,7 +5472,7 @@
     "location": "Remote Spain",
     "posted_at": "2026-10-27T13:54:20+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/7820448003": {
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -5481,7 +5482,7 @@
     "location": "Remote Poland",
     "posted_at": "2026-10-27T13:54:32+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/8006331003": {
     "title": "Software Engineer II, Backend (Card Integrations and Payments Experience)",
@@ -5491,7 +5492,7 @@
     "location": "Remote Poland",
     "posted_at": "2026-10-27T13:55:22+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/8006329003": {
     "title": "Software Engineer II, Backend (Card Integrations and Payments Experience) ",
@@ -5501,7 +5502,7 @@
     "location": "Remote Spain",
     "posted_at": "2026-10-27T13:55:39+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/02ff2f12-013b-43e7-8e40-84e3edfb0852": {
     "title": "E-Mail Marketing (Klaviyo) / CRM Account Manager",
@@ -6239,7 +6240,7 @@
     "description": "Compensation: $900–1000 . Product Operations Specialist\\Tech support engineer в StartupSoft, віддалено | DOU Хочеш безплатний квиток на WAWTech? Шукай гарбузи на сайті та вигравай🎃 ⮕ Розпочати пошуки × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію StartupSoft Всі вакансії компанії StartupSoft connects top Ukrainian engineers with world-class startups from Silicon Valley and EU Our developers work directly on the product as an integral part of the startup team. We strive to replicate the in-house experience with a remote team. Всі вакансії / Support / віддалено 30 жовтня 2026 Product Operations Specialist\\Tech support engineer віддалено WE ARE StartupSoft is a team of tech experts turning ideas into products people use. PROJECT DESCRIPTION A dynamic wellness tech venture offering innovative tools to support proactive health management. Its primary product is a smart scale equipped with cutting-edge BIA technology, delivering precise data on key body metrics such as fat percentage, lean mass, and hydration. By merging advanced engineering with a seamless digital experience, it empowers users to make informed decisions about their health. STAGE live product TEAM 70+ specialists overall Requirements: You have experience in a technical support, QA, or product operations role where you were regularly required to investigate software behavior and distinguish symptoms from root causes. You are comfortable working in a mobile or web application environment and can navigate logs, device states, and account configurations without hand-holding. You are organized and thorough in documentation — a bug report you write should require no follow-up questions from an engineer before work begins. You communicate precisely. When you escalate something to engineering, it is because you have done everything within your scope to characterize and reproduce the issue. When you close out an escalation as not a bug, you have a clear, documented rationale that you can defend to the CS team and, if needed, to the customer. You are comfortable interfacing with multiple teams simultaneously and can hold context across engineering, QA, product, and customer-facing conversations without losing thread. Experience with mobile app platforms (iOS and Android), Firebase, or health and wellness applications is a plus. Familiarity with Agile/Scrum environments and ticketing tools such as Jira, Linear, or similar is expected. Responsibilities: Receive escalated issues from the Customer Support team that have passed first-line triage. Determine whether each issue is a defect, a misunderstanding of intended functionality, a known limitation, or an environment-specific issue. Document findings clearly, and for confirmed defects, produce complete, reproducible bug reports for engineering. Reproduce issues locally using the same platform, device, account state, or data conditions as the affected user whenever possible. Identify the minimum conditions necessary to recreate a problem before declaring it unreproducible. Collaborate closely with the QA team to ensure confirmed bugs are properly documented and patterns from escalations inform test coverage gaps. Work with Product to ensure engineering tickets accurately reflect intended behavior and resolve ambiguous cases before escalation. Attend relevant engineering syncs to stay current on shipped changes, known issues, and upcoming releases affecting support volume. Directly communicate with customers when escalations require complex data investigation, multi-step analysis, or technical explanations, representing the company credibly. What we offer: 18 business days of paid vacation per year. 10 paid sick days Accounting support and legal consultations. Budget for medical insurance\\sports\\education. Internal English lessons. Professional technical equipment (laptops, monitors etc). Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії H",
     "region": "Україна",
     "first_seen": "2026-10-30T10:42:25.688407+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobicy.com/jobs/152053-support-engineer-emea": {
     "title": "Support Engineer (EMEA)",
@@ -6249,7 +6250,7 @@
     "location": "EMEA",
     "posted_at": "2026-10-30T03:20:10+00:00",
     "first_seen": "2026-10-30T10:42:25.688407+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://djinni.co/jobs/856073-middle-support-engineer/": {
     "title": "Middle Support Engineer",
@@ -6339,7 +6340,7 @@
     "location": "Remote, AMER",
     "posted_at": "2025-01-15T16:41:31.938000+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.ashbyhq.com/supabase/dcf09dfe-55bc-44ba-b5db-1a2de7f33216": {
     "title": "Support Engineer (AMER - Weekends)",
@@ -6349,7 +6350,7 @@
     "location": "Remote, AMER",
     "posted_at": "2026-07-31T22:08:18.588000+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.ashbyhq.com/supabase/f18b1173-51c3-4ff6-bcda-89f8111931f4": {
     "title": "Database Support Engineer (AMER)",
@@ -6359,7 +6360,7 @@
     "location": "Remote, AMER",
     "posted_at": "2025-12-17T21:42:14.767000+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.ashbyhq.com/replit/2b5f50b9-0c83-46de-b795-aa71a50f85ae": {
     "title": "Mid-Market Account Manager",
@@ -6380,7 +6381,7 @@
     "location": "Czechia",
     "posted_at": "2026-07-06T00:00:00+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://apply.workable.com/j/AC84E58B70": {
     "title": "Account Manager (Poland)",
@@ -6390,7 +6391,7 @@
     "location": "Poland",
     "posted_at": "2026-07-06T00:00:00+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://apply.workable.com/j/5620F6A090": {
     "title": "Account Manager (Romania)",
@@ -6400,7 +6401,7 @@
     "location": "Romania",
     "posted_at": "2026-07-06T00:00:00+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://himalayas.app/companies/frends/jobs/senior-integration-developer-55-69k?utm_source=api": {
     "title": "Senior Integration Developer | 55-69K 🇫🇮",
@@ -6410,7 +6411,7 @@
     "location": "Finland",
     "posted_at": "2026-11-03T11:57:04+00:00",
     "first_seen": "2026-11-03T13:29:01.810136+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/aim/remote-dealer-account-manager-165208": {
     "title": "Dealer Account Manager",
@@ -6677,7 +6678,7 @@
     "description": "Compensation: $900–1000 . Technical Support Engineer — night shifts в Playson, за кордоном, віддалено | DOU 300 ₴ 1 ШАНС Ваш квиток до MacBook Pro M5 — це\n    кожні 300 грн донату на НРК для «Азову» Донатити → × Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Playson Всі вакансії компанії 🤘Playson is a B2B game provider with 12+ years of experience on the market.  Since 2012, we have ambitiously developed worldwide recognition in the industry. Nowadays, our main focus is on regulated European markets, and we operate in 27+ different jurisdictions. Всі вакансії / Support / за кордоном 4 листопада 2026 GameDev Technical Support Engineer — night shifts за кордоном, віддалено Due to dynamic growth, we are excited to invite a Technical Support Engineer for night shifts with a relevant background to apply for the role in our Integration Department. Technical Support Engineers at Playson are responsible for a full customer support for our current partner’s integrations. To succeed in the advertised role, you have: ready for night shifts only Familiarity with monitoring tools (e.g., Elastic, Dynatrace, Grafana) A proactive, client-focused attitude and strong work ethic Strong problem-solving and troubleshooting skills Effective communication skills, both written and verbal At least Upper-Intermediate English (written and spoken) Eagerness to learn quickly and grow technically Working knowledge of XML and JSON Basic experience with Git and version control workflows Understanding of API protocols (e.g., REST) Awareness of the software development lifecycle (SDLC) Would be beneficial to know: Familiarity with the iGaming industry Hands-on software development experience with Java, C#, Node.js, or TypeScript Experience with cloud infrastructure (AWS, Azure, or GCP) and Kubernetes Experience using Jira and the Atlassian stack Basic understanding of QA processes and test environments Previous experience in a technical support, DevOps, or site reliability role Practical experience with monitoring systems Exposure to Agile frameworks (Scrum or Kanban) and basic project management skills The importance of the role is in: Understand and analyse issues, be able to find appropriate solutions Integration protocol testing Second-level customer support Delivering excellent customer service with 5 shifts a week What you get in return: Competitive Salary: We offer a competitive salary in EUR, subject to annual performance reviews Quarterly Bonuses: Benefit from a transparent and systematic quarterly bonus system Flexible Schedule: We offer a flexible work schedule to accommodate your needs Remote Work Option: Choose to work remotely, providing greater flexibility and comfort Medical Insurance: Receive comprehensive medical insurance for both you and a significant other Financial Support for Life Events: We provide financial support during special life events Unlimited Paid Vacation: Enjoy unlimited paid vacation leave Unlimited Paid Sick Leave: Take unlimited paid sick leave whenever necessary Professional Development: Get reimbursement for professional courses for your development The recruitment process looks like this: 1. HR interview (30 min) 2. Technical interview (60 min) 3. Final Interview (60 min) Looking forward to welcoming you to the iGaming world! Ambitious goals require a quick ability to manoeuvre through changes in the world. Playson is all about that. 🚀 Join us today! By submitting your application, you acknowledge that your personal data will be processed in accordance with our Privacy Policy . Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії Technical support specialist в IBWT , $900–1000 , Київ Customer Support Specialist в Reintech , Львів Technical Support Engineer — night shifts в Playson , за кордоном, віддалено Customer Care Expert — German в WiX , Київ Head of Customer Experience в Міністерство оборони України , Київ Інженер техпідтримки L2 в Warbirds , Ки",
     "region": "Україна",
     "first_seen": "2026-11-06T13:37:04.050331+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.ashbyhq.com/elevenlabs/c4f86796-2d73-4f0a-b44a-92372c80e25f": {
     "title": "IT Support Engineer",
@@ -6687,7 +6688,8 @@
     "location": "Poland",
     "posted_at": "2026-11-06T11:48:40.225000+00:00",
     "first_seen": "2026-11-06T13:37:04.050331+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00",
+    "hidden": true
   },
   "https://jobs.dou.ua/companies/webitel/vacancies/378731/": {
     "title": "L3 Support Engineer (Technical Escalation & Troubleshooting)",
@@ -6779,7 +6781,7 @@
     "description": "Billing Account Manager в Evoplay – Djinni Помилка Відкрити в застосунку Djinni Проект — білінг-платформа для здійснення електронних платежів різними методами з високою пропускною здатністю. Завдання перш за все стоять у високій доступності сервісу та безпеці обробки платежів. Наша платформа сертифікована згідно PCI DSS та розроблена з використанням сучасних технологій. Вимоги до кандидата: Досвід роботи на посаді Account Manager у FinTech індустрії від 2 років; Відмінні комунікаційні навички та вміння будувати довгострокові відносини з клієнтами; Розвинені аналітичні здібності та навички ефективного вирішення проблем; Здатність працювати у швидкому темпі; Вміння самостійно організовувати свою роботу та працювати автономно; Рівень володіння англійською мовою — не нижче Upper-Intermediate. Основні обов’язки: Підтримка та розвиток довгострокових відносин із наявними клієнтами через регулярну комунікацію; Пошук нових бізнес-можливостей шляхом аналізу ринку та галузевих тенденцій; Взаємодія з клієнтами для виявлення їхніх потреб і пропонування відповідних продуктових рішень, включаючи проведення демонстрацій продукту та презентацій; Забезпечення високого рівня задоволеності клієнтів завдяки якісній підтримці та оперативному вирішенню їхніх запитів; Збільшення доходу від існуючих клієнтів через upsell та cross-sell; Тісна співпраця з внутрішніми командами (юридичним відділом, маркетингом, командою розробки продукту) для забезпечення ефективної роботи; Моніторинг результатів роботи з клієнтами, підготовка аналітики та регулярних звітів для керівництва. Ми пропонуємо: Оплачувану щорічну відпустку — 20 робочих днів; 12 оплачуваних лікарняних днів (Sick days); Медичне страхування; Додатковий вихідний у день народження; Доступ до self-learning бібліотеки та платних навчальних курсів; Програму внутрішньої ротації для розвитку кар’єри; L&D центр із навчальними програмами та курсами для співробітників; Гнучкий графік роботи (початок робочого дня між 9:00 та 11:00, 8-годинний робочий день); Турботу про ментальне здоров’я — можливість звернутися до корпоративного психолога; Підтримку та розвиток волонтерської культури — наша команда організовує та бере участь у благодійних ініціативах, допомагаючи робити світ навколо кращим. Необхідний досвід роботи в галузі Fintech 2 роки Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 21 липня · Оновлено 9 листопада За 30 днів: 36 переглядів · 6 відгуків За весь час: 289 переглядів · 57 відгуків Активність рекрутера: Низька Відповідали 3 тижні тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        2 років досвіду Офіс, Віддалена робота, Гібридний формат роботи Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Account Manager Зайнятість: Fulltime Домен: Fintech Продуктова компанія Офіс: Україна (Київ) Активність рекрутера: Низька Відповідали 3 тижні тому 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-09T14:55:45.022722+00:00",
-    "link_checked_at": "2026-11-29T14:52:20.968261+00:00"
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.dou.ua/companies/qamadness/vacancies/379374/": {
     "title": "Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON)",
@@ -8498,7 +8500,8 @@
     "description": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking a highly skilled and experienced CAD Implementation Engineers, Application Engineers, and Application Support / Operations Engineers with a background in Computer-Aided Dispatch (CAD) systems for public safety and emergency services. The anticipated project scope includes the implementation of a CAD platform and long-term application support and maintenance over a 10-year period. We are interested in professionals with experience in either CAD system implementation and integration or ongoing application support and operations, as well as those combining both areas of expertise. Requirements Experience with one or more of the following platforms is highly desirable: Octave OnCall Dispatch / HxGN OnCall Dispatch Intergraph I/CAD (ICAD) Motorola Solutions PremierOne CAD Frequentis Unique CAD CentralSquare CAD Other comparable Computer-Aided Dispatch platforms for public safety and emergency services. Experience with OnCall Dispatch or Intergraph I/CAD is particularly valued. Hands-on technical experience with Computer-Aided Dispatch (CAD) systems used by police, fire services, emergency medical services (EMS), or emergency communication centers. Experience in application implementation, configuration, deployment, system integration, application support, or IT operations. ",
     "location": "Switzerland",
     "posted_at": "2026-12-03T03:20:10+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-account-manager-445657": {
     "title": "Account Manager",
@@ -8507,7 +8510,8 @@
     "description": "Haut.AI is a pioneering BeautyTech startup at the forefront of personalized skincare solutions. We combine cutting-edge scientific research with artificial intelligence to deliver solutions that drive measurable impact. Backed by leading European VCs and founded by AI scientists, we operate at the intersection of two high-growth markets: AI and beauty tech. We are seeking a strategic and results-driven Account Manager to own and grow relationships with our Mid-Market and SMB clients. In this role, you will act as a trusted partner to  customers, driving long-term value, retention and expansion. You will work closely with cross-functional teams to ensure successful adoption of our AI-powered skin analysis solutions while identifying opportunities for upsell and strategic growth. What You'll Do: Own and manage a portfolio of Mid-Market and SMB  accounts, ensuring long-term success, retention, and revenue growth Build deep, strategic relationships with key stakeholders and decision-makers on the client side Act as a trusted advisor, aligning Haut.AI solutions with clients’ business objectives and KPIs Lead onboarding and implementation for enterprise clients, ensuring a seamless and high-quality experience Proactively identify expansion opportunities, including upsell and cross-sell, to grow account value Monitor customer health, engagement, and performance metrics, and take action to mitigate risks Partner closely with Sales, Product, and Marketing teams to advocate for custome",
     "location": "Remote",
     "posted_at": "2026-12-03T12:40:16+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://job-boards.greenhouse.io/twilio/jobs/8437974": {
     "title": "Technical Support Engineer 2",
@@ -8516,7 +8520,8 @@
     "description": "Job Application for Technical Support Engineer 2 at Twilio Back to jobs New Technical Support Engineer 2 Remote - Ireland Apply Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as our next Technical Support Engineer 2. About the job This position supports our customers’ use of Twilio’s Programmable Messaging product. Functioning as the voice of Twilio to customers and partners, you will operate as a subject matter expert for our Programmable Messaging API. You will deliver friendly, professional customer service while troubleshooting complex technical issues for technical and non-technical audiences across phone, email, and chat—leveraging strong time management and established workflows to remain efficient under pressure. Responsibilities In this role, you will: Work on messaging email cases submitted by both individual developers and major brands. Assist customers with troubleshooting message deliverability issues and debug customer code. Speak with a customer on the phone and chat in order to guide them through the development of their SMS application. Collaborate with your teammates and the Twilio Product and Engineering teams via Slack. File Jira’s to report reproducible bugs and review our internal knowledge base to stay up to speed with industry shifts and standards. Work with your manager to surface customer problems to assist in process Qualifications Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! Required: Bachelor’s degree or equivalent work experience 2+ years of experience in a client-facing technical role, preferably in supporting REST API or enterprise software A firm understanding of the technology stacks common to the Web ecosystem. Functional knowledge of general-purpose programming languages. Strong problem-solving and technical troubleshooting skills Ability to professionally and diplomatically address customer concerns and provide concise feedback. Ability to de-escalate tense/tough customer situations in a live environment. Excellent reading comprehension, listening, and writing skills. Desired: Previous exposure or knowledge of Twilio products. Coding experience in any language. (reading and debugging) Previous experience with JIRA or a similar ticketing system. Location This role will be based remotely in Ireland. Travel We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings. What We Offer Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location. . Twilio thinks big. Do y",
     "location": "Remote - Ireland",
     "posted_at": "2026-12-03T15:45:51+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/2d5d9b60-5d59-4a30-bad4-bb37679220dd": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8525,7 +8530,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Germany.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Germany / Germany",
     "posted_at": "2026-12-03T15:04:49.383000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/3e377810-7a8f-489c-b774-268ea71786b8": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8534,7 +8540,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in France.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "France / France",
     "posted_at": "2026-12-03T15:05:11.863000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/5694e5da-b8be-4700-aa59-bf62b75cd1f6": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8543,7 +8550,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Ireland.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Ireland / Ireland",
     "posted_at": "2026-12-03T15:05:56.675000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/73ba6436-e467-4569-ac5b-f653d999f7ee": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8552,7 +8560,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Switzerland.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Switzerland / Switzerland",
     "posted_at": "2026-12-03T15:05:36.396000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/8411589c-0f1f-4416-a89c-5a9d6c932b24": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8561,7 +8570,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Spain.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Spain / Spain",
     "posted_at": "2026-12-03T15:04:29.949000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/871f1363-3289-4270-8eb9-f175440f7e97": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8570,7 +8580,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Romania.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Romania / Romania",
     "posted_at": "2026-12-03T15:07:25.773000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/9c8ca608-bc10-410d-96c7-e9fa98584ee3": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8579,7 +8590,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Italy.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Italy / Italy",
     "posted_at": "2026-12-03T15:07:05.070000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/a5c0201f-7bf1-45b5-b6c5-1c1a4d63f0a1": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8588,7 +8600,8 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Portugal.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Portugal / Portugal",
     "posted_at": "2026-12-03T15:06:43.488000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
   },
   "https://jobs.lever.co/jobgether/aa9c206b-e075-48db-8008-1d2dc558eac5": {
     "title": "Account Executive - Outbound Partnership Integrations",
@@ -8597,6 +8610,105 @@
     "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive - Outbound Partnership Integrations based in Netherlands.\nWe are looking for a driven Account Executive to build and lead an outbound sales function from the ground up for a growing portfolio of social media API products. You will introduce platform businesses to solutions that bring social data, publishing capabilities, and brand listening features directly into their own products under their brands. Working with product and partnership leaders across industries such as education, events, digital signage, and website building, you will develop strategic relationships and close complex B2B deals. This is a highly autonomous, hands-on role combining prospecting, consultative selling, and technical creativity. You will use AI tools to build working prototypes that demonstrate product value and help prospects envision potential integrations. As the first dedicated salesperson, you will shape the outbound strategy and own the entire sales process from initial contact through contract signature.",
     "location": "Netherlands / Netherlands",
     "posted_at": "2026-12-03T15:06:18.885000+00:00",
-    "first_seen": "2026-12-03T23:15:28.902656+00:00"
+    "first_seen": "2026-12-03T23:15:28.902656+00:00",
+    "link_checked_at": "2026-12-04T12:25:28.885852+00:00"
+  },
+  "https://jobs.dou.ua/companies/i-techs/vacancies/381879/": {
+    "title": "Technical Support Engineer",
+    "url": "https://jobs.dou.ua/companies/i-techs/vacancies/381879/",
+    "source": "DOU",
+    "description": "Compensation: $2000–2500 . Technical Support Engineer в IT Craft, віддалено | DOU × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію IT Craft Всі вакансії компанії The IT Craft company has been working on the IT market for more than 20 years. We base our work on the principles of openness, predictability and responsibility. We always accomplish all that was promised to our clients, employees or colleagues. Всі вакансії / Support / віддалено 3 грудня 2026 Technical Support Engineer віддалено Ми шукаємо Technical Support Engineer , який приєднається до нашої команди. Обовʼязково: Базова технічна підготовка: впевнене розуміння принципів роботи компʼютерних систем, операційних систем і основ мережевої взаємодії (TCP/IP, DNS, HTTP/S); Аналітичне мислення та вміння вирішувати проблеми: вміння працювати за готовими інструкціями, runbook-ами та knowledge base для діагностики й усунення типових технічних проблем; Комунікаційні навички: чітка та професійна усна й письмова англійська; особливо важливі сильні навички письмової комунікації; Клієнтоорієнтований підхід: професійне та орієнтоване на результат ставлення у взаємодії з користувачами; Організованість: уміння працювати з кількома тікетами одночасно, відстежувати статус запитів, надавати своєчасні апдейти та вести коректну документацію; Робота з моніторингом і алертами: оперативна реакція на сповіщення, виконання базових перевірок стану систем і дії відповідно до процедур реагування; Командна взаємодія: здатність ефективно комунікувати з внутрішніми командами та ескалювати задачі з повним контекстом і належною документацією; Готовність до позмінного графіка: робота в 12-годинних змінах (9:00–21:00 / 21:00–9:00) за схемою 2 денні зміни / 2 вихідні / 2 нічні зміни . Раз на кілька місяців можливий формат 3 зміни поспіль із подальшими 3 вихідними. Буде перевагою: Досвід роботи в technical support, IT support або customer support; Базовий досвід роботи з хмарними платформами (AWS, GCP, Azure); Знання web servers та hosting control panels (Plesk, WHM/cPanel); Початкові навички скриптингу (Bash, Python); Практичний досвід роботи з Linux та/або Windows серверами; Розуміння принципів роботи вебсервісів і баз даних (наприклад, MySQL, MSSQL); Знайомство з інструментами моніторингу (CheckMK, Prometheus, Grafana); Базові знання CI/CD, Docker, Kubernetes, Jenkins; Досвід роботи з GitHub або GitLab; Досвід використання будь-яких ticketing-систем. IT Craft пропонує: Оптимізовані процеси з мінімумом бюрократії для комфортної роботи команди; Повністю віддалений формат роботи; Необхідне обладнання для роботи, зокрема ноутбук або стаціонарний компʼютер; Конкурентну винагороду відповідно до кваліфікації; Можливості професійного зростання — з перспективою переходу на 2-й/3-й рівень підтримки або розвитку в напрямі DevOps ; Компенсацію для занять спортом; Внутрішнє навчання англійської мови. Приєднуйтесь до нас і долучайтеся до покращення досвіду наших клієнтів! We’re looking for a talented Technical Support Engineer to join our team. Must-have: Basic technical foundation: Solid understanding of computer systems, operating systems, and basic networking concepts (TCP/IP, DNS, HTTP/S); Troubleshooting mindset: Ability to follow predefined procedures, runbooks, and knowledge base articles to diagnose and resolve common technical issues; Communication skills: Clear and professional written and spoken English; strong written communication skills are required; Customer-focused approach: Friendly, patient, and solution-oriented attitude when interacting with customers; Organizational skills: Ability to manage multiple tickets, track issue status, provide timely updates, and maintain accurate documentation; Monitoring & alert handling: Quick reaction to monitor alerts, perform basic system health checks, and act according to incident response guidelines; Team collaboration: Ability to communicate effectively with internal teams and escalate issues with proper context",
+    "region": "Україна",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750": {
+    "title": "CAD Implementation / Application Support Engineer (Public Safety)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
+    "source": "Arbeitnow",
+    "description": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking a highly skilled and experienced CAD Implementation Engineers, Application Engineers, and Application Support / Operations Engineers with a background in Computer-Aided Dispatch (CAD) systems for public safety and emergency services. The anticipated project scope includes the implementation of a CAD platform and long-term application support and maintenance over a 10-year period. We are interested in professionals with experience in either CAD system implementation and integration or ongoing application support and operations, as well as those combining both areas of expertise. Requirements Experience with one or more of the following platforms is highly desirable: Octave OnCall Dispatch / HxGN OnCall Dispatch Intergraph I/CAD (ICAD) Motorola Solutions PremierOne CAD Frequentis Unique CAD CentralSquare CAD Other comparable Computer-Aided Dispatch platforms for public safety and emergency services. Experience with OnCall Dispatch or Intergraph I/CAD is particularly valued. Hands-on technical experience with Computer-Aided Dispatch (CAD) systems used by police, fire services, emergency medical services (EMS), or emergency communication centers. Experience in application implementation, configuration, deployment, system integration, application support, or IT operations. ",
+    "location": "France",
+    "posted_at": "2026-12-04T05:20:09+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobicy.com/jobs/167398-technical-support-engineer-2-3": {
+    "title": "Technical Support Engineer 2",
+    "url": "https://jobicy.com/jobs/167398-technical-support-engineer-2-3",
+    "source": "Jobicy",
+    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no…",
+    "location": "Ireland",
+    "posted_at": "2026-12-04T09:22:09+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobicy.com/jobs/167183-senior-account-manager-agriculture-poland-all-genders": {
+    "title": "Senior Account Manager - Agriculture Poland (all genders)",
+    "url": "https://jobicy.com/jobs/167183-senior-account-manager-agriculture-poland-all-genders",
+    "source": "Jobicy",
+    "description": "The team at Klim is building the operating system for regenerative agriculture. We help farms restore their soil - and we turn that into real, measurable business value for the food companies, banks and insurers who depend on it. We’re a Berlin-based agritech startup backed by $22M in Series A funding, partnering with global food…",
+    "location": "Poland",
+    "posted_at": "2026-12-04T07:03:07+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://himalayas.app/companies/cnt-management-consulting/jobs/sap-successfactors-hcm-integration-senior-lead-consultant-all-genders-locati-9153622149?utm_source=api": {
+    "title": "SAP SuccessFactors/HCM Integration Senior/Lead Consultant (all genders) - Locati",
+    "url": "https://himalayas.app/companies/cnt-management-consulting/jobs/sap-successfactors-hcm-integration-senior-lead-consultant-all-genders-locati-9153622149?utm_source=api",
+    "source": "Himalayas",
+    "description": "What your tasks are: Developing practical integration architectures based on established best practices Providing technical leadership and management for your own stream in close cooperation with project management Analyzing and optimizing existing integration architectures in the HR environment (SuccessFactors, SAP HCM, and non-SAP systems) Recording, evaluating, and further developing business processes with a focus on automation and efficiency improvement Designing and implementing integration solutions with SAP Cloud Integration (SAP CI, formerly: SAP Integration Suite or CPI) and SAP SuccessFactors Employee Central Payroll Responsibility for managing integration streams in large-scale customer projects Implementing technical solutions in a team, including structured documentation Preparation and implementation of workshops and training courses in German and English Intensive cultivation of relationships with new and existing customers Conducting requirements analyses, cost estimates, and assisting in the preparation of quotations for customer-specific solutions Supporting colleagues in solving complex issues and actively transferring knowledge Mentoring our young professionals Continuous training of hard and soft skills What experience you should bring: More than 5 years of experience with integration architectures and interface design/development Technical know-how in SuccessFactors, BTP, cloud integration (SAP CI, formerly: SAP Integration Suite or CPI) and HCM Confide",
+    "location": "Austria",
+    "posted_at": "2026-12-04T12:22:53+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobs.lever.co/jobgether/02a45b30-867c-4bfb-a2ee-f07308c811d6": {
+    "title": "(Founding) Integration Architect",
+    "url": "https://jobs.lever.co/jobgether/02a45b30-867c-4bfb-a2ee-f07308c811d6",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a (Founding) Integration Architect based in Netherlands.\nWe are seeking a highly experienced and hands-on Integration Architect to shape how complex enterprise customers connect with an innovative identity technology platform. In this founding role, you will take ownership of designing and delivering seamless integrations across diverse customer environments, ranging from modern fintech APIs to traditional banking infrastructure. You will work directly with senior client architects and technical stakeholders to understand their requirements, solve complex architectural challenges, and implement practical solutions. Combining software architecture expertise with hands-on engineering, you will lead forward-deployed engineering initiatives and accelerate customer onboarding. You will also influence API design, integration capabilities, and internal tooling based on real-world customer needs. This is an exciting opportunity to play a foundational role in a fast-growing, remote-first technology organization that values curiosity, ambition, collaboration, and technical excellence.",
+    "location": "Netherlands / Netherlands",
+    "posted_at": "2026-12-04T10:11:42.600000+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobs.lever.co/jobgether/249d2c0f-4ce2-4bf8-9c18-6213888a4a37": {
+    "title": "(Founding) Integration Architect",
+    "url": "https://jobs.lever.co/jobgether/249d2c0f-4ce2-4bf8-9c18-6213888a4a37",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a (Founding) Integration Architect based in Germany.\nWe are seeking a highly experienced and hands-on Integration Architect to shape how complex enterprise customers connect with an innovative identity technology platform. In this founding role, you will take ownership of designing and delivering seamless integrations across diverse customer environments, ranging from modern fintech APIs to traditional banking infrastructure. You will work directly with senior client architects and technical stakeholders to understand their requirements, solve complex architectural challenges, and implement practical solutions. Combining software architecture expertise with hands-on engineering, you will lead forward-deployed engineering initiatives and accelerate customer onboarding. You will also influence API design, integration capabilities, and internal tooling based on real-world customer needs. This is an exciting opportunity to play a foundational role in a fast-growing, remote-first technology organization that values curiosity, ambition, collaboration, and technical excellence.",
+    "location": "Germany / Germany",
+    "posted_at": "2026-12-04T04:02:49.193000+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobs.lever.co/jobgether/744b5e4c-43a9-4fda-8b22-6f6ad7560e31": {
+    "title": "(Founding) Integration Architect",
+    "url": "https://jobs.lever.co/jobgether/744b5e4c-43a9-4fda-8b22-6f6ad7560e31",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a (Founding) Integration Architect based in France.\nWe are seeking a highly experienced and hands-on Integration Architect to shape how complex enterprise customers connect with an innovative identity technology platform. In this founding role, you will take ownership of designing and delivering seamless integrations across diverse customer environments, ranging from modern fintech APIs to traditional banking infrastructure. You will work directly with senior client architects and technical stakeholders to understand their requirements, solve complex architectural challenges, and implement practical solutions. Combining software architecture expertise with hands-on engineering, you will lead forward-deployed engineering initiatives and accelerate customer onboarding. You will also influence API design, integration capabilities, and internal tooling based on real-world customer needs. This is an exciting opportunity to play a foundational role in a fast-growing, remote-first technology organization that values curiosity, ambition, collaboration, and technical excellence.",
+    "location": "France / France",
+    "posted_at": "2026-12-04T10:10:54.630000+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobs.lever.co/jobgether/a5aebaa2-adec-49f9-8985-8a5ceea8f8d4": {
+    "title": "(Founding) Integration Architect",
+    "url": "https://jobs.lever.co/jobgether/a5aebaa2-adec-49f9-8985-8a5ceea8f8d4",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a (Founding) Integration Architect based in Ireland.\nWe are seeking a highly experienced and hands-on Integration Architect to shape how complex enterprise customers connect with an innovative identity technology platform. In this founding role, you will take ownership of designing and delivering seamless integrations across diverse customer environments, ranging from modern fintech APIs to traditional banking infrastructure. You will work directly with senior client architects and technical stakeholders to understand their requirements, solve complex architectural challenges, and implement practical solutions. Combining software architecture expertise with hands-on engineering, you will lead forward-deployed engineering initiatives and accelerate customer onboarding. You will also influence API design, integration capabilities, and internal tooling based on real-world customer needs. This is an exciting opportunity to play a foundational role in a fast-growing, remote-first technology organization that values curiosity, ambition, collaboration, and technical excellence.",
+    "location": "Ireland / Ireland",
+    "posted_at": "2026-12-04T10:11:23.938000+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobs.lever.co/jobgether/ab2ed398-012f-429e-b340-73c83071bc2f": {
+    "title": "(Founding) Integration Architect",
+    "url": "https://jobs.lever.co/jobgether/ab2ed398-012f-429e-b340-73c83071bc2f",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a (Founding) Integration Architect based in Spain.\nWe are seeking a highly experienced and hands-on Integration Architect to shape how complex enterprise customers connect with an innovative identity technology platform. In this founding role, you will take ownership of designing and delivering seamless integrations across diverse customer environments, ranging from modern fintech APIs to traditional banking infrastructure. You will work directly with senior client architects and technical stakeholders to understand their requirements, solve complex architectural challenges, and implement practical solutions. Combining software architecture expertise with hands-on engineering, you will lead forward-deployed engineering initiatives and accelerate customer onboarding. You will also influence API design, integration capabilities, and internal tooling based on real-world customer needs. This is an exciting opportunity to play a foundational role in a fast-growing, remote-first technology organization that values curiosity, ambition, collaboration, and technical excellence.",
+    "location": "Spain / Spain",
+    "posted_at": "2026-12-04T10:10:39.353000+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
+  },
+  "https://jobs.lever.co/jobgether/f43dbe77-d752-4fbb-99a3-0f7a4376af23": {
+    "title": "(Founding) Integration Architect",
+    "url": "https://jobs.lever.co/jobgether/f43dbe77-d752-4fbb-99a3-0f7a4376af23",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a (Founding) Integration Architect based in Switzerland.\nWe are seeking a highly experienced and hands-on Integration Architect to shape how complex enterprise customers connect with an innovative identity technology platform. In this founding role, you will take ownership of designing and delivering seamless integrations across diverse customer environments, ranging from modern fintech APIs to traditional banking infrastructure. You will work directly with senior client architects and technical stakeholders to understand their requirements, solve complex architectural challenges, and implement practical solutions. Combining software architecture expertise with hands-on engineering, you will lead forward-deployed engineering initiatives and accelerate customer onboarding. You will also influence API design, integration capabilities, and internal tooling based on real-world customer needs. This is an exciting opportunity to play a foundational role in a fast-growing, remote-first technology organization that values curiosity, ambition, collaboration, and technical excellence.",
+    "location": "Switzerland / Switzerland",
+    "posted_at": "2026-12-04T10:11:08.810000+00:00",
+    "first_seen": "2026-12-04T12:28:07.521482+00:00"
   }
 }
