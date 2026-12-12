@@ -538,7 +538,7 @@
     "location": "Bulgaria,  Italy",
     "posted_at": "2026-09-19T12:43:59+00:00",
     "first_seen": "2026-09-20T02:52:03.139413+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.dou.ua/companies/buketexpress/vacancies/373921/": {
     "title": "AI Integration Specialist / LLM Engineer (Gemini, Месенджери, 3CX / SIP)",
@@ -605,7 +605,7 @@
     "description": "Data Integration Specialist в ORIL, Львів, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію ORIL Всі вакансії компанії ORIL is a custom software development company dedicated to simplifying digital transformation. Our expertise lies in devising advanced tech solutions that enhance business processes and drive growth. We’re committed to delivering impactful results that positively shape the businesses we work with. Всі вакансії / Data Engineer / Львів 22 вересня 2026 Data Integration Specialist Львів, віддалено ORIL is looking for a Data Integration Specialist to lead and manage the data integration architecture of our AI-driven facilities management platform. The ideal candidate will possess strong expertise in optimizing data pipelines, resolving intricate integration issues, and ensuring uncompromising data quality. About the project A platform shaping the future of facilities management by connecting buildings, occupants, service providers, and operatives. It streamlines soft FM services so property managers and service providers can plan, source, and manage their portfolios more efficiently and at lower cost, delivering real-time transparency across every site. The ecosystem spans FM service workflows, IoT-connected building sensors, third-party FM platforms, mobile and web clients, and event-driven microservices. What will you do? Design, build, and maintain scalable data pipelines and integrations across internal microservices, third-party FM platforms, IoT sensors, and external APIs. Design and implement ETL/ELT pipelines on Azure Databricks, building on Delta Lake and Lakehouse architecture to ingest, model, transform, and serve structured and semi-structured data. Define and own the data modelling layer — schemas and domain models that keep data structured and validated before ingestion, avoiding raw data sprawl. Work with event-driven architectures (message queues, pub/sub, event streams) to enable real-time data propagation and workflow automation. Define and enforce data mapping, transformation rules, and validation standards across all data flows. Collaborate with backend engineers, product managers, and data stakeholders to translate integration requirements into robust solutions. Monitor integration health, set up alerting, and diagnose pipeline failures to maintain high availability and data fidelity. Document integration patterns, data contracts, and API specifications for the wider engineering team. Contribute to platform-wide data quality, observability, and reliability standards. What are we looking for? 4+ years of professional experience in a data integration, data engineering, or backend integration role. Hands-on experience with Azure Databricks for data engineering, pipeline orchestration, and large-scale transformations. Strong proficiency in Python for data engineering, pipeline development, and transformation logic. Strong understanding of data modelling, schema design, and data transformation patterns. Experience with relational and/or NoSQL databases (PostgreSQL, Cosmos DB, or similar). Understanding of distributed systems, microservices architectures, and cloud-native environments. High attention to detail and a strong sense of ownership over data quality and integration reliability. Comfort working across engineering, product, and business teams. English: Upper-Intermediate+ Nice to have: Experience with Azure Service Bus or similar event-driven messaging platforms (pub/sub, message queues, async workflows). Exposure to real-time streaming data and sensor telemetry workflows. Knowledge of data governance, lineage tracking, or observability tooling. We offer: Competitive compensation; Accounting support services; Flexibility to work from anywhere (fully remotely or in our office in Lviv); Comprehensive day-off policy, including public holidays and special even",
     "region": "Україна",
     "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobicy.com/jobs/153898-technical-support-specialist-hospitality-german-speaking-all-genders": {
     "title": "Technical Support Specialist (Hospitality) German speaking- all genders",
@@ -702,7 +702,7 @@
     "description": "Compensation: $1500–3000 . IT Support Engineer L2/L3 (BPMS system) в Kyivstar.Tech, Київ, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Kyivstar.Tech Всі вакансії компанії Kyivstar.Tech — нова IT-компанія, резидент Дія City. Компанію створено в січні 2023. Всі вакансії / Support / Київ 23 вересня 2026 IT Support Engineer L2/L3 (BPMS system) Київ, віддалено Команда Київстар.Тех у пошуку нового колеги або коліжанки на роль IT Support Engineer L2/L3 (BPMS system). Ця роль дозволить тобі розвиватися в DevOps-культурі, задіювати та вдосконалювати навички кодування, автоматизації та адміністрування сучасних ІТ-рішень. Про нас Kyivstar.Tech — українська гібридна ІТ-компанія, резидент Дія.City. Ми є дочірньою компанією Київстар, одного з найбільших українських операторів зв’язку. Наша місія — змінювати життя в Україні та у світі, створюючи технологічні рішення і продукти, що реалізують потенціал компаній і потреби користувачів. Понад 700 спеціалістів KS.Tech щодня працюють у різних сферах: мобільні та вебрішення, а також проєктування, розробка, підтримка та технічне обслуговування високопродуктивних систем і сервісів. Ми віримо в інновації, що дійсно приносять якісні зміни, та постійно кидаємо виклик традиційним підходам і рішенням. Кожен з нас є адептом підприємницької культури, яка дозволяє ніколи не зупинятися, розвиватися і створювати нове. Що ти будеш робити Займатись технічною підтримкою системи BPMS (Business Process Management System) Виконувати адміністративні роботи в системі (усунення помилок, інцидентів, відновлення роботи системи, виконання заявок користувачів) Конфігурувати систему BPMS Створювати оперативні звіти з БД (СУБД MS SQL) Розробляти макрокоманди необхідні для автоматизації процесів в системі Налаштовувати метрики моніторингу, контролювати виконання резервування системи Встановлювати та тестувати нові патчі для системи Взаємодіяти з розробниками системи, контролювати виконання поставлених завдань розробникам системи Брати участь в проєктах з розвитку системи Яка кваліфікація та досвід необхідні Не менше 3 років в галузі IT Знання принципів функціонування автоматизованих систем управління підприємством Просунуті навички роботи з Linux OS (написання bash скриптів) Навички роботи з Docker Навички володіння PL/SQL (написання скриптів, процедур) Навички конфігурування системи BPMS (як перевага) Що ми пропонуємо Офіс або ремоут — вирішувати тобі Ремоут онбординг Перформанс бонуси для всіх (річні чи квартальні — залежить від ролі) Навчаємо працівників: є безліч внутрішніх ресурсів і програм від партнерів, власна бібліотека Страхування здоров’я і життя для працівників Wellbeing-програма та корпоративний психолог Компенсація витрат на мобільний зв’язок Київстар Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії UAV Support Engineer | Інженер технічної підтримки в Warbirds , Київ Founders Associate | Talent Acquisition в Occam Industries , $1500–3000 , Київ Customer Support Representative в Helpware , від $800 , віддалено Director of support services в Nova Digital , Київ Junior Technical Support Manager в UniTalk , $600–900 , Київ Customer Support Specialist в HealthJoy , $900–1050 , віддалено Всі Support вакансії Схожі вакансії L3 Support Engineer в Glorium Technologies , Київ, Краків (Польща), Пафос (Кіпр), віддалено Customer Support Lead в OBRIO , Київ, Львів, Варшава (Польща), віддалено Керівник відділу сервісу та технічної підтримки в NETRONIC , Київ Middle Support Engineer (ERP systems) в Kyivstar.Tech , Київ, віддалено Customer Success Manager | EN в Forward® , $1000–1500 , Kalynivka, Київ, віддалено Customer / Technical Support Specialist в Corefy , Київ Керівник служби технічної підтримки (Head of Technical Support) в ІнфоПлюс , Київ Applications Administrator в Quipu , $1200 , Київ, віддалено Всі схожі вакансії Скористайтесь акаун",
     "region": "Україна",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobicy.com/jobs/149574-linux-platform-integration-ubuntu-systems-senior-engineer": {
     "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
@@ -712,7 +712,7 @@
     "location": "Anywhere",
     "posted_at": "2026-09-23T04:00:33+00:00",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://job-boards.greenhouse.io/algolia/jobs/6206200004": {
     "title": "Account Manager - Dutch speaking ",
@@ -722,7 +722,7 @@
     "location": "Remote - Netherlands",
     "posted_at": "2026-09-23T08:56:53+00:00",
     "first_seen": "2026-09-23T09:03:07.418671+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.lever.co/jobgether/0683ab18-b735-4012-b7b7-4e48ef165a16": {
     "title": "Senior Accountant - Technical Accounting",
@@ -1753,7 +1753,7 @@
     "description": "Technical Support Consultant (German) в 3Shape Ukraine, віддалено | DOU ШІ в дронах уже не майбутнє. Розберемо, що реально працює сьогодні → × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію 3Shape Ukraine Всі вакансії компанії 3Shape develops 3D scanners and software solutions that enable dental and hearing professionals to treat more people, more effectively. Our products are market leading innovative solutions that make a real difference in the lives of both patients and dental professionals around the world. Всі вакансії / Support / віддалено 29 вересня 2026 Technical Support Consultant (German) віддалено We’re looking for a Customer Support Consultant to join our dynamic, multicultural team — someone who shares our passion for solving problems and building strong relationships with our reselling partners and end-users worldwide. Areas of responsibility: Provide excellent, efficient technical support on 3Shape hardware (3D scanners) and software — via online sessions, phone, email, and occasional on-site events Manage support cases: gather all relevant information from customers according to company procedures, and record it in the company’s CRM Collaborate with other departments and escalate customer feedback as needed To succeed in this role, you should have: A customer-oriented approach Strong communication skills — the ability to ask the right questions and truly listen Strong verbal and written German (B2 level and higher) Upper-Intermediate English or higher (used for internal communication) Problem-solving and logical thinking skills A results-driven, stress-resistant mindset A genuine drive for self-development and continuous learning Analytical, multitasking, and empathetic skills Being the part of us means: Meaningful work that helps to change the future of dentistry Work in a unique professional, friendly and supportive environment Constant professional growth and development A healthy work-life balance Comprehensive benefits incl. 24 working days of annual vacation; medical insurance; paid sick leaves and child sick leaves; maternity and paternity leaves etc Occasional business trips to Western Europe Opportunity to become a part of the success that 3Shape has created over the past 25 years. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії Customer Support Representative в Helpware , від $800 , віддалено Customer Support Team Lead в Growe , віддалено Всі Support вакансії Схожі вакансії Junior Customer Support Consultant (German) в 3Shape , віддалено Customer Support Agent (GDS/Ticketing Experience Required) в DRCT , віддалено L1/L2 Support Specialist в TrueLabel , Лісабон (Португалія), віддалено IT Support Engineer в Kyivstar.Tech , Київ, віддалено FL Support Team Lead в SEOBROTHERS , за кордоном, віддалено Middle Technical Support Specialist (Rotating shift schedule, including weekends. Shifts are from 4 p.m.—1 a.m. and 1 a.m.—9 a.m) в Agiliway , Львів, Чернівці, віддалено Junior Technical Support Engineer в ICONIC21 , віддалено Customer Support Agent в Kolo Wallet , віддалено Всі схожі вакансії Скористайтесь акаунтом × Google LinkedIn GitHub Facebook Увійти за поштою . Вхід Реєстрація Відновлення пароля Пошта Пароль Неправильний пароль Увійти Реєстрацію по email закрито Пошта Скинути пароль Ви неправильно вказали свою пошту Або скористайтесь акаунтом . я згоден(-на) з умовами використання сайту і політикою конфіденційності .",
     "region": "Україна",
     "first_seen": "2026-09-30T03:29:45.573132+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.lever.co/jobgether/4edba0de-1d93-406b-bcf3-544ae21e47dc": {
     "title": "Account Manager (Email Marketing)",
@@ -2679,7 +2679,7 @@
     "location": "France",
     "posted_at": "2026-10-13T11:55:00+00:00",
     "first_seen": "2026-10-14T03:05:35.888130+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://djinni.co/jobs/840924-account-manager-facebook-traffic/": {
     "title": "Account Manager Facebook Traffic",
@@ -3493,7 +3493,7 @@
     "location": "Europe / Poland ",
     "posted_at": "2026-10-07T16:19:13.024000+00:00",
     "first_seen": "2026-10-20T02:59:23.220929+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobicy.com/jobs/151014-associate-linux-support-engineer": {
     "title": "Associate Linux Support Engineer",
@@ -3503,7 +3503,7 @@
     "location": "Anywhere",
     "posted_at": "2026-10-20T03:25:16+00:00",
     "first_seen": "2026-10-20T09:05:07.626306+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.lever.co/jobgether/0ae22137-b5b6-44f1-a9d7-4ad9ff11c08f": {
     "title": "Channel Account Manager",
@@ -3821,7 +3821,7 @@
     "location": "Czechia",
     "posted_at": "2026-10-23T00:00:00+00:00",
     "first_seen": "2026-10-24T02:53:04.304553+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://apply.workable.com/j/8DC2107C28": {
     "title": "Enterprise Account Manager (Strategic Renewals) - Poland",
@@ -3890,7 +3890,7 @@
     "description": "Compensation: $800-1100 . Account Manager / Customer Support в MediaAlta – Djinni Помилка Відкрити в застосунку Djinni Join us - a global leader in marketing solutions on platforms like Facebook and Google! We offer a flexible schedule that includes remote evening, daytime, and weekend shifts. Allowing you to keep things fresh and varied. Requirements: 2+ Years Prior experience in customer support, preferably in the affiliate marketing field. Experience in affiliate marketing or previous experience with ad launches will be a great advantage. B2 English level or above, both written and verbal. Strong communication skills and a genuine commitment to delivering outstanding service. Proven ability to take initiative and resolve issues independently. Responsibilities: Deliver and manage ad accounts, handling appeals, monitor status and spend, handle ID reviews Provide prompt, effective support aligned with company standards via chat, occasional video calls when needed Onboard new clients, walk them through the service, set expectations, build trust from day one Resolve account issues, bans, unlocks, proxy errors and keep clients in the loop throughout Identify upsell and cross-sell opportunities, support retention of existing clients Track patterns in account performance and client behavior; flag insights that can improve the product or process Work closely with other departments We Offer: 🌍 Remote work from anywhere 🌴 Unlimited paid vacation days ⏱ Evening, daytime, and weekend shifts. 🤒 10 paid sick days 🗣 English classes 📚 Take part in conferences worldwide Вимоги до володіння мовами Англійська B2 – Вище середнього Опубліковано 26 жовтня 12 переглядів · 2 відгуки Активність рекрутера: Низька Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду Тільки віддалено Весь світ Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Customer/Technical Support Зайнятість: Fulltime Домен: Advertising / Marketing Продуктова компанія Є тестове завдання Активність рекрутера: Низька 📊 $800-1100 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-10-26T09:35:40.247732+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobicy.com/jobs/157061-technical-support-engineer-i": {
     "title": "Technical Support Engineer I",
@@ -3900,7 +3900,8 @@
     "location": "Ireland",
     "posted_at": "2026-10-26T05:55:33+00:00",
     "first_seen": "2026-10-26T09:35:40.247732+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/0e8afa95-1837-46cd-afc8-03f291264f71": {
     "title": "Account Manager — New Business & Closing (m/f/d)",
@@ -4174,7 +4175,7 @@
     "location": "Remote",
     "posted_at": "2026-10-26T18:40:13+00:00",
     "first_seen": "2026-10-27T03:18:10.300002+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/bendt-brothers/e-mail-marketing-klaviyo-crm-account-manager-elsdorf-364878": {
     "title": "E-Mail Marketing (Klaviyo) / CRM Account Manager (m/w/d)",
@@ -4217,7 +4218,7 @@
     "location": "New York",
     "posted_at": "2026-10-26T21:35:16.819000+00:00",
     "first_seen": "2026-10-27T03:18:10.300002+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.ashbyhq.com/fireworks/14a2388e-3d7d-4f62-b5a4-44d5172a1520": {
     "title": "IT Support Engineer",
@@ -4227,7 +4228,7 @@
     "location": "London",
     "posted_at": "2026-10-26T21:36:40.751000+00:00",
     "first_seen": "2026-10-27T03:18:10.300002+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-474730": {
     "title": "Customs AI Integration & Automation Engineer (France)",
@@ -4237,7 +4238,7 @@
     "location": "Remote job",
     "posted_at": "2026-10-27T03:31:21+00:00",
     "first_seen": "2026-10-27T09:33:13.501355+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/fullstack-entwickler-typescript-nodejs-angular-ki-integration-berlin-298234": {
     "title": "Fullstack Entwickler TypeScript – Node.js / Angular, KI-Integration (m/w/d)",
@@ -4247,7 +4248,7 @@
     "location": "Berlin",
     "posted_at": "2026-10-27T14:31:07+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/7820446003": {
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -4257,7 +4258,7 @@
     "location": "Remote Spain",
     "posted_at": "2026-10-27T13:54:20+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/7820448003": {
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -4267,7 +4268,7 @@
     "location": "Remote Poland",
     "posted_at": "2026-10-27T13:54:32+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/8006331003": {
     "title": "Software Engineer II, Backend (Card Integrations and Payments Experience)",
@@ -4277,7 +4278,7 @@
     "location": "Remote Poland",
     "posted_at": "2026-10-27T13:55:22+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://job-boards.greenhouse.io/affirm/jobs/8006329003": {
     "title": "Software Engineer II, Backend (Card Integrations and Payments Experience) ",
@@ -4287,7 +4288,7 @@
     "location": "Remote Spain",
     "posted_at": "2026-10-27T13:55:39+00:00",
     "first_seen": "2026-10-28T03:32:05.433226+00:00",
-    "link_checked_at": "2026-12-07T18:06:04.960387+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.lever.co/jobgether/02ff2f12-013b-43e7-8e40-84e3edfb0852": {
     "title": "E-Mail Marketing (Klaviyo) / CRM Account Manager",
@@ -5007,7 +5008,7 @@
     "location": "Remote - Ireland",
     "posted_at": "2026-10-29T14:28:35+00:00",
     "first_seen": "2026-10-30T03:56:46.892554+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://djinni.co/jobs/855951-audit-and-account-manager/": {
     "title": "Audit And Account Manager",
@@ -5016,7 +5017,7 @@
     "description": "Compensation: $1000-1500 . Audit and Account Manager в AMS Pilot – Djinni Помилка Відкрити в застосунку Djinni Шукаємо сильного аналітика з досвідом в e-commerce , який досліджуватиме ніші, конкурентів і продукти, оцінюватиме потенціал брендів у TikTok Shop та супроводжуватиме клієнтські акаунти. Основний фокус ролі — перетворювати дані на обґрунтовані висновки, конкретні рекомендації та пріоритетний план дій. Досвід Amazon також релевантний. Що потрібно робити: Досліджувати ринок, продукти та конкурентів Аналізувати попит, сезонність, конкуренцію та перспективи виходу бренду в TikTok Shop. Досліджувати асортимент, ціни, оффери, відгуки, продажі та позиціонування конкурентів. Визначати перспективні продукти й SKU, їхні переваги, слабкі сторони та причини покупки. Оцінювати економіку товарів: собівартість, комісії, логістику, знижки, партнерські комісії та маржинальність. Аналізувати контент, creators та affiliate-продажі, щоб формувати рекомендації щодо просування. Враховувати наявні активи бренду та зв’язок TikTok Shop з Amazon, Shopify й іншими каналами. Готувати аудити та презентації з висновками, пріоритетами, планом тестування й умовами масштабування. Супроводжувати акаунти та контролювати показники Регулярно перевіряти стан магазину в Seller Center. Відстежувати продажі, GMV, замовлення, середній чек, трафік, конверсію та результати окремих SKU. Виявляти причини погіршення показників, пропонувати виправлення та контролювати їх виконання. Контролювати залишки, планувати поповнення й попереджати дефіцит або накопичення товарів. Відстежувати повернення та відшкодування, аналізувати їхні причини й вплив на прибутковість. Контролювати якість обслуговування покупців спільно з клієнтом, складом і підтримкою. Опрацьовувати повідомлення про порушення та обмеження, координувати виправлення й підготовку матеріалів для апеляцій. Налаштовувати погоджені промоакції, купони та знижки з урахуванням маржі й наявності товарів. Формувати рекомендації та координувати роботу Знаходити точки зростання в асортименті, лістингах, цінах, офферах, контенті та affiliate-продажах. Формувати гіпотези, визначати критерії успіху й оцінювати результати тестів. Пріоритизувати задачі за потенційним впливом на продажі та прибуток. Готувати регулярну звітність і пояснювати клієнтам причини змін показників та наступні кроки. Узгоджувати задачі, строки й матеріали з клієнтами та командою. У цій ролі ви аналізуватимете результати PPC, контенту й affiliate-напряму та координуватимете рекомендації з відповідними спеціалістами. Самостійне ведення всіх цих напрямів не входить до основного фокуса посади. Що очікуємо Досвід в e-commerce, аналітиці маркетплейсів, дослідженні продуктів, ніш або конкурентів. Уміння самостійно провести дослідження: визначити потрібні дані, перевірити джерела, сформувати висновки та запропонувати дії. Розуміння ключових e-commerce показників і юніт-економіки фізичного товару. Упевнене володіння Excel / Google Sheets: формули, зведені таблиці, пошук і зіставлення даних. Уміння готувати зрозумілі звіти та презентації з обґрунтованими рекомендаціями. Розуміння основних процесів маркетплейсів і готовність працювати із Seller Center, лістингами, залишками та станом акаунта. Розуміння ролі коротких відео, creators та affiliates у продажах. Англійську від B2 для роботи з клієнтами, міжнародними джерелами та правилами платформ. Самостійність, уважність, системність і відповідальність за виконання задач. Уміння відрізняти підтверджені факти від припущень. Буде перевагою Практичний досвід TikTok Shop і Seller Center. Досвід Amazon Product Research, аналітики або Account Management із фокусом на показники й економіку товарів. Робота із Shopify, FastMoss, Kalodata, Helium 10, Jungle Scout, Keepa або аналогічними інструментами. Приклади аудитів, аналітичних моделей або досліджень, які вплинули на бізнес-рішення. Що пропонуємо Віддалену роботу з гнучким графіком з урахуванням узгоджених зустрічей і дедлайнів. Свободу у виборі підходів та можливість по",
     "region": "Україна",
     "first_seen": "2026-10-30T10:42:25.688407+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.dou.ua/companies/startup-soft/vacancies/374300/": {
     "title": "Product Operations Specialist\\Tech support engineer",
@@ -5083,7 +5084,7 @@
     "description": "Compensation: $900–1000 . Technical / Customer support engineer в Kitsoft, Київ, віддалено | DOU 300 ₴ 1 ШАНС Тут міг бути банер із рекламою.\n    Але краще най буде MacBook Pro M5 за донат на НРК для «Азову» Донатити → × Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Kitsoft Всі вакансії компанії Kitsoft — українська GovTech-компанія з понад 12-річним досвідом розробки цифрових рішень для державного сектору. Всі вакансії / Support / Київ 2 листопада 2026 Technical / Customer support engineer Київ, віддалено Kitsoft — українська GovTech-компанія , яка допомагає створювати цифрові держави нового покоління. Ми понад 11 років розробляємо та впроваджуємо цифрові сервіси для мільйонів людей, змінюючи те, як громадяни взаємодіють із державою — швидко, зручно та прозоро. Швидше за все, ти вже знаєш або користуєшся нашими продуктами: послуги на порталах Дія, Київ Цифровий, єПідприємець, цифрові державні сервіси для громад, бізнесу, військових і соціальної сфери. Наші рішення використовують понад 20+ мільйонів українців. Окремий фокус — Liquio, наша AI-driven low-code платформа для створення та масштабування державних послуг. Саме на Liquio побудовані сотні сервісів в Україні, і сьогодні ми виводимо цю платформу на міжнародні ринки, допомагаючи іншим країнам запускати цифрові сервіси швидко, безпечно та відповідно до міжнародних стандартів. Ми масштабуємо український досвід цифрової стійкості у світ. У нас складні та амбітні проєкти, сильна команда, культура розвитку й реального впливу. Ми шукаємо Customer Success / Technical Support , який допомагатиме забезпечувати стабільну та безперебійну роботу наших сервісів, підтримувати користувачів і партнерів, а також покращувати їхній досвід взаємодії з продуктом. Це роль для людини, яка не обмежується лише обробкою звернень, а глибоко розбирається в роботі систем, проактивно виявляє проблеми, допомагає їх вирішувати та сприяє розвитку продукту через зворотний зв’язок від користувачів. Що робить наш Customer Success / Technical Support: Обробка вхідних звернень від замовника, у відповідності до прийнятого регламенту через пошту, месенджери та Service Desk; Проведення попереднього аналізу тікету, аналіз логів, з’ясування деталей для відтворення помилок; Комунікація з представниками інтегрованих сервісів щодо задач; Комунікація з командою розробки щодо вирішення задач; Формувати щотижневу та щомісячну звітність для замовника; Регулярне інформування замовника щодо статусу виконання задач. Консультація замовника по роботі з функціоналом системи. Які професійні навички і досвід важливі: Розуміння систем логування і трасування ELK Stack: Elasticsearch, Kibana; Знання ОС Windows (впевнений користувач і вище); Навички роботи з Jira, Confluence, Excel ; Досвід у роботі з JSON ; Розуміння роботи API ; Досвід у роботі з CRM ; Розуміння та досвід написання бази знань, її актуалізації; Відмінні комунікаційні навички та бажання допомогти клієнту; Відповідальність, уміння працювати в режимі багатозадачності; Навичка планування та пріоритизації задач; Буде плюсом: Розуміння структури баз даних ; Досвід роботи з SQL ; Команда, яка тебе чекає: PM 3 QA Business Analyst 3 Low-Code Developer Full Stack Engineer Team Lead Support Engineer 5 Support Engineer Як проходить відбір кандидатів: Надсилай своє резюме у відповідь на цю вакансію. Важливо: ми не надаємо фідбек на етапі розгляду резюме. Якщо твоє резюме буде відповідати вимогам, наш рекрутер напише тобі, за потреби уточнить інформацію та запросить на співбесіду. Співбесіда проходить в Google Meet та має 2 етапи: Інтерв’ю з рекрутером (60 хв). Перевіряємо наскільки ми з тобою підходимо по цінностях та наявність необхідних компетенцій Технічне інтерв’ю з керівником — Team Lead Support (60 хв). Фокус на навичках, щоб зрозуміти технічний рівень, знання, необхідні hard і soft скіли. Умови роботи: Випробувальний термін — 3 місяці. Графік роботи гнучкий та залежить від команди, переважно з 09:30 до 18:30. Можна працювати з офісу (коворк",
     "region": "Україна",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://careers.datadoghq.com/detail/7409175/?gh_jid=7409175": {
     "title": "Major Account Manager (Switzerland)",
@@ -5104,7 +5105,7 @@
     "location": "Paris / London / New York / Toronto / Montreal",
     "posted_at": "2025-08-19T11:26:00.999000+00:00",
     "first_seen": "2026-11-02T11:57:43.299537+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.ashbyhq.com/cohere/87e9fd4e-49ac-4242-97be-7da6f718020d": {
     "title": "Product Manager, Integrations",
@@ -6792,7 +6793,7 @@
     "location": "Spain",
     "posted_at": "2026-11-23T12:48:51+00:00",
     "first_seen": "2026-11-23T17:05:46.747421+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.lever.co/jobgether/aacd3a6b-ccc0-4fe4-84cc-e8aaeac8c56a": {
     "title": "Key Account Manager",
@@ -7171,7 +7172,7 @@
     "description": "Compensation: $2000–2500 . Technical Support Engineer в Telesens IT, віддалено | DOU Розігруємо відпочинок на природі в УЛІС.Віняви! Долучайся за донат від 300 грн → × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Telesens IT Всі вакансії компанії PROFESSIONALISM · PERSISTENCE · PERCEPTION · PEOPLE\n\n\nTelesens International Ltd. (Великобританія, Лондон) — один із європейських лідерів у галузі розробки, постачання та супроводу білінгових систем для ринку телекомунікацій, а також аутсорсінгових і аутстафінгових послуг для різноманітних доменів. Всі вакансії / Support / віддалено 2 грудня 2026 Technical Support Engineer віддалено We are looking for a motivated and technically skilled Support Engineer to join our team and support a complex Digital Conversation Platform used by a national telecom operator. The platform includes IVR call flows, NLU modules, Crealog voice services, and chatbot infrastructure operating across Windows clusters, Unix/Linux servers, and cloud environments. In this role, you will be responsible for monitoring platform performance, troubleshooting technical issues, investigating incidents, and ensuring the stability and reliability of business-critical services. We are looking for a candidate with a solid IT background, strong analytical and troubleshooting skills, and a willingness to learn and work with complex technical systems. Requirements Bachelor’s degree in Computer Science, Information Technology, Telecommunications, or a related field. 3+ years of experience in technical support, IT support, system administration, or a similar technical role. Good understanding of operating systems, particularly Windows and Unix/Linux. Basic knowledge of networking concepts and troubleshooting. Familiarity with databases and SQL. Understanding of ITSM processes and incident management. Experience with monitoring, logging, and troubleshooting tools. Strong analytical and problem-solving skills. Ability to investigate technical issues, identify root causes, and work with different technical teams. Good communication skills and ability to work in a team. Intermediate or higher level of English. Nice to Have Experience or understanding of telecommunications systems and voice technologies. Familiarity with IVR platforms, call flows, NLU modules, or chatbot infrastructure. Knowledge of communication protocols such as SIP, RTP, and SS7. Experience with PBX or virtual PBX systems such as Asterisk, FreePBX, 3CX, Cisco CUCM, Avaya, or Iskratel. Understanding of call routing, trunking, voicemail, and voice service integration. Familiarity with STT/TTS technologies. Experience working with cloud environments and CI/CD pipelines. Basic scripting or automation skills (PowerShell, Bash, Python). Knowledge of ITIL principles. What We Offer Opportunity to work with a complex, large-scale Digital Conversation Platform. Exposure to modern IT, telecommunications, and conversational AI technologies. Hands-on experience with enterprise-level infrastructure and business-critical systems. Professional development and opportunities to expand your technical expertise. Направляючи резюме, я відповідно до Закону України “Про захист персональних даних” від 01.06.2010 № 2297-VI,в якості суб’єкта персональних даних, надаю ТОВ “Телесенс ІТ” свою повну, однозначну, добровільну та інформовану згоду на обробку моїх персональних даних, зазначених в резюме з попередньо визначеною, сформульованою та повідомленою мені метою підтвердження відповідності кваліфікації суб’єкта наявним у ТОВ “Телесенс ІТ” вакансіям та/або занесення персональних даних суб’єкта в базу даних потенційних контрагентів ТОВ “Телесенс ІТ”. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі Support вакансії Technical Support Engineer (UAV Systems)/Інженер технічної підтримки БПЛА в Intelic , Київ Senior Client Success Manager в Yanarchy , $2000–2500 , віддалено Technical support specialist в IBWT , $900–1000 , ",
     "region": "Україна",
     "first_seen": "2026-12-02T19:40:26.237691+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.dou.ua/companies/qamadness/vacancies/353814/": {
     "title": "Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON)",
@@ -7180,7 +7181,7 @@
     "description": "Compensation: $2000–2500 . Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON) в QA Madness, віддалено | DOU Розігруємо відпочинок на природі в УЛІС.Віняви! Долучайся за донат від 300 грн → × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію QA Madness Всі вакансії компанії QA Madness is a European IT service company with a strong focus on QA and cyber security. Company’s mission is to help businesses around the world release better digital products. Всі вакансії / Support / віддалено 1 грудня 2026 Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON) віддалено We’re open to candidates with an Integration QA background who have hands-on experience with Magento, APIs, and B2B integrations. This role combines integration testing, technical troubleshooting, and customer support — it is not a classic manual or automation QA position. Candidates with experience in Integration QA, Magento QA, or technical support for e-commerce platforms are welcome to apply. Work type: Remote Technical level: Middle Job category: Technical Support / Integrations English level: Advanced (C1) Responsibilities Troubleshoot PunchOut, order, and invoice integration issues by analyzing cXML/JSON messages, HTTP responses, and system logs. Support and test integrations between Magento-based supplier catalogs and customer eProcurement systems. Analyze API requests and responses to identify integration errors. Reproduce technical issues, identify root causes, and document findings for the development team. Manage customer support tickets from initial triage through resolution. Explain technical issues and solutions to customers in clear, professional English. Answer technical questions from prospects and support sales conversations and RFP responses. Maintain accurate customer records, support notes, and activity in CRM and ticketing systems. Coordinate with Engineering and other internal teams to resolve complex issues. Required Skills Hands-on experience with Magento / Adobe Commerce . Practical experience with JSON and cXML , including reading, writing, and debugging messages independently. Working knowledge of PunchOut and eProcurement workflows . Experience in technical support, QA, integration support, solutions engineering, implementation, or a similar technical role. Understanding of REST APIs, HTTP status codes, headers, and authentication. Experience using Postman or curl to test API requests. Ability to investigate issues using logs, reproduce bugs, and document findings for developers. Advanced written English (C1), with the ability to explain technical issues clearly to customers. Experience working with CRM and ticketing systems. Nice to Have Experience with SAP Ariba, Coupa, or Taulia. Experience with Shopify or BigCommerce. Familiarity with software licensing and customer agreements. Experience in a B2B SaaS, e-commerce, or marketplace environment. What We Offer: Competitive salary in USD or EUR and good compensation package; Corporate English courses; Personal time off (20 calendar days of paid vacation, 12 paid sick leaves); Health insurance; Remote work opportunity; Necessary equipment to perform work tasks; The ability to focus on your work: a lack of bureaucracy and micromanagement (no tracking tools). Interview Process Step 1: Screening interview with a Tech Recruiter Step 2: Interview with technical specialists Step 3: Client interview Please note, this job is a full-time position, and it is relevant only if you meet all requirements. Any candidate who fails to meet the requirements will not be considered for the job. Your application will be considered only once you have completed the questionnaire and uploaded your CV in English. (Click on the hyperlink or copy link into your Internet browser.) *By submitting to this position, you give consent to the processing of your uploaded data under the terms and conditions of QA Madness Privacy Policy (P",
     "region": "Україна",
     "first_seen": "2026-12-02T19:40:26.237691+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.lever.co/jobgether/dafa07a3-2fa0-4fd3-9a91-0a3b2d3e0a6e": {
     "title": "(Senior) Key Account Manager Kommunen (m/w/d) - Region Mitte-Ost",
@@ -7256,7 +7257,8 @@
     "location": "San Francisco Bay Area / San Francisco Bay Area",
     "posted_at": "2026-12-01T07:01:42.220000+00:00",
     "first_seen": "2026-12-02T19:40:26.237691+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/bc16754b-6d85-480b-a5e9-eef22ca156b1": {
     "title": "Key Account Manager - UK Market",
@@ -7266,7 +7268,8 @@
     "location": "France / France",
     "posted_at": "2026-12-01T05:16:22.592000+00:00",
     "first_seen": "2026-12-02T19:40:26.237691+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/4479017b-334e-4597-8ac8-d6a40fe68ab8": {
     "title": "Strategic Account Manager Public Sector (m/w/d)",
@@ -7276,7 +7279,8 @@
     "location": "Germany / Germany",
     "posted_at": "2026-12-02T04:16:59.436000+00:00",
     "first_seen": "2026-12-02T19:40:26.237691+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/e8b9e155-bab9-423f-a7c2-aa87793c18a5": {
     "title": "Technical Account Manager Remote (Chicago)",
@@ -7286,7 +7290,8 @@
     "location": "Chicago / Chicago",
     "posted_at": "2026-12-01T04:59:38.458000+00:00",
     "first_seen": "2026-12-02T19:40:26.237691+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/32416d7c-3dc8-4f89-8222-860a78da78ae": {
     "title": "Technical Account Manager Remote (San Francisco Bay Area)",
@@ -7307,7 +7312,7 @@
     "location": "London / London / Stockholm",
     "posted_at": "2026-12-01T20:13:22.419000+00:00",
     "first_seen": "2026-12-02T19:40:26.237691+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348": {
     "title": "CAD Implementation / Application Support Engineer (Public Safety)",
@@ -7576,7 +7581,8 @@
     "location": "Homeoffice",
     "posted_at": "2026-12-06T12:31:24+00:00",
     "first_seen": "2026-12-06T15:03:00.325967+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00",
+    "hidden": true
   },
   "https://himalayas.app/companies/personalburo-u-herrmann/jobs/portuguese-speaking-customer-care-specialist-gaming-technical-support?utm_source=api": {
     "title": "Portuguese-Speaking Customer Care Specialist – Gaming & Technical Support",
@@ -7586,7 +7592,7 @@
     "location": "Greece",
     "posted_at": "2026-12-06T13:03:03+00:00",
     "first_seen": "2026-12-06T15:03:00.325967+00:00",
-    "link_checked_at": "2026-12-07T05:41:14.669457+00:00"
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://djinni.co/jobs/857317-intern-technical-support-specialist-polish-ma/": {
     "title": "Intern Technical Support Specialist Polish Ma",
@@ -7892,7 +7898,8 @@
     "source": "Djinni",
     "description": "Compensation: $800-1200 . Technical Support Specialist (Payments) в RedCore – Djinni Помилка Відкрити в застосунку Djinni RedCore is an international business group that creates technological solutions for digital markets. Our products and services cover fintech, marketing, e-commerce, customer service, communications, and regulatory technologies. We are looking for a Technical Support Specialist (Payments) to monitor payment providers and channels performance, analyze conversion rates, and support seamless payment operations. Requirements: Experience working with Payment Service Providers (PSPs); Background in Finance, Payment Operations, or FinTech; Strong Excel / Google Sheets skills; Hands-on experience in process automation and the implementation of AI-driven solutions to improve operational efficiency. Soft Skills: Analytical mindset Problem-solving skills Ability to multitask in a fast-paced environment Responsibilities: Monitor payment providers and payment channels performance; Analyze payment conversion rates and identify issues; Launch and test new payment methods; Manage cash flow and support payment forecasting; Work with large datasets and operational reports. Our benefits to you: Paid annual leave; Paid days off; RedCore TEAM corporate gamification system; Annual corporate events for employees; Reimbursement of business travel expenses; Flexible working format and start time; Employee learning and development system; Mentoring program; Overtime compensation; Referral program with a cash bonus; Corporate psychologist; Cafeteria benefit system: sports, insurance, language learning (depends on region). Необхідний досвід з навичками Payment Service Providers (PSPs) 1 рік Google Sheets / Excel 1 рік Вимоги до володіння мовами Англійська A2 - Елементарний Українська Носій мови Опубліковано 11 грудня 69 переглядів · 9 відгуків Відповідали 8 хвилин тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду Тільки віддалено Весь світ Країни, де розглядаємо кандидатів Англійська A2 - Елементарний Українська Носій мови Customer/Technical Support Payment Service Providers (PSPs) 1 рік Google Sheets / Excel 1 рік Зайнятість: Fulltime Домен: Other Продуктова компанія Відповідали 8 хвилин тому 📊 $800-1200 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
-    "first_seen": "2026-12-11T13:10:47.365611+00:00"
+    "first_seen": "2026-12-11T13:10:47.365611+00:00",
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-customer-incident-response-manager-313067": {
     "title": "Customer Incident Response Manager",
@@ -7901,7 +7908,8 @@
     "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI firs",
     "location": "Remote",
     "posted_at": "2026-12-11T03:40:18+00:00",
-    "first_seen": "2026-12-11T13:10:47.365611+00:00"
+    "first_seen": "2026-12-11T13:10:47.365611+00:00",
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-174480": {
     "title": "Strategic Account Manager Public Sector (m/w/d)",
@@ -7910,7 +7918,8 @@
     "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Strategic Account Manager Public Sector (m/w/d) verantwortest Du die strategische Weiterentwicklung ausgewählter Großkunden auf Bundesebene. Mit Deinem Netzwerk, Deinem Marktverständnis und Deiner Vertriebsexpertise baust Du langfristige Kundenbeziehungen auf, identifizierst neue Geschäftspotenziale und begleitest komplexe Vergabevorhaben. Dabei verbindest Du strategisches Account Management mit operativer Kundenbetreuung und kaufmännischer Verantwortung. Du steuerst die Entwicklung Deiner Accounts, entwickelst neue Geschäftsmöglichkeiten und treibst die Digitalisierung der öffentlichen Verwaltung und ihrer IT-Infrastruktur aktiv voran. Deine Aufgaben; Du baust Beziehungen zu Entscheidungs- und Leitungsebenen in Bundesministerien und Bundesbehörden auf und entwickelst bestehende Kontakte nachhaltig weiter. Du kennst Deine Kunden, ihre Bedürfnisse und ihre strategischen Ziele, pflegst die Kundenbeziehungen und erkennst neue Positionen sowie Geschäftsthemen. Du entwickelst Strategien zur Kundenentwicklung, identifizierst neue ",
     "location": "Homeoffice",
     "posted_at": "2026-12-11T03:31:36+00:00",
-    "first_seen": "2026-12-11T13:10:47.365611+00:00"
+    "first_seen": "2026-12-11T13:10:47.365611+00:00",
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.ashbyhq.com/Perplexity/69a251e2-25be-48d1-b38a-f7282ca034aa": {
     "title": "Commercial Account Manager",
@@ -7919,7 +7928,8 @@
     "description": "Perplexity is seeking a proactive Commercial Account Manager to grow and retain our mid-tier customer base. You will own a book of active midsize customer accounts, driving seat expansion, cross-selling Perplexity's full product suite, and securing timely renewals. This role is ideal for entrepreneurial, resourceful sellers who thrive at higher velocity, love uncovering practical AI use cases across growing teams, and want to help build Perplexity's commercial account management playbook from the ground up.\n\nResponsibilities\n\n - Own and grow a book of mid-tier customer accounts, focusing on expansion revenue while protecting base renewals\n\n - Partner closely with Commercial and Enterprise AEs on clean post-close handoffs, and pick up high-potential smaller accounts that signal expansion interest\n\n - Prioritize your book using product usage signals, adoption health, and account potential to focus time on the highest-impact expansion opportunities\n\n - Run consultative use-case discovery with department leaders, operators, and economic buyers to expand seats and cross-sell new products across Perplexity's full suite\n\n - Build and deliver crisp, tailored product demonstrations that show customers new ways to get value from Perplexity\n\n - Lead the full expansion and renewal cycle from discovery and proposal through negotiation and close with speed and discipline\n\n - Partner with Customer Success to drive product adoption, resolve churn risks early, and convert strong usage into mu",
     "location": "San Francisco / Austin / New York City",
     "posted_at": "2026-12-10T23:52:50.699000+00:00",
-    "first_seen": "2026-12-11T13:10:47.365611+00:00"
+    "first_seen": "2026-12-11T13:10:47.365611+00:00",
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
   },
   "https://jobs.ashbyhq.com/ElevenLabs/4ea0ae60-6d14-46e7-b4b9-73afc03011fb": {
     "title": "Customer Incident Response Manager",
@@ -7928,6 +7938,123 @@
     "description": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\n\nWe have expanded from voice into three main platforms:\n\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n\n - ElevenAPI gives developers access to our leading AI audio foundational models.\n\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n\n\n\n\nHOW WE WORK\n\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is a",
     "location": "Remote / New York / London",
     "posted_at": "2026-12-10T20:59:38.226000+00:00",
-    "first_seen": "2026-12-11T13:10:47.365611+00:00"
+    "first_seen": "2026-12-11T13:10:47.365611+00:00",
+    "link_checked_at": "2026-12-12T13:16:39.108036+00:00"
+  },
+  "https://djinni.co/jobs/862249-vip-account-manager/": {
+    "title": "Vip Account Manager",
+    "url": "https://djinni.co/jobs/862249-vip-account-manager/",
+    "source": "Djinni",
+    "description": "VIP Account Manager в SectorAffiliates – Djinni Помилка Відкрити в застосунку Djinni We are a fast‑growing iGaming product operating across Tier‑1 markets and serving millions of users worldwide. Our team combines deep industry expertise, years of hands‑on experience, and a strong professional network - making us ambitious, highly capable, and ready to scale. We are looking for a VIP Account Manager who can build long-term relationships with high-value players, maximize retention and LTV, and deliver a personalized, top-tier gaming experience. Key Responsibilities: Manage and nurture a portfolio of high-value (VIP) players across Tier‑1 markets. Provide personalized, proactive support and tailor-made rewards (bonuses, cashback, exclusive promotions, and gifts) to boost player retention, loyalty, and LTV. Monitor VIP player activity, deposit trends, and gaming behavior to identify growth opportunities or churn risks early. Handle complex account, payment, and gameplay inquiries for VIP clients with top priority. Collaborate closely with Retention, CRM, Payments, and Risk/Anti-Fraud teams to ensure seamless VIP operations. Track performance metrics, analyze campaign effectiveness, and contribute to improving the overall VIP program. Requirements: 1–2+ years of experience as a VIP Account Manager or VIP Host in iGaming. Proven track record of retaining high-rollers and increasing player LTV in Tier‑1 markets. Exceptional communication, negotiation, and relationship-building skills with a strong customer-centric approach. English proficiency at B2+/C1 level (mandatory); additional Tier‑1 languages (e.g., German, French, Spanish, Portuguese) are a strong plus. Solid understanding of iGaming mechanics, bonus systems, payment methods, and responsible gaming practices. Analytical, proactive, and results-driven mindset with the ability to work independently. We offer: Competitive base salary plus an attractive, highly motivating performance-based bonus system. Work in an international Tier‑1 iGaming environment. Remote work format with flexible schedule. Opportunities for professional growth and skill development. Collaborative, multicultural team atmosphere. Необхідний досвід роботи в галузі Gambling 1 рік Вимоги до володіння мовами Англійська C1 – Просунутий Українська Носій мови Опубліковано 12 грудня 40 переглядів · 4 відгуки Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду Тільки віддалено Весь світ Країни, де розглядаємо кандидатів Англійська C1 – Просунутий Українська Носій мови Account Manager Зайнятість: Fulltime Домен: Gambling Стартап 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
+    "region": "Україна",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-teilzeit-oder-vollzeit-remote-berlin-126592": {
+    "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
+    "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-teilzeit-oder-vollzeit-remote-berlin-126592",
+    "source": "Arbeitnow",
+    "description": "Du willst keine Tickets abarbeiten, sondern Partnerschaften führen, die junge Menschen messbar weiterbringen? Und das in Vollzeit (100 %), komplett remote? Dann lies weiter. Worum es geht TEACHY ist ein junges, mehrfach ausgezeichnetes EdTech Unternehmen aus der Schweiz. Wir begleiten Kinder, Jugendliche und Lernende (in Deutschland: Auszubildende) mit 1:1 Training, Lernskills und intelligentem Matchmaking durch ihren Bildungsweg. Neben Familien arbeiten wir mit Schweizer Lehrbetrieben zusammen. Mit Sanitas zum Beispiel seit über fünf Jahren: rund 40 Lernende pro Jahr, Notensteigerungen von ein bis zwei Noten pro Person. Unser B2B Bereich ist noch jung, mit einer Handvoll starker Partner und viel Potenzial. Genau deshalb suchen wir dich: Du betreust unsere Partner und ihre Lernenden und gestaltest von Anfang an mit, wie dieser Bereich wächst. Am liebsten mit einem Hintergrund in Psychologie oder Pädagogik, denn du arbeitest nah an jungen Menschen und ihrer Entwicklung. Auf einen Blick 💶 42'000 bis 52'000 € brutto pro Jahr bei 100 % Vollzeit ⏰ Vollzeit (100 %), also 40 Stunden pro Woche 🏡 100 % remote aus Deutschland, einmal pro Quartal ein paar Tage in der Schweiz 📄 Unbefristete Festanstellung, Start ab sofort oder nach Vereinbarung Das machst du bei uns Du bist die Ansprechperson für unsere Bildungspartner: Berufsbildner:innen, HR Teams und die Lernenden selbst Du steuerst die Förderprogramme: Zeugnisse sichten, Bedarf erkennen, Programme aufsetzen, das Matchmaking mit unser",
+    "location": "Berlin",
+    "posted_at": "2026-12-11T22:17:23+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/2389fee8-6cad-4338-aa95-c418a08ca00d": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/2389fee8-6cad-4338-aa95-c418a08ca00d",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Romania.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Romania / Romania",
+    "posted_at": "2026-12-11T13:29:57.741000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/29c40db8-7f2b-41df-b034-5cde9f3bd1cb": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/29c40db8-7f2b-41df-b034-5cde9f3bd1cb",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Spain.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Spain / Spain",
+    "posted_at": "2026-12-11T13:27:08.489000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/2f926737-cfe8-4626-a053-e0863a2612c9": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/2f926737-cfe8-4626-a053-e0863a2612c9",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Belgium.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Belgium / Belgium",
+    "posted_at": "2026-12-11T13:32:26.342000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/4e3d21b7-b641-4f73-9644-e5990726dc0d": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/4e3d21b7-b641-4f73-9644-e5990726dc0d",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Netherlands.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Netherlands / Netherlands",
+    "posted_at": "2026-12-11T13:29:00.756000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/6fd56a19-6ad2-4846-b42a-d9c32fd1fc1e": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/6fd56a19-6ad2-4846-b42a-d9c32fd1fc1e",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Ireland.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Ireland / Ireland",
+    "posted_at": "2026-12-11T13:28:41.786000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/7c5875d1-6c17-4ea2-ba8b-01b299199b9d": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/7c5875d1-6c17-4ea2-ba8b-01b299199b9d",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Italy.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Italy / Italy",
+    "posted_at": "2026-12-11T13:29:38.458000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/7cc4bcc3-8ee6-44a4-91e1-d57ec8bb44f9": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/7cc4bcc3-8ee6-44a4-91e1-d57ec8bb44f9",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Switzerland.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Switzerland / Switzerland",
+    "posted_at": "2026-12-11T13:28:17.807000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/86f5b9be-4d37-4e74-ba08-58a5cd58fe23": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/86f5b9be-4d37-4e74-ba08-58a5cd58fe23",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in France.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "France / France",
+    "posted_at": "2026-12-11T13:27:54.888000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/a0ba5e3f-1083-4542-b44f-58fba0bb06d2": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/a0ba5e3f-1083-4542-b44f-58fba0bb06d2",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Portugal.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Portugal / Portugal",
+    "posted_at": "2026-12-11T13:29:18.263000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/acae728a-877b-4476-b376-4320e540022c": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/acae728a-877b-4476-b376-4320e540022c",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Germany.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Germany / Germany",
+    "posted_at": "2026-12-11T13:27:34.155000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
+  },
+  "https://jobs.lever.co/jobgether/e858f099-ac6e-4486-8bb0-e842ed7b1907": {
+    "title": "Key Account Manager, Food Service",
+    "url": "https://jobs.lever.co/jobgether/e858f099-ac6e-4486-8bb0-e842ed7b1907",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Turkey.\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.",
+    "location": "Turkey / Turkey",
+    "posted_at": "2026-12-11T13:31:37.657000+00:00",
+    "first_seen": "2026-12-12T13:19:01.817402+00:00"
   }
 }
