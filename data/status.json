@@ -1,4 +1,6 @@
 {
-  "stage": "fetching",
-  "updated_at": "2026-12-17T12:12:56.241408+00:00"
+  "stage": "scoring",
+  "updated_at": "2026-12-17T12:14:42.930148+00:00",
+  "found": 175,
+  "scored": 0
 }
