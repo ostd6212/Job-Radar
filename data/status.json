@@ -1,6 +1,7 @@
 {
-  "stage": "scoring",
-  "updated_at": "2026-12-18T03:37:26.447048+00:00",
+  "stage": "idle",
+  "updated_at": "2026-12-18T03:37:27.882459+00:00",
   "found": 6,
-  "scored": 6
+  "scored": 6,
+  "deferred": 0
 }
