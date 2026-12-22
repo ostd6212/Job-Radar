@@ -1,101 +1,4 @@
 {
-  "https://jobs.dou.ua/companies/oril/vacancies/374200/": {
-    "title": "Data Integration Specialist",
-    "url": "https://jobs.dou.ua/companies/oril/vacancies/374200/",
-    "source": "DOU",
-    "description": "Data Integration Specialist в ORIL, Львів, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію ORIL Всі вакансії компанії ORIL is a custom software development company dedicated to simplifying digital transformation. Our expertise lies in devising advanced tech solutions that enhance business processes and drive growth. We’re committed to delivering impactful results that positively shape the businesses we work with. Всі вакансії / Data Engineer / Львів 22 вересня 2026 Data Integration Specialist Львів, віддалено ORIL is looking for a Data Integration Specialist to lead and manage the data integration architecture of our AI-driven facilities management platform. The ideal candidate will possess strong expertise in optimizing data pipelines, resolving intricate integration issues, and ensuring uncompromising data quality. About the project A platform shaping the future of facilities management by connecting buildings, occupants, service providers, and operatives. It streamlines soft FM services so property managers and service providers can plan, source, and manage their portfolios more efficiently and at lower cost, delivering real-time transparency across every site. The ecosystem spans FM service workflows, IoT-connected building sensors, third-party FM platforms, mobile and web clients, and event-driven microservices. What will you do? Design, build, and maintain scalable data pipelines and integrations across internal microservices, third-party FM platforms, IoT sensors, and external APIs. Design and implement ETL/ELT pipelines on Azure Databricks, building on Delta Lake and Lakehouse architecture to ingest, model, transform, and serve structured and semi-structured data. Define and own the data modelling layer — schemas and domain models that keep data structured and validated before ingestion, avoiding raw data sprawl. Work with event-driven architectures (message queues, pub/sub, event streams) to enable real-time data propagation and workflow automation. Define and enforce data mapping, transformation rules, and validation standards across all data flows. Collaborate with backend engineers, product managers, and data stakeholders to translate integration requirements into robust solutions. Monitor integration health, set up alerting, and diagnose pipeline failures to maintain high availability and data fidelity. Document integration patterns, data contracts, and API specifications for the wider engineering team. Contribute to platform-wide data quality, observability, and reliability standards. What are we looking for? 4+ years of professional experience in a data integration, data engineering, or backend integration role. Hands-on experience with Azure Databricks for data engineering, pipeline orchestration, and large-scale transformations. Strong proficiency in Python for data engineering, pipeline development, and transformation logic. Strong understanding of data modelling, schema design, and data transformation patterns. Experience with relational and/or NoSQL databases (PostgreSQL, Cosmos DB, or similar). Understanding of distributed systems, microservices architectures, and cloud-native environments. High attention to detail and a strong sense of ownership over data quality and integration reliability. Comfort working across engineering, product, and business teams. English: Upper-Intermediate+ Nice to have: Experience with Azure Service Bus or similar event-driven messaging platforms (pub/sub, message queues, async workflows). Exposure to real-time streaming data and sensor telemetry workflows. Knowledge of data governance, lineage tracking, or observability tooling. We offer: Competitive compensation; Accounting support services; Flexibility to work from anywhere (fully remotely or in our office in Lviv); Comprehensive day-off policy, including public holidays and special even",
-    "region": "Україна",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-12-21T03:32:27.869020+00:00"
-  },
-  "https://jobicy.com/jobs/153898-technical-support-specialist-hospitality-german-speaking-all-genders": {
-    "title": "Technical Support Specialist (Hospitality) German speaking- all genders",
-    "url": "https://jobicy.com/jobs/153898-technical-support-specialist-hospitality-german-speaking-all-genders",
-    "source": "Jobicy",
-    "description": "Hi there! Thanks for stopping by  Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place. Lightspeed is looking for a Technical Specialist, Strategic Accounts in Germany. You will be mostly focused on K-Series, report into the Strategic Support Services Team Lead…",
-    "location": "Germany",
-    "posted_at": "2026-09-22T14:50:02+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-10-07T10:45:51.624290+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/0f9cfaa0-f402-4c57-bdb8-2ea4347260fb": {
-    "title": "Integration Specialist | Live Entertainment Company",
-    "url": "https://jobs.lever.co/jobgether/0f9cfaa0-f402-4c57-bdb8-2ea4347260fb",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Integration Specialist | Live Entertainment Company based in Spain. As an Integration Specialist, you’ll take ownership of business-critical integrations across a complex international technology environment. You’ll initially focus on Boomi-powered integration flows connecting core business, marketing, ticketing, and ERP platforms. Your work will ensure reliable data movement, stable system connectivity, and resilient integrations across critical internal systems. You’ll design and implement new integrations while continuously monitoring, troubleshooting, and improving existing connections. Working closely with IT, Product, Operations, developers, and external technology partners, you’ll help shape scalable integration architecture. The role offers significant ownership and visibility, with a direct impact on the reliability of essential digital infrastructure. You’ll join a fast-paced environment where strong technical expertise, clear communication, and structured documentation are essential to success.",
-    "location": "Spain / Spain",
-    "posted_at": "2026-09-23T01:15:45.761000+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-09-30T10:11:01.624171+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/0fe98591-f2ca-41b4-8e56-d007b9cfef5c": {
-    "title": "Integration Specialist | Live Entertainment Company",
-    "url": "https://jobs.lever.co/jobgether/0fe98591-f2ca-41b4-8e56-d007b9cfef5c",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Integration Specialist | Live Entertainment Company based in Germany. As an Integration Specialist, you’ll take ownership of business-critical integrations across a complex international technology environment. You’ll initially focus on Boomi-powered integration flows connecting core business, marketing, ticketing, and ERP platforms. Your work will ensure reliable data movement, stable system connectivity, and resilient integrations across critical internal systems. You’ll design and implement new integrations while continuously monitoring, troubleshooting, and improving existing connections. Working closely with IT, Product, Operations, developers, and external technology partners, you’ll help shape scalable integration architecture. The role offers significant ownership and visibility, with a direct impact on the reliability of essential digital infrastructure. You’ll join a fast-paced environment where strong technical expertise, clear communication, and structured documentation are essential to success.",
-    "location": "Germany / Germany",
-    "posted_at": "2026-09-23T01:15:26.360000+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-10-04T03:45:13.581128+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/2cfc02fe-e5b6-444c-af61-e8845fee854e": {
-    "title": "Integration Specialist | Live Entertainment Company",
-    "url": "https://jobs.lever.co/jobgether/2cfc02fe-e5b6-444c-af61-e8845fee854e",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Integration Specialist | Live Entertainment Company based in Netherlands. As an Integration Specialist, you’ll take ownership of business-critical integrations across a complex international technology environment. You’ll initially focus on Boomi-powered integration flows connecting core business, marketing, ticketing, and ERP platforms. Your work will ensure reliable data movement, stable system connectivity, and resilient integrations across critical internal systems. You’ll design and implement new integrations while continuously monitoring, troubleshooting, and improving existing connections. Working closely with IT, Product, Operations, developers, and external technology partners, you’ll help shape scalable integration architecture. The role offers significant ownership and visibility, with a direct impact on the reliability of essential digital infrastructure. You’ll join a fast-paced environment where strong technical expertise, clear communication, and structured documentation are essential to success.",
-    "location": "Netherlands / Netherlands",
-    "posted_at": "2026-09-23T01:13:58.175000+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-10-04T03:45:13.581128+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/951e548b-0edd-4e10-955d-70a6c6f8fab4": {
-    "title": "Integration Specialist | Live Entertainment Company",
-    "url": "https://jobs.lever.co/jobgether/951e548b-0edd-4e10-955d-70a6c6f8fab4",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Integration Specialist | Live Entertainment Company based in Switzerland. As an Integration Specialist, you’ll take ownership of business-critical integrations across a complex international technology environment. You’ll initially focus on Boomi-powered integration flows connecting core business, marketing, ticketing, and ERP platforms. Your work will ensure reliable data movement, stable system connectivity, and resilient integrations across critical internal systems. You’ll design and implement new integrations while continuously monitoring, troubleshooting, and improving existing connections. Working closely with IT, Product, Operations, developers, and external technology partners, you’ll help shape scalable integration architecture. The role offers significant ownership and visibility, with a direct impact on the reliability of essential digital infrastructure. You’ll join a fast-paced environment where strong technical expertise, clear communication, and structured documentation are essential to success.",
-    "location": "Switzerland / Switzerland",
-    "posted_at": "2026-09-23T01:14:41.087000+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-10-04T03:45:13.581128+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/bbb820fc-b074-424e-81fa-a6ab80169ad6": {
-    "title": "Integration Specialist | Live Entertainment Company",
-    "url": "https://jobs.lever.co/jobgether/bbb820fc-b074-424e-81fa-a6ab80169ad6",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Integration Specialist | Live Entertainment Company based in France. As an Integration Specialist, you’ll take ownership of business-critical integrations across a complex international technology environment. You’ll initially focus on Boomi-powered integration flows connecting core business, marketing, ticketing, and ERP platforms. Your work will ensure reliable data movement, stable system connectivity, and resilient integrations across critical internal systems. You’ll design and implement new integrations while continuously monitoring, troubleshooting, and improving existing connections. Working closely with IT, Product, Operations, developers, and external technology partners, you’ll help shape scalable integration architecture. The role offers significant ownership and visibility, with a direct impact on the reliability of essential digital infrastructure. You’ll join a fast-paced environment where strong technical expertise, clear communication, and structured documentation are essential to success.",
-    "location": "France / France",
-    "posted_at": "2026-09-23T01:15:01.541000+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-09-30T10:11:01.624171+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/e1fba129-0ec9-4d07-b940-17d7405f4536": {
-    "title": "Integration Specialist | Live Entertainment Company",
-    "url": "https://jobs.lever.co/jobgether/e1fba129-0ec9-4d07-b940-17d7405f4536",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Integration Specialist | Live Entertainment Company based in Ireland. As an Integration Specialist, you’ll take ownership of business-critical integrations across a complex international technology environment. You’ll initially focus on Boomi-powered integration flows connecting core business, marketing, ticketing, and ERP platforms. Your work will ensure reliable data movement, stable system connectivity, and resilient integrations across critical internal systems. You’ll design and implement new integrations while continuously monitoring, troubleshooting, and improving existing connections. Working closely with IT, Product, Operations, developers, and external technology partners, you’ll help shape scalable integration architecture. The role offers significant ownership and visibility, with a direct impact on the reliability of essential digital infrastructure. You’ll join a fast-paced environment where strong technical expertise, clear communication, and structured documentation are essential to success.",
-    "location": "Ireland / Ireland",
-    "posted_at": "2026-09-23T01:14:20.718000+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-09-30T10:11:01.624171+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/99835aec-8bd2-4e7a-8702-be963b853b0e": {
-    "title": "Senior Accountant - Technical Accounting",
-    "url": "https://jobs.lever.co/jobgether/99835aec-8bd2-4e7a-8702-be963b853b0e",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Accountant - Technical Accounting based in Germany. This role offers the opportunity to contribute to IFRS accounting and reporting within a global, fast-moving organization operating across international markets. You will take ownership of technical accounting research, contract assessments, accounting memos, and key reporting activities. The position combines technical accounting expertise with hands-on involvement in month-end close, consolidation, and external audits. You will work closely with Finance leadership, Corporate Accounting, Legal, Tax, FP&A, and business teams to assess complex transactions. Your work will help ensure accounting conclusions are well-supported, consistently applied, and aligned with applicable IFRS requirements. The role provides exposure to a broad range of accounting topics, including revenue, leases, impairment, provisions, consolidation, and related parties. It is well suited to an experienced accountant who brings strong judgment, attention to detail, and confidence working across a multinational environment.",
-    "location": "Germany / Germany",
-    "posted_at": "2026-09-23T03:12:33.638000+00:00",
-    "first_seen": "2026-09-23T02:51:12.096064+00:00",
-    "link_checked_at": "2026-10-04T03:45:13.581128+00:00",
-    "hidden": true
-  },
   "https://jobs.dou.ua/companies/kyivstar-tech/vacancies/374250/": {
     "title": "IT Support Engineer L2/L3 (BPMS system)",
     "url": "https://jobs.dou.ua/companies/kyivstar-tech/vacancies/374250/",
@@ -374,7 +277,7 @@
     "description": "Compensation: $900–1050 . Junior Technical Support Engineer в ICONIC21, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію ICONIC21 Всі вакансії компанії ICONIC21 is a premier provider of live dealer and casino games, offering a diverse and extensive portfolio designed to captivate and entertain. \n\n\nWhat sets ICONIC21 apart is its commitment to providing branded solutions tailored to each client’s unique needs, featuring dedicated studios and custom games that enhance the gaming experience. Всі вакансії / Support / віддалено 23 вересня 2026 Junior Technical Support Engineer віддалено ICONIC21 is a premier provider of live dealer and casino games, delivering a diverse and immersive portfolio for global markets. We create high-quality gaming experiences focused on innovation, reliability, and strong visual appeal. What sets ICONIC21 apart is our commitment to branded, tailor-made solutions. We develop dedicated studios, custom games, and promotional tools that align with each partner’s brand and business goals, enabling operators to stand out in a competitive landscape. Our portfolio covers live casino games, slot games, and virtual (RNG) products, all designed to maximize player engagement and long-term value. Every solution we deliver is built to elevate our partners’ brands and enhance the overall gaming experience. Responsibilities: Investigating production issues in collaboration with development teams. Applying configuration changes based on customer requests. Utilizing modern logging and monitoring tools. Communicating with the client’s customer support via chat and email. Drafting clear, professional written responses to B2B partners (operators/aggregators) explaining technical findings, root causes, and recommended resolutions Tracking production incidents and suggesting improvements. Reviewing game rules and mechanics to determine whether a reported round or payout was processed correctly Collaborating with the client’s customer support team. Working closely with development and QA teams. Troubleshooting web applications using tools like Grafana. Managing defects through the operational workflow. Handling configuration changes. Requirements: Experience in troubleshooting web applications. Ability to read and parse structured log data (JSON) and identify relevant events within large, noisy log files Understanding of REST API concepts (status codes, request/response bodies, timeouts, retries) to diagnose integration issues between systems (e.g., bet/win/cancel flows between provider and operator wallets) Familiarity with monitoring tools such as Grafana, Kibana, or similar. Strong communication skills. Upper-intermediate level of English. Nice to have: Experience with Bash, Python, Postman, SQL, Jira. Experience with both frontend and backend troubleshooting. Strong analytical and problem-solving skills. A self-starter who can work independently. Familiarity with iGaming game mechanics (rules logic) or willingness to learn them in depth Experience with regex or lightweight scripting for filtering/extracting data from large log dumps Experience with BI/reporting tools for pulling round-level data Familiarity with gRPC/WebSocket-based real-time systems is a plus, since much of the client-side telemetry in this domain streams over these protocols rather than plain REST We offer: 21 working days of paid annual leave to support work—life balance. 15 paid, documented sick leave days per year. 5 flexible days per year for personal needs. Flexible work format: a comfortable office in Kyiv or Bucharest, or the option to work remotely. A professional and supportive team with strong expertise and a collaborative culture. Opportunities for professional growth and development within an international and fast-growing company. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі ",
     "region": "Україна",
     "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/integration-solutions-engineer-remote-eu-koln-379113": {
     "title": "Integration Solutions Engineer (m/w/d) – Remote (EU)",
@@ -747,7 +650,7 @@
     "location": "Anywhere",
     "posted_at": "2026-09-24T04:55:07+00:00",
     "first_seen": "2026-09-24T08:57:20.035964+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://stripe.com/jobs/search?gh_jid=8175647": {
     "title": "Integration Engineer (Metronome) ",
@@ -757,7 +660,7 @@
     "location": "Remote",
     "posted_at": "2026-09-24T12:35:31+00:00",
     "first_seen": "2026-09-25T02:57:54.886789+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.ashbyhq.com/openai/2348230a-295f-434d-9b16-653e01ddbd0b": {
     "title": "Dedicated Support Engineer - San Francisco",
@@ -767,7 +670,7 @@
     "location": "San Francisco",
     "posted_at": "2026-09-24T21:20:50.887000+00:00",
     "first_seen": "2026-09-25T02:57:54.886789+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://djinni.co/jobs/770405-technical-support-specialist-middle-senior/": {
     "title": "Technical Support Specialist Middle Senior",
@@ -776,7 +679,7 @@
     "description": "Technical Support Specialist (Middle/Senior) в Diya – Djinni Помилка Відкрити в застосунку Djinni Diya is a successful Ukrainian IT company providing full-service IT solutions for small and medium businesses across the world. Our company has a strong professional background in providing remote technical support services to companies across different industries helping them deliver excellent customer experience. We are a friendly crowd of it-savvies. Working shoulder to shoulder in a virtual crew gives us the flexibility to provide better solutions and exceed our customers’ expectations. написати: Founded in 2015 in Ukraine, with a representative office in Estonia, Diya has grown into a global IT solutions provider and a proud part of Euvic Group. We help small and medium-sized businesses optimize operations, enhance security, and establish a strong digital presence. Over the past decade, we have built a reputation as a trusted technology partner, a Microsoft partner, delivering tailored IT solutions that drive efficiency, innovation, and growth. We are expanding our team and looking for a Level 2 Engineer who is passionate about cloud technologies and automation. If you have a strong background in the Microsoft ecosystem and want to work on international projects, we’d love to have you on board! Key Responsibilities: Set up and maintain services primarily within Microsoft 365 and Azure environments. Infrastructure Availability. Proactively ensure high levels of systems availability and performance for our clients. Automation. Write and maintain custom PowerShell scripts to increase efficiency and reduce manual intervention. Documentation. Create and maintain technical documentation, procedural guides, and operational reports. Qualifications & Requirements: Microsoft Stack. Proven experience administering M365 (Admin Center, Exchange, Azure AD/Entra ID, Intune, Licensing) and Windows Server. Core Services. Strong knowledge of AD, GPO, DNS, ADFS, and networking basics. Troubleshooting. Ability to diagnose complex issues in a Windows environment using event logs and diagnostic tools. Scripting. Solid proficiency in PowerShell for task automation. English. Minimum Intermediate level (written and spoken) for professional communication. Education. Higher education in Information Technology or a related field. Will be a plus: Relevant certifications (e.g., Microsoft Certified: Azure Administrator Associate, M365 Certified). Experience with API services. Basic knowledge of Python or .NET. What We Offer: Remote job. We operate in two weekly rotating shifts: Morning (07:00 – 15:00) and Evening (15:00 – 23:00). Professional Certification. We provide full sponsorship and support for obtaining Microsoft 365, Azure, and other relevant industry certifications. We provide a corporate English tutor to help you level up your communication skills for international projects. Comprehensive healthcare insurance and gym membership compensation. Access to professional psychological consultations to support your well-being. Real career opportunities, paid training. Paid vacation and sick leave. Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 24 вересня 2025 · Оновлено 25 вересня 565 переглядів · 10 відгуків Активність рекрутера: Дуже висока Відповідали позавчора Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        2 років досвіду Тільки віддалено Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Sysadmin Зайнятість: Fulltime Домен: Other Сервісна компанія Активність рекрутера: Дуже висока Відповідали позавчора 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-09-25T09:18:21.879830+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://djinni.co/jobs/824093-technical-support-specialist-l3/": {
     "title": "Technical Support Specialist L3",
@@ -785,7 +688,7 @@
     "description": "Technical Support Specialist (L3) в Diya – Djinni Помилка Відкрити в застосунку Djinni Diya is a successful Ukrainian IT company providing full-service IT solutions for small and medium businesses across the world. Our company has a strong professional background in providing remote technical support services to companies across different industries helping them deliver excellent customer experience. We are a friendly crowd of it-savvies. Working shoulder to shoulder in a virtual crew gives us the flexibility to provide better solutions and exceed our customers’ expectations. написати: Founded in 2015 in Ukraine, with a representative office in Estonia, Diya has grown into a global IT solutions provider and a proud part of Euvic Group. We help small and medium-sized businesses optimize operations, enhance security, and establish a strong digital presence. Over the past decade, we have built a reputation as a trusted technology partner, a Microsoft partner, delivering tailored IT solutions that drive efficiency, innovation, and growth. Now we are looking for a Technical Support Engineer L3. Responsibilities: Set up and maintain various services and support tools, primarily Microsoft 365/Azure. Proactively ensure the highest levels of systems and infrastructure availability for our clients. Write and maintain custom scripts to increase system efficiency and reduce human intervention time on tasks. Providing operational support, including procedural documentation and relevant reports. Support and administer Azure SQL databases. Work with API services. Requirements: Deep knowledge of operating systems: Practical experience in administering Azure, Microsoft 365 and Windows Server. Understanding of the architecture and specifics of each operating system, including deep knowledge of Linux. Experience with command-line interfaces and graphical user interfaces of OS. Troubleshooting and support skills: Experience in solving complex problems in Windows environment. Ability to analyze event logs and other tools to diagnose issues. Security and access management: Understanding of principles and methods of security in Windows environment. Experience with authentication and authorization mechanisms. Automation and scripting: Ability to write PowerShell scripts. Communication skills and teamwork: Good communication skills for working with clients and colleagues. Ability to effectively document processes and solutions. Education and certifications: Higher education in the field of information technology or a related area. Certifications from vendors confirming knowledge and skills in Windows and Linux administration (e.g., Microsoft Certified: Azure Administrator Associate). Qualifications: Knowledge of Azure SQL databases. Experience working with API services. A minimum of 5 year experience as an IT administrator with a primary responsibility of managing Microsoft Windows systems. Experience with Microsoft 365 and Azure platforms. Strong knowledge of administration and configuration of Windows servers and basic services (AD, GPO, DNS, ADFS, etc.). Knowledge of ticketing systems, monitoring, managed antivirus, and backup solutions. Demonstrated ability to generate and maintain technical documentation. Solid knowledge of PowerShell scripting and command-line management. Microsoft 365 Certification is a plus. A minimum Intermediate English language level is required. What we offer: Comfortable work environment, remote work. Competitive salary. Paid vacation and sick leave. Healthcare insurance and gym. Training and useful experience. Work in a young and friendly team. Career opportunities and professional growth. Необхідний досвід з навичками Microsoft Azure 2.5 роки Microsoft 365 2.5 роки Windows Server 3 роки Active Directory 3 роки PowerShell 2 роки Linux 1 рік Azure SQL 2.5 роки API Integration 2.5 роки + ще 3 Information Security, Системне Адміністрування, Networking, MySQL, Troubleshooting + ще 3 CentOS, Network administration, DHCP Вимог",
     "region": "Україна",
     "first_seen": "2026-09-25T09:18:21.879830+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/customs-support-group/remote-ai-integration-automation-engineer-ger-32348": {
     "title": "AI Integration & Automation Engineer (m/w/d) GER",
@@ -805,7 +708,7 @@
     "description": "Python Integration Engineer в Broscorp – Djinni Помилка Відкрити в застосунку Djinni Привіт👋 Ми шукаємо Python Integration Engineer , який допоможе розвивати та підтримувати інтеграції на базі Airtable. Проєкт працює з даними багатьох бізнесів, що використовують Airtable як ядро своїх процесів — нон-профіти, освітні бізнеси, виробництво. Потрібно розробляти нові та підтримувати вже існуючі інтеграції, а також займатись хитрішими автоматизаціями: наприклад, ШІ-аналіз планів будівель, розрахунок оптимального графіку робіт тощо. Часом — розробляти нові візуалізації для платформи. 🔍 Кого шукаємо 📌 Must have : 1+ рік досвіду комерційної розробки Впевнене володіння Python Досвід роботи з Airtable Досвід використання Claude Code в щоденній розробці Вміння зрозуміти реальну потребу бізнесу за технічним запитом Вміння розпізнати, коли ШІ видає «пургу» замість коректного рішення Англійська Intermediate+ Що з нас: Повна зайнятість, гнучкий 8-годинний графік Повністю віддалена робота Мінімум бюрократії Техніка та ПЗ за потреби 🎁 Бенефіти: Медичне страхування 24 дні відпустки + 10 лікарняних Компенсація навчання — $100/міс 📌 Процес рекрутингу: Тест на англійську (20 хв) Співбесіда Необхідний досвід з навичками Airtable 1 рік Low-Code 6 місяців Python 1 рік Claude Code 6 місяців Вимоги до володіння мовами Англійська B1 – Середній Українська Носій мови Опубліковано 25 вересня 136 переглядів · 14 відгуків Відповідали вчора Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду Тільки віддалено Україна Країни, де розглядаємо кандидатів Англійська B1 – Середній Українська Носій мови Python Airtable 1 рік Low-Code 6 місяців Python 1 рік Claude Code 6 місяців Зайнятість: Fulltime Домен: Other Сервісна компанія Є тестове завдання Відповідали вчора 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-09-26T03:00:54.245549+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.dou.ua/companies/squad/vacancies/374656/": {
     "title": "Intern (L1 Technical Support Engineer)",
@@ -814,7 +717,7 @@
     "description": "Compensation: $600–900 . Intern (L1 Technical Support Engineer) в SQUAD, Київ, Львів, віддалено | DOU Рої автономних дронів вже скоро? Дізнаємося на DOU Live → × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію SQUAD Всі вакансії компанії Our company is built by people and for people who believe that the synergy of outstanding individuals gathered together can tackle any global challenge. We value who you are so get on board and let’s make this world a better place. Всі вакансії / Support / Київ 25 вересня 2026 Intern (L1 Technical Support Engineer) Київ, Львів, віддалено Team Summary Our Engineering Support Team is a key element in the device launch process. We assist stakeholders by monitoring performance metrics and providing on-demand reporting that directly enables critical product decisions. Job Summary We are looking for a highly responsible, detail-oriented, and passionate Intern Tech Support Engineer to join our team. In this role, you will work with terabytes of data from tens of device models deployed to millions of active users in the field. Operating within a fast-paced environment and a tight release schedule, you will run SQL queries, triage tickets, and ensure data accuracy according to established guidelines. Our team actively leverages modern tech: our workflow heavily relies on intense AI tool usage, including advanced prompting and sub-agentic workflows, so a candidate eager to work alongside AI tools will thrive here. Responsibilities and Duties — Assist the team with performance monitoring and generate reports using existing instructions and clear formatting guidelines. — Perform basic triaging of incoming tickets and investigate metric anomalies. — Gather and organize input data for engineers (such as device lists, environment setups, and metric patterns). — Follow process instructions and carefully verify your output before submitting it for review or sharing it with stakeholders. Qualifications and Skills — Good understanding of SQL basics to write simple queries and pull necessary data. — Experience with Jira, Confluence, Slack, and Google Workspace (Google Sheets, Docs). — High attention to detail, strong sense of responsibility, self-motivation, and the ability to ask questions when encountering new areas. — At least an Intermediate level in both written and spoken English (B1). Nice to have — Basic experience with data & analytical tools (Amazon Redshift, AWS Athena, Tableau, Splunk). — Basic scripting skills (Python, Bash) for task automation. — Familiarity with AI tools / basic prompting to speed up routine work We offer multiple benefits that include — The environment of equal opportunities, transparent and value-based corporate culture, and an individual approach to each team member — Competitive compensation and perks. — Gig-contract (6 months) — 21 paid vacation days per year, paid public holidays according to Ukrainian legislation — Medical insurance is provided from day one. Sick leaves and medical leaves are available — Remote working mode is available within Ukraine only — Free meals, fruits, and snacks when working in the office. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі вакансії для початківців Junior Technical Support Manager в UniTalk , $600–900 , Київ Trainee User Acquisition Manager (Meta Ads) в expla , Київ Customer Support Specialist в HealthJoy , $900–1050 , віддалено IT Support Specialist в HealthJoy , Дніпро Marketing Manager в DOU.ua , віддалено Lead Generation Specialist в Solid Software , віддалено Corporate Business Intern в UKRSIBTECH , Київ Payment Operations Manager — Platform в SKELAR , Київ Всі вакансії для початківців Схожі вакансії Customer Support Specialist (Prom) в EVO , Київ, віддалено Support Specialist (Dispute Resolution) Prom в EVO , Київ, віддалено Dispute Resolution Specialist (Prom.ua) в EVO , $750–850 , Київ IT Support Specialist (Onboarding & Asset Management) в DK NEJET , Киї",
     "region": "Україна",
     "first_seen": "2026-09-26T03:00:54.245549+00:00",
-    "link_checked_at": "2026-12-19T03:29:11.598963+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-software-engineer-computer-use-integrations-berlin-342698": {
     "title": "Software Engineer (Computer Use & Integrations) (m/w/d)",
@@ -4985,7 +4888,7 @@
     "description": "Compensation: $1300–1800 . Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON) в QA Madness, віддалено | DOU 🥇Проголосуй за свого роботодавця. Твій голос — це той самий missing data point. × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію QA Madness Всі вакансії компанії QA Madness is a European IT service company with a strong focus on QA and cyber security. Company’s mission is to help businesses around the world release better digital products. Всі вакансії / QA / віддалено 9 листопада 2026 Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON) віддалено We’re open to candidates with an Integration QA background who have hands-on experience with Magento, APIs, and B2B integrations. This role combines integration testing, technical troubleshooting, and customer support — it is not a classic manual or automation QA position. Candidates with experience in Integration QA, Magento QA, or technical support for e-commerce platforms are welcome to apply. Work type: Remote Technical level: Middle Job category: Technical Support / Integrations English level: Advanced (C1) Responsibilities Troubleshoot PunchOut, order, and invoice integration issues by analyzing cXML/JSON messages, HTTP responses, and system logs. Support and test integrations between Magento-based supplier catalogs and customer eProcurement systems. Analyze API requests and responses to identify integration errors. Reproduce technical issues, identify root causes, and document findings for the development team. Manage customer support tickets from initial triage through resolution. Explain technical issues and solutions to customers in clear, professional English. Answer technical questions from prospects and support sales conversations and RFP responses. Maintain accurate customer records, support notes, and activity in CRM and ticketing systems. Coordinate with Engineering and other internal teams to resolve complex issues. Required Skills Hands-on experience with Magento / Adobe Commerce . Practical experience with JSON and cXML , including reading, writing, and debugging messages independently. Working knowledge of PunchOut and eProcurement workflows . Experience in technical support, QA, integration support, solutions engineering, implementation, or a similar technical role. Understanding of REST APIs, HTTP status codes, headers, and authentication. Experience using Postman or curl to test API requests. Ability to investigate issues using logs, reproduce bugs, and document findings for developers. Advanced written English (C1), with the ability to explain technical issues clearly to customers. Experience working with CRM and ticketing systems. Nice to Have Experience with SAP Ariba, Coupa, or Taulia. Experience with Shopify or BigCommerce. Familiarity with software licensing and customer agreements. Experience in a B2B SaaS, e-commerce, or marketplace environment. What We Offer: Competitive salary in USD or EUR and good compensation package; Corporate English courses; Personal time off (20 calendar days of paid vacation, 12 paid sick leaves); Health insurance; Remote work opportunity; Necessary equipment to perform work tasks; The ability to focus on your work: a lack of bureaucracy and micromanagement (no tracking tools). Interview Process Step 1: Screening interview with a Tech Recruiter Step 2: Interview with technical specialists Step 3: Client interview Please note, this job is a full-time position, and it is relevant only if you meet all requirements. Any candidate who fails to meet the requirements will not be considered for the job. Your application will be considered only once you have completed the questionnaire and uploaded your CV in English. (Click on the hyperlink or copy link into your Internet browser.) Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі QA вакансії QA\\QC Embedded Hardware Engineer в NDA Recruitment , Київ Embedded T",
     "region": "Україна",
     "first_seen": "2026-11-10T05:36:45.425768+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://djinni.co/jobs/857504-games-account-manager/": {
     "title": "Games Account Manager",
@@ -4994,7 +4897,7 @@
     "description": "Games Account Manager в TrueLabel – Djinni Помилка Відкрити в застосунку Djinni We are looking for a tech-savvy B2B Casino Operations Specialist to support partner operators, manage game configurations, and ensure seamless day-to-day operations. ⚙️ Your Tasks: Operator Onboarding & Support: Conduct onboarding for B2B operators on Games functionality in Back Office and provide ongoing consultations on its usage; Game Configuration: Adjust game settings (e.g., min/max bets, RTP, etc.) according to operator requests; Big Wins Management: Process verification requests and coordinate marketing activities for Big Wins; Promo Coordination: Log operator requests for participation in promotional campaigns and pass the information to the Promo Manager; Incident Response: React promptly to operational incidents and system alerts; Troubleshooting: Resolve technical issues and restore game provider functionality during system failures or downtime; Data Provisioning: Gather and provide necessary information and reports upon request; B2B Operations: Handle various other operational B2B requests and day-to-day inquiries. 👤 Our Criteria: Experience: 1+ years of experience in the iGaming industry, specifically focusing on casino operations, product management, or game analytics; Casino Knowledge: Understanding of slot mechanics, live casino dynamics, casino mathematics (RTP, volatility, hit frequency), and player psychology; Analytical Mindset: Strong proficiency in working with data, using tools like Excel, Google Analytics, Tableau, or PowerBI to make data-backed decisions; Detail-Oriented: A sharp eye for UX/UI and the overall aesthetic presentation of the casino lobby; Tech-Savvy: Experience working with top casino back-office platforms, CMS, and bonus engines. 💪 Nice to have: Ticketing Systems: Experience working with Jira, Zendesk, Confluence, or similar issue-tracking and knowledge-base tools; Platform Familiarity: Previous experience working with major iGaming aggregators or back-office platforms (SoftSwiss, Soft2bet etc.); Data Handling: Advanced Excel skills for faster data gathering and reporting for B2B clients; B2B Account Management: Prior background in B2B technical support, VIP customer service, or Account Management within the iGaming industry 💼 Our Offer: Flexible work setup — work remotely or from the office, we focus on results, not location; Support for a comfortable work environment — we compensate coworking expenses and EcoFlow power stations to help our team stay productive during power outages in Ukraine; Unlimited vacation and sick leave , because we trust our people to manage their time responsibly; Relocation support for team members who want to move; Regular performance-based bonuses that reward individual and team impact; Learning support — we cover 50% of professional courses and development programs ; Language & wellbeing support — we cover 50% of English classes and psychological consultations ; Career growth opportunities — we prioritize internal promotions and development; Team culture that actually feels like one — regular gifts, company merch, and team events throughout the year; Real impact — we are small enough for every voice to be heard and big enough to turn great ideas into action quickly. Необхідний досвід роботи в галузі Gambling 1 рік Вимоги до володіння мовами Англійська B1 – Середній Українська Носій мови Опубліковано 10 листопада 4 перегляди · 0 відгуків Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        2 років досвіду Тільки віддалено Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська B1 – Середній Українська Носій мови Account Manager Зайнятість: Fulltime Домен: Gambling Продуктова компанія 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-10T14:08:44.019078+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/remote-technical-account-manager-46886": {
     "title": "Technical Account Manager",
@@ -5025,7 +4928,7 @@
     "description": "SAP Integration Suite (CPI) Consultant в Talentuch – Djinni Помилка Відкрити в застосунку Djinni About the Role A global enterprise undergoing a large-scale digital transformation initiative is looking for an experienced SAP Integration Suite (CPI) Consultant to join its integration team. This position is ideal for a hands-on SAP integration professional with solid experience in SAP Cloud Integration (CPI), developing and maintaining integration solutions across SAP and non-SAP environments. The successful candidate will contribute to the development, implementation, and support of integration services, ensuring reliable connectivity between business-critical applications and platforms. What You'll Do Develop, configure, and maintain integration flows using SAP Integration Suite (CPI). Build and enhance iFlows connecting SAP applications with third-party and cloud-based platforms. Implement message mappings, data transformations, and integration scenarios. Participate in integration projects, from technical requirements gathering and development through testing and deployment. Monitor integration processes and troubleshoot technical issues in existing interfaces. Support production integrations and help ensure their stability and performance. Work with SAP functional teams, developers, and other technical stakeholders. Follow established integration standards, security practices, and development guidelines. Contribute to continuous improvements of existing integration solutions. Required Qualifications Professional Experience 4–5+ years of hands-on experience with SAP Cloud Integration (CPI) / SAP Integration Suite. Experience developing and maintaining integration flows (iFlows). Practical experience integrating SAP and non-SAP applications. Experience with message mappings, data transformations, and API-based integrations. Understanding of the integration development lifecycle, including testing, deployment, and troubleshooting. Experience supporting and maintaining integrations in production environments. Good problem-solving and analytical skills. Technical Expertise Practical knowledge of SAP Business Technology Platform (BTP) and SAP Integration Suite. Hands-on experience with: iFlows development and configuration. Message mappings. Data transformations. Groovy scripting. Good understanding of integration technologies and protocols: REST APIs and SOAP Services. OData. IDoc. XML and JSON. Familiarity with connectivity, authentication, and security concepts within SAP BTP. Understanding of integration patterns and communication between enterprise applications. Soft Skills Ability to work independently and take ownership of assigned technical tasks. Good communication and collaboration skills. Strong analytical thinking and troubleshooting abilities. Proactive approach to problem-solving. Ability to work effectively within an international, cross-functional team. Nice to Have Exposure to SAP S/4HANA environments. Experience with SAP PI/PO or related integration technologies. Familiarity with SAP PI/PO to SAP Integration Suite migration projects. Experience with hybrid integration environments (cloud and on-premise). Understanding of enterprise integration architecture and best practices. Необхідні навички SAP CPI, SAP BTP, SAP Integration Suite Вимоги до володіння мовами Англійська B2 – Вище середнього Опубліковано 11 листопада 10 переглядів · 0 відгуків Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        4 років досвіду Тільки віддалено Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього SAP Зайнятість: Fulltime Домен: SaaS Аутстафінгова компанія 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-11T04:08:35.711196+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.lever.co/jobgether/00db19d8-c89a-49b6-bff4-10f935701715": {
     "title": "Account Manager",
@@ -5450,7 +5353,7 @@
     "location": "France",
     "posted_at": "2026-11-13T07:40:32+00:00",
     "first_seen": "2026-11-13T13:47:59.866568+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobicy.com/jobs/161748-account-manager-18": {
     "title": "Account Manager",
@@ -5460,7 +5363,7 @@
     "location": "Europe",
     "posted_at": "2026-11-13T07:39:22+00:00",
     "first_seen": "2026-11-13T13:47:59.866568+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.lever.co/jobgether/0e06f357-bf7f-4232-8457-09b15584f3be": {
     "title": "Account Manager",
@@ -5569,7 +5472,7 @@
     "location": "Berlin",
     "posted_at": "2026-11-13T19:30:41+00:00",
     "first_seen": "2026-11-14T04:31:46.527778+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://himalayas.app/companies/mozilla/jobs/senior-software-engineer-os-integration-5113112657?utm_source=api": {
     "title": "Senior Software Engineer, OS Integration",
@@ -5579,7 +5482,7 @@
     "location": "Spain",
     "posted_at": "2026-11-14T01:48:45+00:00",
     "first_seen": "2026-11-14T04:31:46.527778+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-software-engineer-computer-use-integrations-berlin-434731": {
     "title": "Software Engineer (Computer Use & Integrations) (m/w/d)",
@@ -5589,7 +5492,7 @@
     "location": "Remote job",
     "posted_at": "2026-11-14T06:31:30+00:00",
     "first_seen": "2026-11-14T12:51:47.722823+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/customs-support-group/remote-ai-integration-automation-engineer-ger-128389": {
     "title": "AI Integration & Automation Engineer (m/w/d) GER",
@@ -5618,7 +5521,7 @@
     "location": "San Francisco / Austin / New York City",
     "posted_at": "2026-11-17T00:58:23.654000+00:00",
     "first_seen": "2026-11-17T06:02:17.305800+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.ashbyhq.com/openai/e0e05de8-e313-4249-bb84-2a44b2ed6d8e": {
     "title": "Dedicated Support Engineering Lead",
@@ -5628,7 +5531,7 @@
     "location": "San Francisco",
     "posted_at": "2026-11-17T03:48:28.044000+00:00",
     "first_seen": "2026-11-17T06:02:17.305800+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.ashbyhq.com/ElevenLabs/dc9950e5-88da-4070-8fa2-c1813f24fe94": {
     "title": "Account Manager - Nordics ",
@@ -5648,7 +5551,7 @@
     "description": "Compensation: $2000–2500 . L2 Technical Support Engineer в Geniusee, за кордоном, віддалено | DOU 📊 Хочете бачити реальні оцінки ІТ-компаній? Поділіться своєю думкою за 5 хвилин 📝 × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Geniusee Всі вакансії компанії Geniusee is a Ukrainian software engineering and AI company building digital products for clients across the US, UK, and EU. Since 2017, we’ve delivered projects in FinTech, EdTech, Real Estate, Manufacturing, Retail, and other industries. Our approach combines modern technologies, a data-driven mindset, and well-structured delivery processes. Всі вакансії / Support / за кордоном 17 листопада 2026 L2 Technical Support Engineer за кордоном, віддалено At Geniusee, we help businesses thrive through technology partnerships and strengthen the engineering community by sharing knowledge and creating opportunities 🙌 We live by our values: Continuous Growth, Team Synergy, Taking Responsibility, Conscious Openness, and Result-Driven Mindset . Here, you’ll find a safe, inclusive, and supportive environment where your voice is heard, and feedback is welcome 🤗 Whether you want to work from home or from our offices in Kyiv / Lviv / Warsaw with stable electricity and Wi-Fi, we’ve got you covered. Join us and make an impact 💜 Description We are looking for an L2 Technical Support Engineer with strong video streaming (OTT) expertise to cover night and weekend on-call shifts for a video streaming platform. Requirements ● 2+ years of commercial experience in video streaming: HLS/DASH (including Low Latency), DRM (Widevine, FairPlay, PlayReady) ● Hands-on debugging of video players on Web, iOS/tvOS, Android and Smart TVs ● Strong JavaScript, browser DevTools and network trace analysis ● Programming/scripting in Python, Go or Java; solid experience with APIs and SDKs ● Experience with ffmpeg ● Experience with logs and monitoring tools (Grafana, Coralogix or similar) ● Fluent English (B2+/C1): direct communication with enterprise customers and participation in escalation calls ● Readiness for the on-call schedule described below Responsibilities ● Respond to PagerDuty alerts and high-priority customer tickets in Zendesk within agreed SLAs ● Reproduce issues, e.g. by creating small test pages or scripts against the client’s APIs and SDKs ● Analyze logs, manifests and network traces to narrow down the root cause ● Provide the customer with an initial, technically sound response and own the ticket up to that point ● Escalate confirmed or suspected bugs and infrastructure issues to the Engineering on-call team via Jira or PagerDuty, with clear documentation ● Provide eyes-on-glass monitoring during major live events (e.g. sports broadcasts), announced in advance Nice to have ● Live ingest via SRT/RTMP ● VOD encoding ● Experience with PagerDuty, Zendesk, Jira ● Previous L2/L3 support or on-call experience ● Background as a video player developer, support/solutions engineer at a video vendor, or QA on OTT projects Working conditions ● On-call schedule: Monday to Friday 00:00–05:30 CET, plus Saturday and Sunday 24 hours ● Reactive on-call: no constant screen monitoring; you respond to PagerDuty alerts and high-priority tickets ● Response time: within 30 minutes for Blocker incidents; other priorities per the client’s SLAs ● Workload: ~10—20 tickets/incidents and up to ~80 hours of active work per month ● Eyes-on-glass monitoring during major live events (e.g. sports broadcasts), announced in advance ● Shared coverage with a backup engineer, so nights and weekends stay covered during vacations and sick leave ● Fully remote ● 1–2 weeks of onboarding What will you get: Career growth & projects ● Competitive salary based on your skills and experience, and a benefits package. ● Professional development support. ● A modern tech stack across challenging, long-term projects. Work environment & flexibility ● Remote work from anywhere in the world or in one of ou",
     "region": "Україна",
     "first_seen": "2026-11-17T15:50:23.919010+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.fr/jobs/companies/patrique-mercier-recruitment-fr/german-speaking-technical-support-customer-experts-work-remote-in-greece-france-473465": {
     "title": "German Speaking Technical Support Customer Experts - Work Remote In Greece",
@@ -5658,7 +5561,7 @@
     "location": "France",
     "posted_at": "2026-11-17T11:20:23+00:00",
     "first_seen": "2026-11-17T15:50:23.919010+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.ashbyhq.com/ElevenLabs/71cf2fcc-ec19-45dd-b6c6-439f702779bb": {
     "title": "Account Manager - Poland ",
@@ -6035,7 +5938,7 @@
     "description": "Compensation: $1500-3000 . Account Manager в Sales'Up – Djinni Помилка Відкрити в застосунку Djinni About the Company Sales'Up is a leading Creatio implementation partner, helping enterprise clients across FMCG, Agro, Finance and Pharma transform their business processes. Over 8+ years, we've delivered 100+ successful CRM projects and built our own industry-specific products: Data Management, FMCG Management, and Agro Management — used by market leaders. We're a team of 50+ professionals, growing fast and building a culture where modern AI tools are part of everyday work. Join us to grow together! Role We are looking for a Account Manager (Customer Growth Manager) to join our team and manage a portfolio of enterprise clients. You'll be the trusted point of contact for C-level and IT decision-makers at market-leading companies, building long-term partnerships and directly shaping how our clients grow with us. Responsibilities: Maintaining and developing long-term relationships with the company's existing enterprise clients Regular communication with clients (C-level, IT directors, business unit heads) to identify new needs and collaboration opportunities Conducting meetings, review sessions, and customer satisfaction analysis Organizing and participating in informal client meetings (business lunches, dinners, industry events) to build long-term partnerships Preparing client development plans (Account Plans) and managing active projects together with the delivery team Participating in the creation and promotion of additional products and services (upsell / cross-sell) in complex, multi-stakeholder deals Overseeing contract execution, invoicing, license renewals, and SLAs Maintaining the full history of communications in Creatio CRM — updating the contact map, logging meetings, ideas, and plans Requirements: Higher education in business, IT, marketing, economics, or a related field 3+ years of experience working with enterprise clients in Account Management, IT sales, or consulting Understanding of IT solutions, digital transformation trends, and the specifics of implementing enterprise systems (ERP, CRM, process automation, etc.) Experience navigating complex client organizational structures and multi-level stakeholders (C-level, IT, procurement, business units) Excellent negotiation skills and experience managing contractual relationships (contracts, SLAs, license renewals) English — Upper-Intermediate level or higher Experience working with CRM systems (Creatio or similar) High level of self-organization, strategic thinking, and accountability We offer: Competitive salary Professional development through internal and external training programs Transparent model of professional and career growth Option to work in the office or remotely English language courses Необхідний досвід з навичками IT sales 3 роки International Sales 1 рік Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 17 серпня · Оновлено 20 листопада За 30 днів: 40 переглядів · 7 відгуків За весь час: 265 переглядів · 90 відгуків Активність рекрутера: Низька Відповідали 3 тижні тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        3 років досвіду Віддалена робота, Гібридний формат роботи Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Sales IT sales 3 роки International Sales 1 рік Зайнятість: Fulltime Домен: SaaS Продуктова компанія Активність рекрутера: Низька Відповідали 3 тижні тому 📊 $1500-3000 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-20T14:46:24.829083+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.co.uk/jobs/companies/tangible/support-engineer-ai-driven-us-timezone-london-38118": {
     "title": "Support Engineer - AI-Driven (US Timezone)",
@@ -6045,7 +5948,7 @@
     "location": "London",
     "posted_at": "2026-11-20T09:30:53+00:00",
     "first_seen": "2026-11-20T14:46:24.829083+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobicy.com/jobs/163631-application-integration-developer-2": {
     "title": "Application Integration Developer",
@@ -6055,7 +5958,8 @@
     "location": "Europe",
     "posted_at": "2026-11-21T10:34:19+00:00",
     "first_seen": "2026-11-21T14:01:59.781321+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00",
+    "hidden": true
   },
   "https://jobicy.com/jobs/163630-technical-account-manager-14": {
     "title": "Technical Account Manager",
@@ -6076,7 +5980,7 @@
     "location": "Sweden",
     "posted_at": "2026-11-21T12:53:05+00:00",
     "first_seen": "2026-11-21T14:01:59.781321+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.lever.co/jobgether/49967803-fca4-4200-872e-c6ece467f770": {
     "title": "Middle L1 Technical Support Specialist",
@@ -6245,7 +6149,8 @@
     "location": "San Francisco",
     "posted_at": "2026-11-24T15:15:44.520000+00:00",
     "first_seen": "2026-11-25T06:30:45.251920+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/9df5c391-4860-4c38-89fd-24035415dc69": {
     "title": "Account Manager – Hungarian Market",
@@ -6860,7 +6765,7 @@
     "description": "Compensation: $2000–2500 . Technical Support Engineer в IT Craft, віддалено | DOU × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію IT Craft Всі вакансії компанії The IT Craft company has been working on the IT market for more than 20 years. We base our work on the principles of openness, predictability and responsibility. We always accomplish all that was promised to our clients, employees or colleagues. Всі вакансії / Support / віддалено 3 грудня 2026 Technical Support Engineer віддалено Ми шукаємо Technical Support Engineer , який приєднається до нашої команди. Обовʼязково: Базова технічна підготовка: впевнене розуміння принципів роботи компʼютерних систем, операційних систем і основ мережевої взаємодії (TCP/IP, DNS, HTTP/S); Аналітичне мислення та вміння вирішувати проблеми: вміння працювати за готовими інструкціями, runbook-ами та knowledge base для діагностики й усунення типових технічних проблем; Комунікаційні навички: чітка та професійна усна й письмова англійська; особливо важливі сильні навички письмової комунікації; Клієнтоорієнтований підхід: професійне та орієнтоване на результат ставлення у взаємодії з користувачами; Організованість: уміння працювати з кількома тікетами одночасно, відстежувати статус запитів, надавати своєчасні апдейти та вести коректну документацію; Робота з моніторингом і алертами: оперативна реакція на сповіщення, виконання базових перевірок стану систем і дії відповідно до процедур реагування; Командна взаємодія: здатність ефективно комунікувати з внутрішніми командами та ескалювати задачі з повним контекстом і належною документацією; Готовність до позмінного графіка: робота в 12-годинних змінах (9:00–21:00 / 21:00–9:00) за схемою 2 денні зміни / 2 вихідні / 2 нічні зміни . Раз на кілька місяців можливий формат 3 зміни поспіль із подальшими 3 вихідними. Буде перевагою: Досвід роботи в technical support, IT support або customer support; Базовий досвід роботи з хмарними платформами (AWS, GCP, Azure); Знання web servers та hosting control panels (Plesk, WHM/cPanel); Початкові навички скриптингу (Bash, Python); Практичний досвід роботи з Linux та/або Windows серверами; Розуміння принципів роботи вебсервісів і баз даних (наприклад, MySQL, MSSQL); Знайомство з інструментами моніторингу (CheckMK, Prometheus, Grafana); Базові знання CI/CD, Docker, Kubernetes, Jenkins; Досвід роботи з GitHub або GitLab; Досвід використання будь-яких ticketing-систем. IT Craft пропонує: Оптимізовані процеси з мінімумом бюрократії для комфортної роботи команди; Повністю віддалений формат роботи; Необхідне обладнання для роботи, зокрема ноутбук або стаціонарний компʼютер; Конкурентну винагороду відповідно до кваліфікації; Можливості професійного зростання — з перспективою переходу на 2-й/3-й рівень підтримки або розвитку в напрямі DevOps ; Компенсацію для занять спортом; Внутрішнє навчання англійської мови. Приєднуйтесь до нас і долучайтеся до покращення досвіду наших клієнтів! We’re looking for a talented Technical Support Engineer to join our team. Must-have: Basic technical foundation: Solid understanding of computer systems, operating systems, and basic networking concepts (TCP/IP, DNS, HTTP/S); Troubleshooting mindset: Ability to follow predefined procedures, runbooks, and knowledge base articles to diagnose and resolve common technical issues; Communication skills: Clear and professional written and spoken English; strong written communication skills are required; Customer-focused approach: Friendly, patient, and solution-oriented attitude when interacting with customers; Organizational skills: Ability to manage multiple tickets, track issue status, provide timely updates, and maintain accurate documentation; Monitoring & alert handling: Quick reaction to monitor alerts, perform basic system health checks, and act according to incident response guidelines; Team collaboration: Ability to communicate effectively with internal teams and escalate issues with proper context",
     "region": "Україна",
     "first_seen": "2026-12-04T12:28:07.521482+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750": {
     "title": "CAD Implementation / Application Support Engineer (Public Safety)",
@@ -6870,7 +6775,7 @@
     "location": "France",
     "posted_at": "2026-12-04T05:20:09+00:00",
     "first_seen": "2026-12-04T12:28:07.521482+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobicy.com/jobs/167398-technical-support-engineer-2-3": {
     "title": "Technical Support Engineer 2",
@@ -6891,7 +6796,7 @@
     "location": "Poland",
     "posted_at": "2026-12-04T07:03:07+00:00",
     "first_seen": "2026-12-04T12:28:07.521482+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://himalayas.app/companies/cnt-management-consulting/jobs/sap-successfactors-hcm-integration-senior-lead-consultant-all-genders-locati-9153622149?utm_source=api": {
     "title": "SAP SuccessFactors/HCM Integration Senior/Lead Consultant (all genders) - Locati",
@@ -7036,7 +6941,7 @@
     "description": "Compensation: $800–900 . Junior Technical Support Engineer в HYS Enterprise, віддалено | DOU × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію HYS Enterprise Всі вакансії компанії HYS Enterprise — Dutch Software Development House. We have provided a full range of software development services, web development, mobile app development, and IT consulting since 2007. With over 200 experts, we specialize in developing and advancing projects for European clients. Всі вакансії / Support / віддалено 1 грудня 2026 Junior Technical Support Engineer віддалено We are looking for a Junior Technical Support Engineer to join our team, develop technical skills, troubleshoot real-world issues, and grow professionally alongside experienced specialists. Our selection process includes: HR interview; Technical interview; Final interview with the company founders. Requirements To succeed in this role, you should have: — At least 6 months of experience in Technical Support, IT Support, or a similar technical role; — Practical understanding of Windows and/or Linux installation and configuration; — Basic knowledge of firewall configuration, web server concepts (IIS), TCP/IP, and other network protocols; — Understanding of deployment processes and the Software Development Life Cycle (SDLC); — Experience with technical troubleshooting, issue investigation, and problem-solving; — Analytical thinking and attention to detail; — Strong written and verbal English communication skills; — Ability to prioritize tasks, work independently, and take a proactive approach; — Good communication skills and the ability to remain calm under pressure; — Willingness to learn and continuously improve technical expertise. Responsibilities In this position, you will: — Monitor application error messages and investigate issues on a daily basis; — Perform monthly monitoring activities and system health checks; — Install, update, and maintain system environments; — Process initial Service Change Requests and escalate them to the appropriate support level when necessary; — Troubleshoot incidents related to software configuration, system functionality, and installations; — Investigate assigned service requests, identify root causes, and document Root Cause Analysis (RCA) findings; — Provide regular updates on assigned incidents and service requests; — Collaborate with team members to ensure timely issue resolution and stable system performance. Would Be a Plus — Understanding of Agile methodologies, particularly Scrum; — Experience with ticketing systems and technical documentation; — Basic task planning and prioritization skills; — Strong organizational skills, self-discipline, and time management; — A detail-oriented and results-driven approach. What We Offer — Work format: remote; — Work schedule: Monday to Friday, 10:00–19:00; — Practical experience working with internal projects and real technical tasks; — Collaboration with experienced professionals who are willing to share their knowledge and expertise; — Opportunities for professional development and career growth within HYS Enterprise; — No time trackers or unnecessary bureaucracy; — Gifts for birthdays and professional holidays; — Participation in internal and external company events. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі вакансії для початківців Corporate Business Intern в UKRSIBTECH , Київ Junior Business Development / Sales Representative в LSK Solutions , віддалено Junior IT Asset & Licensing Specialist в Nova Digital , Київ Пілоти FPV-дронів на віддалене керування в Lasar's Group НГУ , до $2700 Графічний дизайнер / Graphic Designer в Lasar's Group НГУ , $900 Accountant в Pharmbills , до $1100 , віддалено Compliance Specialist в Galaktica , Київ, Львів, Одеса, Ларнака (Кіпр), віддалено Junior QC Engineer \\ Data Annotator в NDA Recruitment , Київ Всі вакансії для початківців Схожі вакансії Junior Customer Experience Specialist в Acade",
     "region": "Україна",
     "first_seen": "2026-12-07T18:08:45.606900+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://stripe.com/jobs/search?gh_jid=8080454": {
     "title": "Integration Engineer, Metronome",
@@ -7046,7 +6951,7 @@
     "location": "Remote",
     "posted_at": "2026-11-23T18:55:29+00:00",
     "first_seen": "2026-12-07T18:08:45.606900+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.lever.co/jobgether/28b338ba-b9d1-43b6-948e-739649564e5e": {
     "title": "Power Automate Developer & Integration Support Specialist",
@@ -7133,7 +7038,7 @@
     "location": "Ontario - Remote",
     "posted_at": "2026-08-15T00:22:22.066000+00:00",
     "first_seen": "2026-12-07T18:08:45.606900+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.ashbyhq.com/openai/48993416-b5f5-4c3f-b7c8-b8ca7c2395e0": {
     "title": "AI Support Engineer, Government - San Francisco, CA",
@@ -7498,7 +7403,8 @@
     "location": "Portugal / Portugal",
     "posted_at": "2026-12-11T13:29:18.263000+00:00",
     "first_seen": "2026-12-12T13:19:01.817402+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/acae728a-877b-4476-b376-4320e540022c": {
     "title": "Key Account Manager, Food Service",
@@ -7508,7 +7414,8 @@
     "location": "Germany / Germany",
     "posted_at": "2026-12-11T13:27:34.155000+00:00",
     "first_seen": "2026-12-12T13:19:01.817402+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/e858f099-ac6e-4486-8bb0-e842ed7b1907": {
     "title": "Key Account Manager, Food Service",
@@ -7518,7 +7425,8 @@
     "location": "Turkey / Turkey",
     "posted_at": "2026-12-11T13:31:37.657000+00:00",
     "first_seen": "2026-12-12T13:19:01.817402+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00",
+    "hidden": true
   },
   "https://www.arbeitnow.com/jobs/companies/email-scales-agency/klaviyo-account-manager-e-mail-sms-retention-spremberg-27526": {
     "title": "Klaviyo Account Manager (d/w/m) | E-Mail & SMS Retention",
@@ -7815,7 +7723,7 @@
     "location": "Berlin",
     "posted_at": "2026-12-17T18:00:43+00:00",
     "first_seen": "2026-12-18T03:36:34.589872+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobicy.com/jobs/169631-customer-success-account-manager-mid-market-german-2": {
     "title": "Customer Success Account Manager, Mid-Market - German",
@@ -7825,7 +7733,7 @@
     "location": "Germany",
     "posted_at": "2026-12-17T13:51:26+00:00",
     "first_seen": "2026-12-18T03:36:34.589872+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.lever.co/jobgether/0c57217b-7e5d-4174-b419-20c76b45d377": {
     "title": "Account Manager, Benelux (English and Dutch)",
@@ -7835,7 +7743,7 @@
     "location": "Netherlands / Netherlands",
     "posted_at": "2026-12-17T17:48:22.125000+00:00",
     "first_seen": "2026-12-18T03:36:34.589872+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.lever.co/jobgether/af4ff629-199b-4d6f-8028-abb916d8473b": {
     "title": "Area Account Manager (m/w/d) Schweiz",
@@ -7845,7 +7753,7 @@
     "location": "Germany / Germany",
     "posted_at": "2026-12-18T01:10:24.772000+00:00",
     "first_seen": "2026-12-18T03:36:34.589872+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.lever.co/jobgether/dc5926fa-f7b5-40b5-9351-9f4b76a2b7e7": {
     "title": "Senior Incident Response Forensics Analyst",
@@ -7855,7 +7763,7 @@
     "location": "Germany / Germany",
     "posted_at": "2026-12-17T12:17:34.853000+00:00",
     "first_seen": "2026-12-18T03:36:34.589872+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobs.ashbyhq.com/openai/deacd43e-9c1b-467c-96e2-11f4f6bdb139": {
     "title": "Head of Dedicated Support Engineering",
@@ -7865,7 +7773,7 @@
     "location": "San Francisco",
     "posted_at": "2026-09-18T03:51:38.928000+00:00",
     "first_seen": "2026-12-18T03:36:34.589872+00:00",
-    "link_checked_at": "2026-12-18T10:14:20.080245+00:00"
+    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
   },
   "https://jobicy.com/jobs/162988-corporate-integration-operations-associate": {
     "title": "Corporate & Integration Operations Associate",
@@ -8035,5 +7943,77 @@
     "region": "Україна",
     "first_seen": "2026-12-21T03:34:37.903453+00:00",
     "link_checked_at": "2026-12-21T11:26:08.054829+00:00"
+  },
+  "https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146": {
+    "title": "Technical Account Manager - Cloud Solutions - Remote - F/H",
+    "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146",
+    "source": "Arbeitnow",
+    "description": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte vraiment : créer, innover et délivrer. Notre PaaS permet de déployer et d'héberger facilement des applications web et des bases de données, sans avoir à gérer l'administration système ou l'infrastructure sous-jacente. Nous accompagnons une grande diversité de clients, startups, scale-ups, grands groupes et institutions publiques, parmi lesquels le Ministère de l'Intérieur ou ENGIE, avec une exigence élevée en matière de fiabilité, de sécurité et de qualité de service. 🎯 Votre rôle chez Scalingo En tant que Technical Account Manager (TAM) , vous êtes l'interlocuteur ou l'interlocutrice technique des clients de votre périmètre. Vous vous situez à l'interface des équipes Commerciales, Support, Ingénierie et Produit . Votre rôle est à la fois : technique , avec un impact direct sur la réussite et la croissance des projets clients , structurant , en conseillant les clients dans la durée sur l'usage de la plateforme et en participant à l'évolution des pratiques de l'équipe, fédérateur , en bâtissant une relation de confiance, de conseil et de transparence avec chaque client. Vous intervenez aussi bien sur le fonctionnement quotidien des comptes que sur des projets structurants : premières mises en production, migrations, monté",
+    "location": "Berlin",
+    "posted_at": "2026-12-21T15:01:04+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
+  },
+  "https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736": {
+    "title": "Technical Support Engineer - Cloud Solution - Remote - F/H",
+    "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736",
+    "source": "Arbeitnow",
+    "description": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte vraiment : créer, innover et délivrer. Notre PaaS permet de déployer et d'héberger facilement des applications web et des bases de données, sans avoir à gérer l'administration système ou l'infrastructure sous-jacente. Nous accompagnons une grande diversité de clients — startups, scale-ups, grands groupes et institutions publiques — parmi lesquels le Ministère de l'Intérieur ou ENGIE, avec une exigence élevée en matière de fiabilité, de sécurité et de qualité de service. 🎯 Ton rôle chez Scalingo En tant que Technical Support Engineer , tu occupes une position clé à l'interface de la clientèle, de l'équipe Produit et des équipes de développement et SRE . Ton rôle est à la fois : technique , avec un impact direct sur la qualité du support et la résolution des incidents clients , structurant , en contribuant à l'amélioration continue des outils, des processus et de la base de connaissances, fédérateur , en collaborant étroitement avec les équipes internes pour faire remonter les retours clients et les axes d'amélioration. Tu prends en charge les demandes clients sur les trois niveaux de support, des questions courantes aux incidents complexes nécessitant une expertise technique approfondie. Tu interviens aussi bien sur le fo",
+    "location": "Berlin",
+    "posted_at": "2026-12-21T15:01:04+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
+  },
+  "https://stripe.com/jobs/search?gh_jid=8279867": {
+    "title": "Program Manager, Commercial Solutions (Product Integration)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8279867",
+    "source": "Greenhouse",
+    "description": "Compensation: $147,100 - $220,700. Stripe Careers | Program Manager, Commercial Solutions (Product Integration) Program Manager, Commercial Solutions (Product Integration) Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Global Business Services’ (GBS) Commercial Solutions team ensures operational and programmatic excellence across deal cycles, increases revenue through the development of transformative commercial constructs and/or operationalizing commercial readiness, and drives closure of Stripe’s sold portfolio. The team's reach is widespread across Stripe, not exclusive to one sales segment or geographical region; GBS drives change across go-to-market, positively impacting Stripe users, and cross-functional teams. GBS’s priorities are set through the direction of Stripe leadership and executive vision, partnership with sales and cross-functional organizations, as well as User feedback and market insights. This role sits within Global Business Practices’ Commercial Solutions team, responsible for developing, launching, and maintaining commercial constructs and operationalizing products for GBS readiness to drive revenue for Stripe. What you’ll do Stripe’s Global Business Services’ Commercial Solutions team is looking for a Commercial Solutions Program Manager to own the end-to-end programmatic development of commercial and GBS launch readiness programs that drive revenue for Stripe. Programs have a large scope and/or impact in nature, including program managing first-of-its-kind commercialization efforts of acquired company product offerings, ongoing program support (pre to post-launch), custom deal support related to the program, ownership of related enablement and communications, as well as acting as a change agent across the business. You will be responsible for the end-to-end management of commercial and/or GBS launch readiness programs, driving cross-organizational alignment through the delivery of related outputs. This role requires a background in program management and commercial program experience, change management, a strong understanding of and experience in scaling global, cross-organizational mechanisms. The candidate will have experience in program ownership and management, custom pricing strategies, and a background in supporting selling motions. The candidate will have strong communication skills and executive presence to effectively communicate with Stripes from sellers, and Deal Strategies and Deal Pricing through to senior leadership. You will love this job if you are a natural relationship and mechanism builder. Responsibilities Independently lead large scale, cross-functional commercial or GBS launch readiness programs that have Stripe-wide impact, often first-of-their-kind programs and initiatives Manage and lead a highly complex program/s which require considerable resources and high levels of complex functional and technical integration and knowledge Support the commercial program deal motion, partnering with Deal Pricing and/or Deal Strategy Strategists, sellers, and internal stakeholders to create custom commercial approaches Work cross-functionally with sales teams, sales leaders, services/support teams, product teams, and cross-functional teams to develop, launch, and scale the commercial program (continuously evolving the ways Stripe goes to market) to support commercialization efforts Identify, surface, and action systemic, broad issues and gaps, proposing holistic solutions to address root causes Navigate, and p",
+    "location": "SF, NYC, Seattle, Chicago, Remote",
+    "posted_at": "2026-12-21T22:26:34+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
+  },
+  "https://jobs.lever.co/jobgether/5aab41ce-3a48-4b81-b558-ff551036a1a2": {
+    "title": "Advanced Support Specialist - Integrations",
+    "url": "https://jobs.lever.co/jobgether/5aab41ce-3a48-4b81-b558-ff551036a1a2",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Advanced Support Specialist - Integrations based in Poland.\nJoin a global technology team developing solutions that help hospitality businesses streamline their operations through connected software platforms.\nAs an Advanced Support Specialist - Integrations, you will be responsible for resolving complex technical issues involving connections between core hospitality systems and third-party partner solutions.\nYou will investigate API failures, synchronization problems, and configuration issues, working directly with customers and external technical teams to restore reliable integrations.\nYou will also test new and updated integrations before launch, ensuring they are properly validated and documented.\nBeyond resolving individual cases, you will identify recurring issues and help implement long-term improvements across the integration ecosystem.\nWorking closely with Support, Product, Engineering, Onboarding, and Account Management, you will strengthen technical knowledge and improve the customer experience.\nThis fully remote opportunity is suited to a technically minded professional who combines strong troubleshooting skills with clear communication and a collaborative approach.",
+    "location": "Poland / Poland",
+    "posted_at": "2026-12-21T13:29:53.357000+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
+  },
+  "https://jobs.lever.co/jobgether/599dd4f7-88b9-4286-b38a-2b4cfe4ee696": {
+    "title": "Senior Backend / Integrations Engineer",
+    "url": "https://jobs.lever.co/jobgether/599dd4f7-88b9-4286-b38a-2b4cfe4ee696",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Backend / Integrations Engineer based in France.\nJoin a fast-growing technology company modernizing real estate transaction workflows through advanced cloud-based software and automation.\nAs a Senior Backend / Integrations Engineer, you will lead critical backend architecture initiatives and build reliable connections between complex enterprise systems.\nYou will take ownership of a major platform re-architecture, including the design of a natively multitenant PostgreSQL data layer and the migration of live production data from a legacy database.\nWorking primarily with Node.js, TypeScript, PostgreSQL, and Temporal, you will develop scalable services and durable workflows that support essential business operations.\nYou will also build integrations across modern APIs and legacy systems, ensuring data consistency, security, and operational reliability.\nThe role combines hands-on engineering, architectural decision-making, and significant technical ownership in a remote-first, AI-enabled development environment.\nYou will collaborate with an international team while working with at least four hours of overlap with US Eastern Time.",
+    "location": "France / France",
+    "posted_at": "2026-12-21T13:32:12.076000+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
+  },
+  "https://jobs.lever.co/jobgether/ed271e10-3ed8-4028-93bc-6f04da95193d": {
+    "title": "Senior Backend / Integrations Engineer",
+    "url": "https://jobs.lever.co/jobgether/ed271e10-3ed8-4028-93bc-6f04da95193d",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Backend / Integrations Engineer based in Switzerland.\nJoin a fast-growing technology company modernizing real estate transaction workflows through advanced cloud-based software and automation.\nAs a Senior Backend / Integrations Engineer, you will lead critical backend architecture initiatives and build reliable connections between complex enterprise systems.\nYou will take ownership of a major platform re-architecture, including the design of a natively multitenant PostgreSQL data layer and the migration of live production data from a legacy database.\nWorking primarily with Node.js, TypeScript, PostgreSQL, and Temporal, you will develop scalable services and durable workflows that support essential business operations.\nYou will also build integrations across modern APIs and legacy systems, ensuring data consistency, security, and operational reliability.\nThe role combines hands-on engineering, architectural decision-making, and significant technical ownership in a remote-first, AI-enabled development environment.\nYou will collaborate with an international team while working with at least four hours of overlap with US Eastern Time.",
+    "location": "Switzerland / Switzerland",
+    "posted_at": "2026-12-21T13:32:31.695000+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
+  },
+  "https://jobs.ashbyhq.com/harvey/5fc18ede-0043-496c-a928-41acf9fedb51": {
+    "title": "Incident Handler",
+    "url": "https://jobs.ashbyhq.com/harvey/5fc18ede-0043-496c-a928-41acf9fedb51",
+    "source": "Ashby",
+    "description": "Compensation: $133,600 - $200,400 USD. WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nHarvey’s products sit at the intersection of frontier AI, sensitive customer data, and critical business workflows. Our customers trust us to protect their information in an always-accelerating threat ecosystem, and security is how",
+    "location": "San Francisco",
+    "posted_at": "2026-10-09T16:44:38.239000+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
+  },
+  "https://jobs.ashbyhq.com/harvey/7046c0a2-6fd0-47e1-a6b3-e340a2db8885": {
+    "title": "Incident Handler",
+    "url": "https://jobs.ashbyhq.com/harvey/7046c0a2-6fd0-47e1-a6b3-e340a2db8885",
+    "source": "Ashby",
+    "description": "Compensation: $133,600 - $200,400 USD. WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nHarvey’s products sit at the intersection of frontier AI, sensitive customer data, and critical business workflows. Our customers trust us to protect their information in an always-accelerating threat ecosystem, and security is how",
+    "location": "New York",
+    "posted_at": "2026-10-09T16:44:53.134000+00:00",
+    "first_seen": "2026-12-22T05:08:20.929729+00:00"
   }
 }
