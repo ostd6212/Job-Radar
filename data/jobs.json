@@ -1,376 +1,4 @@
 {
-  "https://jobs.dou.ua/companies/iconic21/vacancies/374407/": {
-    "title": "Junior Technical Support Engineer",
-    "url": "https://jobs.dou.ua/companies/iconic21/vacancies/374407/",
-    "source": "DOU",
-    "description": "Compensation: $900–1050 . Junior Technical Support Engineer в ICONIC21, віддалено | DOU Маркетологи, зустрічаємося офлайн!🤩 DOU Marketing Day — 30 жовтня в Києві! × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію ICONIC21 Всі вакансії компанії ICONIC21 is a premier provider of live dealer and casino games, offering a diverse and extensive portfolio designed to captivate and entertain. \n\n\nWhat sets ICONIC21 apart is its commitment to providing branded solutions tailored to each client’s unique needs, featuring dedicated studios and custom games that enhance the gaming experience. Всі вакансії / Support / віддалено 23 вересня 2026 Junior Technical Support Engineer віддалено ICONIC21 is a premier provider of live dealer and casino games, delivering a diverse and immersive portfolio for global markets. We create high-quality gaming experiences focused on innovation, reliability, and strong visual appeal. What sets ICONIC21 apart is our commitment to branded, tailor-made solutions. We develop dedicated studios, custom games, and promotional tools that align with each partner’s brand and business goals, enabling operators to stand out in a competitive landscape. Our portfolio covers live casino games, slot games, and virtual (RNG) products, all designed to maximize player engagement and long-term value. Every solution we deliver is built to elevate our partners’ brands and enhance the overall gaming experience. Responsibilities: Investigating production issues in collaboration with development teams. Applying configuration changes based on customer requests. Utilizing modern logging and monitoring tools. Communicating with the client’s customer support via chat and email. Drafting clear, professional written responses to B2B partners (operators/aggregators) explaining technical findings, root causes, and recommended resolutions Tracking production incidents and suggesting improvements. Reviewing game rules and mechanics to determine whether a reported round or payout was processed correctly Collaborating with the client’s customer support team. Working closely with development and QA teams. Troubleshooting web applications using tools like Grafana. Managing defects through the operational workflow. Handling configuration changes. Requirements: Experience in troubleshooting web applications. Ability to read and parse structured log data (JSON) and identify relevant events within large, noisy log files Understanding of REST API concepts (status codes, request/response bodies, timeouts, retries) to diagnose integration issues between systems (e.g., bet/win/cancel flows between provider and operator wallets) Familiarity with monitoring tools such as Grafana, Kibana, or similar. Strong communication skills. Upper-intermediate level of English. Nice to have: Experience with Bash, Python, Postman, SQL, Jira. Experience with both frontend and backend troubleshooting. Strong analytical and problem-solving skills. A self-starter who can work independently. Familiarity with iGaming game mechanics (rules logic) or willingness to learn them in depth Experience with regex or lightweight scripting for filtering/extracting data from large log dumps Experience with BI/reporting tools for pulling round-level data Familiarity with gRPC/WebSocket-based real-time systems is a plus, since much of the client-side telemetry in this domain streams over these protocols rather than plain REST We offer: 21 working days of paid annual leave to support work—life balance. 15 paid, documented sick leave days per year. 5 flexible days per year for personal needs. Flexible work format: a comfortable office in Kyiv or Bucharest, or the option to work remotely. A professional and supportive team with strong expertise and a collaborative culture. Opportunities for professional growth and development within an international and fast-growing company. Facebook Twitter LinkedIn Відгукнутися на вакансію Правила відгуків Гарячі ",
-    "region": "Україна",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-12-22T05:06:15.944886+00:00"
-  },
-  "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/integration-solutions-engineer-remote-eu-koln-379113": {
-    "title": "Integration Solutions Engineer (m/w/d) – Remote (EU)",
-    "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/integration-solutions-engineer-remote-eu-koln-379113",
-    "source": "Arbeitnow",
-    "description": "Are you ready to be a technology leader in the SaaS space? Join epilot! epilot entwickelt ein SaaS-Produkt für den Online-Vertrieb komplexer Produkte – mit dem Ziel, E-Commerce im sich rasant wandelnden Energiemarkt neu zu gestalten. Unsere Mission: Den Verkauf komplexer Energieprodukte so einfach machen wie den Kauf eines Paares Schuhe im Internet. Über die Stelle Wir suchen eine:n Integration Solutions Engineer die:der bei epilot die technische Brücke zwischen unserer Plattform und den Systemlandschaften unserer Kunden baut – ERP-Systeme, Drittanbieter-APIs, Cloud-Dienste und externe Partner. Dies ist mehr als eine klassische Engineering-Rolle: Du arbeitest in Integrationsprojekten direkt mit unseren Kunden zusammen – von der ersten Anforderungsaufnahme über die technische Konzeption bis zum Go-Live. Du verstehst die Prozesse und Systemlandschaften auf Kundenseite, übersetzt Geschäftsanforderungen in robuste technische Lösungen und begleitest die Umsetzung als technische:r Ansprechpartner:in end-to-end. Du schreibst produktionsreifen Code, entwirfst zuverlässige Datenflüsse und verantwortest deine Projekte von Anfang bis Ende selbst – ohne zwischengeschaltete Projektmanager. Wenn du es liebst, technische Lösungen gemeinsam mit Kunden zu entwickeln, die Komplexität realer Systemlandschaften zu durchdringen und Integrationsprojekte eigenverantwortlich zum Erfolg zu führen, dann ist diese Stelle genau das Richtige für dich. Schau dir unser Versprechen an dich an : promise.epil",
-    "location": "Remote job",
-    "posted_at": "2026-09-23T11:30:11+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-11-13T13:45:07.492560+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/0336fe8e-9960-4026-b7d4-609a64302c3d": {
-    "title": "Enterprise Asset Management (EAM) Integration & Data Migration Lead",
-    "url": "https://jobs.lever.co/jobgether/0336fe8e-9960-4026-b7d4-609a64302c3d",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Enterprise Asset Management (EAM) Integration & Data Migration Lead based in Germany. This is a remote freelance opportunity focused on leading enterprise-scale EAM data migration and integration initiatives. The role combines strategic leadership with hands-on technical expertise across complex transformation programs. You will own migration strategy, ETL design, data quality, reconciliation, rehearsal cycles, and production cutovers. Working across business and technical teams, you will translate EAM requirements into robust migration rules and specifications. The position requires strong knowledge of asset management processes, master data, and enterprise EAM platforms. You will play a critical role in reducing migration risk and ensuring accurate, audit-ready data throughout the transformation lifecycle. The engagement supports a major transformation within the pharmaceutical industry and requires 40 hours per week.",
-    "location": "Germany / Germany",
-    "posted_at": "2026-09-23T11:34:36.988000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/16e9cf71-901d-4ac0-ae5f-93373c013284": {
-    "title": "Enterprise Asset Management (EAM) Integration & Data Migration Lead",
-    "url": "https://jobs.lever.co/jobgether/16e9cf71-901d-4ac0-ae5f-93373c013284",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Enterprise Asset Management (EAM) Integration & Data Migration Lead based in Spain. This is a remote freelance opportunity focused on leading enterprise-scale EAM data migration and integration initiatives. The role combines strategic leadership with hands-on technical expertise across complex transformation programs. You will own migration strategy, ETL design, data quality, reconciliation, rehearsal cycles, and production cutovers. Working across business and technical teams, you will translate EAM requirements into robust migration rules and specifications. The position requires strong knowledge of asset management processes, master data, and enterprise EAM platforms. You will play a critical role in reducing migration risk and ensuring accurate, audit-ready data throughout the transformation lifecycle. The engagement supports a major transformation within the pharmaceutical industry and requires 40 hours per week.",
-    "location": "Spain / Spain",
-    "posted_at": "2026-09-23T11:34:19.665000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/aba3e9aa-c883-42a8-b3b6-134bf6e5dbd2": {
-    "title": "Enterprise Asset Management (EAM) Integration & Data Migration Lead",
-    "url": "https://jobs.lever.co/jobgether/aba3e9aa-c883-42a8-b3b6-134bf6e5dbd2",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Enterprise Asset Management (EAM) Integration & Data Migration Lead based in Ireland. This is a remote freelance opportunity focused on leading enterprise-scale EAM data migration and integration initiatives. The role combines strategic leadership with hands-on technical expertise across complex transformation programs. You will own migration strategy, ETL design, data quality, reconciliation, rehearsal cycles, and production cutovers. Working across business and technical teams, you will translate EAM requirements into robust migration rules and specifications. The position requires strong knowledge of asset management processes, master data, and enterprise EAM platforms. You will play a critical role in reducing migration risk and ensuring accurate, audit-ready data throughout the transformation lifecycle. The engagement supports a major transformation within the pharmaceutical industry and requires 40 hours per week.",
-    "location": "Ireland / Ireland",
-    "posted_at": "2026-09-23T11:35:31.646000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/ddee2991-aed2-4c50-98a7-0e67bd588868": {
-    "title": "Enterprise Asset Management (EAM) Integration & Data Migration Lead",
-    "url": "https://jobs.lever.co/jobgether/ddee2991-aed2-4c50-98a7-0e67bd588868",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Enterprise Asset Management (EAM) Integration & Data Migration Lead based in Switzerland. This is a remote freelance opportunity focused on leading enterprise-scale EAM data migration and integration initiatives. The role combines strategic leadership with hands-on technical expertise across complex transformation programs. You will own migration strategy, ETL design, data quality, reconciliation, rehearsal cycles, and production cutovers. Working across business and technical teams, you will translate EAM requirements into robust migration rules and specifications. The position requires strong knowledge of asset management processes, master data, and enterprise EAM platforms. You will play a critical role in reducing migration risk and ensuring accurate, audit-ready data throughout the transformation lifecycle. The engagement supports a major transformation within the pharmaceutical industry and requires 40 hours per week.",
-    "location": "Switzerland / Switzerland",
-    "posted_at": "2026-09-23T11:35:14.156000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/e8f99ab6-bfd4-476c-86b0-9f9861432b9f": {
-    "title": "Enterprise Asset Management (EAM) Integration & Data Migration Lead",
-    "url": "https://jobs.lever.co/jobgether/e8f99ab6-bfd4-476c-86b0-9f9861432b9f",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Enterprise Asset Management (EAM) Integration & Data Migration Lead based in France. This is a remote freelance opportunity focused on leading enterprise-scale EAM data migration and integration initiatives. The role combines strategic leadership with hands-on technical expertise across complex transformation programs. You will own migration strategy, ETL design, data quality, reconciliation, rehearsal cycles, and production cutovers. Working across business and technical teams, you will translate EAM requirements into robust migration rules and specifications. The position requires strong knowledge of asset management processes, master data, and enterprise EAM platforms. You will play a critical role in reducing migration risk and ensuring accurate, audit-ready data throughout the transformation lifecycle. The engagement supports a major transformation within the pharmaceutical industry and requires 40 hours per week.",
-    "location": "France / France",
-    "posted_at": "2026-09-23T11:34:56.456000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/fef50698-5116-4636-92b4-0dd11cd199da": {
-    "title": "Enterprise Asset Management (EAM) Integration & Data Migration Lead",
-    "url": "https://jobs.lever.co/jobgether/fef50698-5116-4636-92b4-0dd11cd199da",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Enterprise Asset Management (EAM) Integration & Data Migration Lead based in Netherlands. This is a remote freelance opportunity focused on leading enterprise-scale EAM data migration and integration initiatives. The role combines strategic leadership with hands-on technical expertise across complex transformation programs. You will own migration strategy, ETL design, data quality, reconciliation, rehearsal cycles, and production cutovers. Working across business and technical teams, you will translate EAM requirements into robust migration rules and specifications. The position requires strong knowledge of asset management processes, master data, and enterprise EAM platforms. You will play a critical role in reducing migration risk and ensuring accurate, audit-ready data throughout the transformation lifecycle. The engagement supports a major transformation within the pharmaceutical industry and requires 40 hours per week.",
-    "location": "Netherlands / Netherlands",
-    "posted_at": "2026-09-23T11:35:49.193000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/018c2c92-5bf4-46dc-94f0-434ca3a9cd10": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/018c2c92-5bf4-46dc-94f0-434ca3a9cd10",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Belgium. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Belgium / Belgium",
-    "posted_at": "2026-09-23T10:40:20.351000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/03855a35-aa9a-4c3f-a376-9ddb0cf7794d": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/03855a35-aa9a-4c3f-a376-9ddb0cf7794d",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Finland. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Finland / Finland",
-    "posted_at": "2026-09-23T10:45:12.561000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/0dd68026-d3ed-4161-9545-c8700ec1b077": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/0dd68026-d3ed-4161-9545-c8700ec1b077",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Greece. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Greece / Greece",
-    "posted_at": "2026-09-23T10:42:45.231000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/14be97b8-d582-47cc-a356-1a1c92069efc": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/14be97b8-d582-47cc-a356-1a1c92069efc",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Italy. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Italy / Italy",
-    "posted_at": "2026-09-23T10:38:07.679000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/176ea987-4c25-4432-8103-16a3145c0395": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/176ea987-4c25-4432-8103-16a3145c0395",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Sweden. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Sweden / Sweden",
-    "posted_at": "2026-09-23T10:41:23.490000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/28a119f6-1c0f-428b-9397-61caed3b4754": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/28a119f6-1c0f-428b-9397-61caed3b4754",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Czechia. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Czechia / Czechia",
-    "posted_at": "2026-09-23T10:44:53.283000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/2961653e-984c-439f-8c71-647c7c8840a9": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/2961653e-984c-439f-8c71-647c7c8840a9",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Hungary. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Hungary / Hungary",
-    "posted_at": "2026-09-23T10:45:32.073000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/329440cd-8451-4776-83cb-50fa715982d6": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/329440cd-8451-4776-83cb-50fa715982d6",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Netherlands. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Netherlands / Netherlands",
-    "posted_at": "2026-09-23T10:37:17.061000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/57442685-317f-4404-a19b-b8d40a388550": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/57442685-317f-4404-a19b-b8d40a388550",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Luxembourg. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Luxembourg / Luxembourg",
-    "posted_at": "2026-09-23T10:44:12.739000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/582d64b7-ef27-4ebd-8b35-6637343fbe68": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/582d64b7-ef27-4ebd-8b35-6637343fbe68",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Romania. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Romania / Romania",
-    "posted_at": "2026-09-23T10:38:25.766000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/697b973f-1ad9-4623-bc6d-52fcbd0bb528": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/697b973f-1ad9-4623-bc6d-52fcbd0bb528",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Denmark. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Denmark / Denmark",
-    "posted_at": "2026-09-23T10:43:08.350000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/6e06b03c-b1c2-4ef2-a840-229891b06a1d": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/6e06b03c-b1c2-4ef2-a840-229891b06a1d",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Bulgaria. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Bulgaria / Bulgaria",
-    "posted_at": "2026-09-23T10:43:36.753000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/720c75c2-1d93-4509-952f-c614beaab223": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/720c75c2-1d93-4509-952f-c614beaab223",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Switzerland. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Switzerland / Switzerland",
-    "posted_at": "2026-09-23T10:36:30.223000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/72fae2d1-c3c0-49b6-b319-ca9fa18cef2a": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/72fae2d1-c3c0-49b6-b319-ca9fa18cef2a",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in France. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "France / France",
-    "posted_at": "2026-09-23T10:36:08.438000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/7aebb44c-f780-4d1f-b6f5-3f2b0adf457e": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/7aebb44c-f780-4d1f-b6f5-3f2b0adf457e",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Poland. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Poland / Poland",
-    "posted_at": "2026-09-23T10:42:00.707000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/8a1eaa2a-24b5-44e3-8340-de90ca8bde89": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/8a1eaa2a-24b5-44e3-8340-de90ca8bde89",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Ireland. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Ireland / Ireland",
-    "posted_at": "2026-09-23T10:36:52.499000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/9c3a85d2-10f1-4264-a872-ca9e0f4fc0c8": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/9c3a85d2-10f1-4264-a872-ca9e0f4fc0c8",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Austria. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Austria / Austria",
-    "posted_at": "2026-09-23T10:41:41.392000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/9d608006-b0ae-48fe-a800-d9f36ad99ef8": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/9d608006-b0ae-48fe-a800-d9f36ad99ef8",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Portugal. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Portugal / Portugal",
-    "posted_at": "2026-09-23T10:37:48.518000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/a9eea800-f10d-4e16-b3e3-6cbc2f879fe4": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/a9eea800-f10d-4e16-b3e3-6cbc2f879fe4",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Spain. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Spain / Spain",
-    "posted_at": "2026-09-23T10:35:15.692000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/be81b7e8-0c0d-4145-9e6f-0ba996827134": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/be81b7e8-0c0d-4145-9e6f-0ba996827134",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Estonia. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Estonia / Estonia",
-    "posted_at": "2026-09-23T10:45:49.599000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/c7e05741-3f19-4240-a60a-4f5b330ae819": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/c7e05741-3f19-4240-a60a-4f5b330ae819",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Germany. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Germany / Germany",
-    "posted_at": "2026-09-23T10:35:36.436000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/df5b10ec-90d3-450c-a75f-43ef7b693ebe": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/df5b10ec-90d3-450c-a75f-43ef7b693ebe",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Norway. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Norway / Norway",
-    "posted_at": "2026-09-23T10:44:29.088000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/e6a26510-32e1-426d-a7e6-3fd65bdea994": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/e6a26510-32e1-426d-a7e6-3fd65bdea994",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Turkey. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Turkey / Turkey",
-    "posted_at": "2026-09-23T10:39:44.662000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.lever.co/jobgether/fd9cc600-7909-4cfd-8201-d2d2dfd692c6": {
-    "title": "Senior Integration & API Developer – AWS, Python and AI Agents",
-    "url": "https://jobs.lever.co/jobgether/fd9cc600-7909-4cfd-8201-d2d2dfd692c6",
-    "source": "Lever",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Integration & API Developer – AWS, Python and AI Agents based in Croatia. This is a remote opportunity for a senior developer focused on APIs, system integrations, and AI-powered enterprise solutions. You will design and build scalable APIs that connect business systems, external platforms, and intelligent applications. The role combines hands-on Python development with AWS cloud services and modern AI agent technologies. You will help create AI-powered workflows where agents can access data, invoke tools, make decisions, and execute multi-step processes. As a client-facing technical partner, you will translate business requirements into reliable and practical solutions. You will also contribute to troubleshooting, optimization, monitoring, and the continuous improvement of integration environments. The role offers opportunities to collaborate across teams, work directly with clients, and mentor junior developers.",
-    "location": "Croatia / Croatia",
-    "posted_at": "2026-09-23T10:43:55.477000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-01T10:38:09.660097+00:00",
-    "hidden": true
-  },
-  "https://jobs.ashbyhq.com/openai/3b2d32bd-2549-43d0-8dc2-8469bece5336": {
-    "title": "M&A Finance Integration Lead",
-    "url": "https://jobs.ashbyhq.com/openai/3b2d32bd-2549-43d0-8dc2-8469bece5336",
-    "source": "Ashby",
-    "description": "About the Team\n\nOpenAI Finance is responsible for ensuring the organization is set up for success in pursuit of its mission.\n\nThe Finance Program Management Office (FinPMO) is responsible for driving and scaling cross-functional finance programs and M&A integrations. FinPMO partners closely across Accounting, Strategic Finance, Corporate Development, Equity, Procurement, Treasury, Risk, and Legal to ensure financial change through M&A and other new business models is executed in a controlled, auditable, and operationally effective way.\n\nFinPMO plays a critical role in managing M&A including financial deal diligence, finance operations, post-close integrations, reporting and controls. We help quarterback the M&A process to help ensure corporate integrations are executed cleanly, risks are managed proactively, and leadership has clear deal visibility. \n\n\n\n\nABOUT THE ROLE\n\nAs a M&A Finance Integration Lead, you will own and scale OpenAI’s finance integration model. This is a highly cross-functional, transactions driven role for someone who can bring structure to ambiguity, translate deal complexity into executable workplans, and drive successful M&A outcomes across multiple teams.\n\nWe’re looking for someone to be the central point of accountability to oversee finance workstreams across the full M&A lifecycle. You’ll ensure integrations are executed cleanly, financial risks are mitigated early, and our books, controls, and systems remain stable as OpenAI scales.\n\nThis role is bas",
-    "location": "San Francisco",
-    "posted_at": "2026-09-23T19:51:33.866000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-11-07T04:03:52.928565+00:00",
-    "hidden": true
-  },
-  "https://jobs.ashbyhq.com/replit/4e64e46f-f69d-4454-89b6-bd27302a464d": {
-    "title": "Support Engineer I (NYC, Weekend Shift)",
-    "url": "https://jobs.ashbyhq.com/replit/4e64e46f-f69d-4454-89b6-bd27302a464d",
-    "source": "Ashby",
-    "description": "Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation.\n\n\nAs a Support Engineer you are at the forefront of helping those developers create. In a given day you’ll help folks with all sorts of things ranging from general Replit usage questions, identifying and debugging issues on the platform and helping to build and maintain the tools we use. We use tools like Zendesk, Linear, Slack, and Replit itself to get the job done. We also value solving the problems we can ourselves. We have a number of tools we build and maintain ourselves.\n\n\n\nYou will work on a small, global team of support specialists and engineers united by Replit's mission to make the next billion software creators. Together, you'll ensure developers worldwide have the support they need to bring their ideas to life.\n\n\n\n\nIN THIS ROLE YOU WILL:\n\n - Work directly with Replit customers via support tickets to solve technical product issues, bugs, and provide technical guidance while meeting daily ticket volume and resolution time targets.\n\n - Collaborate with the rest of the Support team in telling the story of our users to the rest of Replit.\n\n - Directly contribute to and maintain the Support team's Knowledge Base.\n\n - Support customer-facing communications for outages and incidents and swiftly report ongoing bugs for Eng to",
-    "location": "NYC (SoHo)",
-    "posted_at": "2026-09-23T17:26:02.991000+00:00",
-    "first_seen": "2026-09-24T02:40:32.472233+00:00",
-    "link_checked_at": "2026-10-30T10:40:08.880547+00:00",
-    "hidden": true
-  },
   "https://jobicy.com/jobs/149554-support-engineering-manager": {
     "title": "Support Engineering Manager",
     "url": "https://jobicy.com/jobs/149554-support-engineering-manager",
@@ -894,7 +522,7 @@
     "location": "Netherlands",
     "posted_at": "2026-10-02T03:02:57+00:00",
     "first_seen": "2026-10-02T03:34:47.618972+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/0088f94d-8e5b-4b20-b569-eff07ade0926": {
     "title": "National Account Manager",
@@ -1036,7 +664,7 @@
     "location": "Remote, Sweden",
     "posted_at": "2026-10-02T15:33:05+00:00",
     "first_seen": "2026-10-03T03:19:23.920736+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://himalayas.app/companies/optiplay/jobs/customer-technical-support": {
     "title": "Customer/Technical Support",
@@ -1046,7 +674,7 @@
     "location": "Ukraine",
     "posted_at": "2026-10-05T10:42:13+00:00",
     "first_seen": "2026-10-05T11:06:32.459053+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobicy.com/jobs/154664-technical-account-manager-france": {
     "title": "Technical Account Manager - France",
@@ -1155,7 +783,7 @@
     "location": "Bengaluru / Bengaluru",
     "posted_at": "2026-08-26T04:59:48.330000+00:00",
     "first_seen": "2026-10-06T12:36:07.956085+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/0aa26585-b7e4-44a1-b636-8a2315fd2ad6": {
     "title": "Integration Manager & Technical Support Specialist",
@@ -1472,7 +1100,7 @@
     "description": "Account Manager в Digis (a Fiverr company) – Djinni Помилка Відкрити в застосунку Djinni IT Outstaffing / Outsourcing Digis is looking for an experienced Account Manager to manage existing client relationships, coordinate cooperation between clients and internal teams, and drive account growth. Most of our cooperation is based on the IT outstaffing model , although we also work with projects developed from scratch. Requirements 5+ years of relevant experience in IT At least 1 recent year as an Account Manager in an IT outsourcing/outstaffing company Experience managing multiple client accounts simultaneously Upper-Intermediate English or higher Strong communication, ownership, problem-solving, and relationship-building skills Experience working directly with developers and participating in hiring for existing clients Ability to independently manage priorities, follow-ups, and deadlines Responsibilities Act as the main point of contact for assigned clients Build strong client relationships, gather feedback, identify risks, and resolve cooperation issues Coordinate communication between clients, developers, recruitment, finance, and management Maintain regular communication with developers regarding project status, workload, and challenges Identify upsell and account growth opportunities Coordinate hiring for existing clients: clarify requirements, open vacancies, monitor recruitment progress, and organize client interviews Manage operational matters including vacations, sick leaves, time logs, reporting, billing, invoices, and payment follow-ups Team & Work Setup Team: 5 Account Managers + Account Management Team Lead + CEO Around 10–15 accounts per Account Manager Average client team size: approximately 3 developers Working schedule: approximately 10:00–19:00 CET Tools: Google Workspace, HubSpot, Notion Benefits Competitive fixed salary + bonuses for upsells 20 paid vacation days per year 5 paid sick days per year Company-provided laptop and monitor Regular performance and salary reviews Long-term cooperation and direct involvement in client and business growth Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 1 жовтня · Оновлено 8 жовтня 121 перегляд · 16 відгуків Активність рекрутера: Дуже висока Відповідали вчора Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        5 років досвіду Тільки віддалено Країни ЄС Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Account Manager Зайнятість: Fulltime Домен: Other Сервісна компанія Активність рекрутера: Дуже висока Відповідали вчора 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-10-09T04:05:17.556167+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://job-boards.greenhouse.io/twilio/jobs/8247286": {
     "title": "Technical Support Engineer 2",
@@ -1482,7 +1110,7 @@
     "location": "Remote - Ireland",
     "posted_at": "2026-10-08T17:05:56+00:00",
     "first_seen": "2026-10-09T04:05:17.556167+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://job-boards.greenhouse.io/twilio/jobs/8258962": {
     "title": "Technical Support Engineer 2",
@@ -1492,7 +1120,7 @@
     "location": "Remote - Ireland",
     "posted_at": "2026-10-08T17:10:31+00:00",
     "first_seen": "2026-10-09T04:05:17.556167+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.ashbyhq.com/vanta/22ba8036-10cb-405d-82fb-9cb07324934c": {
     "title": "Senior Product Manager, Integrations",
@@ -1535,7 +1163,7 @@
     "location": "Germany",
     "posted_at": "2026-10-09T10:47:09+00:00",
     "first_seen": "2026-10-09T12:26:38.567588+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/04a935d2-9e0f-4633-955a-1ae7895e7687": {
     "title": "M&A Integration and Carve-Out Practitioner",
@@ -1588,7 +1216,7 @@
     "description": "FullStack Engineer (TypeScript, AI Integration) в Deviark – Djinni Помилка Відкрити в застосунку Djinni Deviark is an international software development company specializing in IT consulting, project management, and software development. The main areas of expertise are native Android/iOS apps and web solutions. We also cover the full software development lifecycle, mobile app development, UI/UX design, business analysis, embedded systems, and more. Our mission is to provide our clients with solutions that help them succeed. We work at the highest level of quality and productivity. Our team is expanding, and we are looking for new talent. This time we are actively looking for a FullStack Engineer . You are our ideal candidate if: - You have at least 4-5 years of commercial experience - Experienced in Node.js (NestJS), React (Next.js), TypeScript - Experienced in AI integration (MCP would be a huge plus) - Understand the entire web development process (design, development, and deployment) - Have an Intermediate+ English level - Collaborative approach to teamwork and the ability to clearly communicate and justify decisions to clients What we can offer: 💰 Competitive compensation 📈 Regular salary and performance reviews 🇬🇧 Free English language courses 🌱 Professional development and career growth 🎓 Company-funded conferences, certifications, and seminars If you recognize yourself in the description, send your resume as soon as possible. If your experience is relevant to the position, our recruiter will contact you within 5 working days. Join us and become a part of our Deviark Team of Professionals! Необхідний досвід з навичками React.js 3.5 роки JavaScript 3.5 роки TypeScript 3.5 роки Node.js 3.5 роки AI Integration 3 роки Вимоги до володіння мовами Англійська B1 – Середній Українська B2 – Вище середнього Опубліковано 9 жовтня 117 переглядів · 38 відгуків Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . від\n        4 років досвіду Також розглядаємо з досвідом 3 роки Офіс, Віддалена робота, Гібридний формат роботи Україна Країни, де розглядаємо кандидатів Англійська B1 – Середній Українська B2 – Вище середнього Fullstack React.js 3.5 роки JavaScript 3.5 роки TypeScript 3.5 роки + ще 2 Зайнятість: Fulltime Домен: Other Сервісна компанія Офіс: Україна (Львів) 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-10-10T03:52:23.908305+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/30960ac1-cb13-48b5-8bd4-f7b4eae1be06": {
     "title": "Technical Support Specialist",
@@ -3684,7 +3312,7 @@
     "location": "Germany",
     "posted_at": "2026-10-29T01:56:16+00:00",
     "first_seen": "2026-10-29T03:54:22.872870+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/01857be0-6999-4eea-852d-e7c27985811d": {
     "title": "Senior PHP/Symfony Engineer — Integrations & Automation",
@@ -4354,7 +3982,7 @@
     "description": "VIP Account Manager в ReTech – Djinni Помилка Відкрити в застосунку Djinni We are looking for an experienced VIP Account Manager who has worked with high-roller clients in gaming. You don't just service accounts — you manage your own portfolio of high-value players and are responsible for your results. You will build a long-term retention strategy and actively work on increasing players' lifetime value. Sounds like a challenge for you? Then check out the details below. We are looking for a Day Shift VIP Manager who will provide 24/7 support for our top clients. Schedule: 2/2, 22:00-10:00 (EEST). What you will do Manage your own portfolio of VIP players and build an individual approach to each one Independently make decisions regarding personalized offers and rewards within established limits. Escalate only critical cases to the Shift Lead Monitor player activity and act proactively: notice changes in behavior, choose the right action, and launch it Be the first to reach out with offers, event invitations, or simply to check in. Don't wait for the player to write first Hand over the shift to the night team so that nothing gets lost: report what happened, who needs follow-up, and what remains open Quickly escalate technical questions and account issues to the Support team and keep the Product team informed about the issues your players encounter most often Your superpowers 2+ years of experience working with your own portfolio of paying clients, including at least one year with a high-value segment. Experience working with VIP players in gaming is a strong signal, but a clear transition from Support or Account Management into VIP is also suitable You are used to having your work evaluated based on specific metrics. Retention, reactivation, deposit frequency, and LTV are familiar metrics to you, and you understand how they affect the performance of your portfolio. In your intro message, name two metrics that you personally managed to improve and explain how you achieved it Practical experience working with CRM and customer engagement platforms (Customer.io or equivalents), ticketing systems (Intercom, LiveChat, Jira or equivalents), and analytical dashboards for segmentation You don't just answer questions but anticipate what the client will need next. Communication quality is evaluated, so this is not simply a nice-to-have You can independently make decisions in non-standard situations without waiting for approval and take responsibility for their outcomes Advanced/Fluent English is mandatory Bonus Points You are part of the CS/CS2 gaming community Knowledge of additional languages will be an advantage Team Perks PRO&BRO team , with whom it's great to create new gaming universes Fully remote from anywhere in the world. If you prefer coworking, we will compensate for its cost Workspace upgrade with a budget for purchasing the necessary equipment Flexible schedule without time trackers, as we are focused on results Semi-annual bonus for team members as recognition of shared achievements Wellness boost for gym, yoga, dancing, massage, psychologist, and more to support your balance and energy Skill development with the Yoda internal knowledge-sharing project , compensation for education, certifications, English and Ukrainian language courses, and access to AI tools Days off and gifts for important dates that you choose yourself (birthday, work anniversary, birth of a child, wedding) JAM activities : twice-yearly workations in different parts of the world, cool offline team-building, CS2 and Dota tournaments, quizzes, lectures, and many other team events As well as relocation, a parents' policy, a referral program , and many other opportunities and perks Необхідний досвід роботи в галузі Gambling 1 рік Вимоги до володіння мовами Англійська B2 – Вище середнього Опубліковано 30 вересня · Оновлено 5 листопада За 30 днів: 57 переглядів · 5 відгуків За весь час: 98 переглядів · 14 відгуків Подивитись статистику кандидатів що відгукнулись ",
     "region": "Україна",
     "first_seen": "2026-11-05T13:53:15.428763+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://djinni.co/jobs/856855-account-manager/": {
     "title": "Account Manager",
@@ -4363,7 +3991,7 @@
     "description": "Account Manager в ClickDealer – Djinni Помилка Відкрити в застосунку Djinni ClickDealer is hiring an Account Manager ClickDealer is one of the top-5 CPA networks worldwide! Since 2012, the company has been operating in performance marketing, partnering with over 10,000 publishers across more than 40 verticals. We're looking for an Account Manager to join our team! If you already have some experience in account management or affiliate marketing and want to take the next step in your career, this could be a great opportunity. You'll work closely with advertisers and internal teams, grow partnerships, and get hands-on experience in the international performance marketing industry. What you'll be doing: Manage relationships with existing and newly assigned advertisers, acting as their main point of contact and identifying opportunities to grow partnerships; Launch and manage advertiser campaigns across affiliate platforms, including offer setup, promotions, creatives, and tracking; Work closely with Sales and Affiliate Managers to promote offers, coordinate campaigns, and keep partners updated on new opportunities; Monitor campaign performance, analyze key metrics, and identify trends, issues, and opportunities for improvement; Coordinate with internal teams on operational and financial matters. What we expect: At least 1 year of relevant experience in account management, affiliate marketing, or a related field; Fluent written and spoken English; Strong analytical skills and confidence working with data and performance metrics; Good communication and relationship-building skills; A proactive approach, strong sense of ownership, and attention to detail. We offer: Competitive fixed salary + performance-driven bonuses; 20 paid vacation days + paid sick leave; 50% coverage for sports, therapy, courses, and language classes; Opportunities for professional growth in an international company. Необхідні навички Управлінський облік, Analytical skills, Комунікація, Affiliate Marketing Вимоги до володіння мовами Англійська B2 – Вище середнього Опубліковано 5 листопада 23 перегляди · 7 відгуків Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду Офіс, Віддалена робота, Гібридний формат роботи Весь світ Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Account Manager Зайнятість: Fulltime Домен: Advertising / Marketing Змішана (сервісно-продуктова) Офіс: Польща 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-05T13:53:15.428763+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://djinni.co/jobs/856951-programmatic-account-manager-adtech/": {
     "title": "Programmatic Account Manager Adtech",
@@ -4372,7 +4000,7 @@
     "description": "Programmatic Account Manager, AdTech в Spalah – Djinni Помилка Відкрити в застосунку Djinni About Spalah We are a Ukrainian venture builder that connects ambitious tech businesses with the international stage, fostering an ecosystem for rapid growth. We unite visionary founders and diverse talent to create companies that drive global progress. Shortly: we launch startups in the AdTech and B2C subscription app sectors and scale them globally. 💫 Our AdTech direction is definitely one of the largest in Eastern Europe and has already grown into an established holding. 💫 Our Mobile direction was launched less than a year ago and is already demonstrating consistent growth. Our portfolio includes over 15 projects across AdTech and Mobile apps. But while we’ve grown into a sizable company, we still preserve the energy and speed of a fast-paced, entrepreneurial environment. 👉 Here are a couple of our publications to help you better understand our approach and perspective. As we scale, we are looking for a Junior Programmatic Account Manager to join one of our Adtech products. What you will be working on: account optimization & revenue growth: Acting as the primary daily contact for supply and demand partners. Identifying growth opportunities, optimizing connection points, and maximizing revenue; inter-team & partner connection: Connecting dots across teams and managing daily communication, troubleshooting issues, and maintaining strong, trust-based partner relationships; data & technical analysis: Monitoring performance metrics on the platform, analyzing data/Excel, and implementing optimization settings; representation & travel: Willingness to travel for industry conferences/networking events to serve as the “face” of operations/company. Your background: understanding of a programmatic platforms ( DSP / SSP ) and OpenRTB, VAST, VPAID, and Prebid.js technologies; relevant background in programmatic, traffic monetization, affiliate marketing, or campaign management; excellent communication and relationship management skills to ensure client satisfaction and manage expectations effectively; strong problem-solving skills to address technical issues and optimize tradings; spoken English level Upper-intermediate+; analytical mindset: you are comfortable working with data and Excel, with a strong interest in understanding the technical aspects behind performance issues. What we offer you: flexibility and freedom: choose fully remote, hybrid, or office-based work yourself; strong team: work alongside some of the industries talent; unlimited growth: grow in multiple directions, get freedom to launch your own product; career development: take courses, attend top-notch conferences, explore digital library for nonstop growth; health support: get medical insurance, paid vacation and sick leaves, and access to a corporate psychologist; fun and culture: enjoy off site parties, team-buildings, sport events, and corporate gifts. Let’s bring things to the next level? Необхідні навички Управлінський облік, B2B sales, Programmatic advertising, Advertising, Analytical skills Demand-Side Platform (DSP) + ще 1 Необхідний досвід роботи в галузі Advertising / Marketing 6 місяців Вимоги до володіння мовами Англійська B2 – Вище середнього Опубліковано 5 листопада 24 перегляди · 3 відгуки Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        0.5 років досвіду Тільки віддалено Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Account Manager Зайнятість: Fulltime Домен: Advertising / Marketing Продуктова компанія 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-06T04:41:02.966813+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/0584af9e-9de5-4cb7-bdaa-4cebbd2446ef": {
     "title": "Account Manager and B2B Growth Consultant",
@@ -5240,7 +4868,7 @@
     "description": "Compensation: $700-1200 . Technical Support Engineer (FinTech / Trading Platform) в TraderEvolution – Djinni Помилка Відкрити в застосунку Djinni We build TraderEvolution, a trading platform used by brokers worldwide. You’ll work on a live product where your fixes directly affect real trading, and you’ll learn how it works from the inside, from the UI down to servers and databases. What you’ll do: Investigate client issues (bugs, configuration, network, business logic) received via tickets and email As you gain experience, join calls with clients to troubleshoot issues and discuss their needs Set up and configure the platform for new and existing clients via the BackOffice admin panel (trading instruments, accounts, permissions, fees, margin rules) Monitor client environments and react to alerts Write clear bug reports and pass client feature requests to the product team Suggest your own ideas for improving the product and infrastructure. We listen, and good ideas get implemented Must have: English B1+ (written communication with clients from day one, calls later) Confident Windows user, basic Linux (SSH) Basic SQL (SELECT, JOIN, filtering) Understanding of how web apps and APIs work (HTTP, REST) Nice to have: Knowledge of any programming or scripting language Hands-on experience with APIs (e.g. testing requests in Postman, reading API docs) Basic networking (DNS, ports, firewalls, ping/traceroute) Experience with monitoring tools (Grafana, Prometheus, Zabbix or similar) Interest in trading and financial markets (stocks, futures, options, forex) Schedule: Mostly day shifts, with occasional night shifts compensated with a bonus and extra days off. Growth path: You’ll start with simple client requests and gradually take on more complex cases. Within 6–12 months you’ll be investigating production incidents end to end: digging into logs, databases, APIs and server infrastructure, and working directly with developers on fixes. The long-term goal is to become a senior engineer and product expert whom the team relies on for the hardest technical cases. From there, DevOps or management roles are also open if you want them. Salary review every 6 months. Вимоги до володіння мовами Англійська B1 – Середній Опубліковано 15 листопада 61 перегляд · 14 відгуків Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду Тільки віддалено Україна Країни, де розглядаємо кандидатів Англійська B1 – Середній Customer/Technical Support Зайнятість: Fulltime Домен: Fintech Продуктова компанія 📊 $700-1200 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-16T04:17:35.083285+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.ashbyhq.com/Perplexity/e148b984-eafe-48fa-a679-78a55d371f37": {
     "title": "Enterprise Account Manager",
@@ -5310,7 +4938,7 @@
     "description": "Compensation: $1500-2700 . Technical Support Engineer в Lynx Capital Partners – Djinni Помилка Відкрити в застосунку Djinni We're seeking a Technical Support Engineer to join our team supporting professional trading companies. Responsibilities: Analyze and resolve complex B2B client queries via email Investigate issues and participate in root cause analysis Collaborate with DevOps, IT, and R&D teams to deliver solutions Document and structure client feedback for product improvement Required Skills: Fluent English (business communication level) Ukrainian language proficiency Strong analytical and problem-solving abilities Experience in technical support, preferably B2B Excellent written communication skills Strong computer literacy and ability to learn new systems Patience, responsibility, and stress tolerance Avaliability during late night hours-early morning hours Nice to Have: Knowledge of US Equity (stock) markets Experience with financial platforms Experience with AI/ML systems Python programming skills Необхідні навички Підтримка, Комунікація, Технічна підтримка Вимоги до володіння мовами Англійська C2 – Вільний Українська C2 – Вільний Опубліковано 18 листопада 44 перегляди · 4 відгуки Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        3 років досвіду Тільки віддалено Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська C2 – Вільний Українська C2 – Вільний Customer/Technical Support Зайнятість: Fulltime Домен: Fintech Продуктова компанія 📊 $1500-2700 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-19T05:30:26.052116+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-253036": {
     "title": "AI Operations Monitor – Digital Operations & Incident Response",
@@ -5331,7 +4959,7 @@
     "location": "Berlin",
     "posted_at": "2026-11-18T14:31:16+00:00",
     "first_seen": "2026-11-19T05:30:26.052116+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/400e7bdb-085f-4164-95b2-8b9e02bb2fb4": {
     "title": "Senior Key Account Manager - iGaming B2B",
@@ -5362,7 +4990,7 @@
     "description": "Key Account Manager в strim-duo – Djinni Помилка Відкрити в застосунку Djinni Strim Duo is a creative digital studio based in Limassol, Cyprus. We specialize in social game development, product engineering, UX/UI design, custom software solutions, mobile apps, and post-launch product support. Our mission is to build products that work seamlessly across devices, delivering engaging experiences for millions of users worldwide. The expertise we’re looking for 1+ year of work experience as B2B Account manager in IT or/and IGaming industry; Analytical mindset; Highly developed social and communication skills; Ability to cope with a high-pace, complex and changing environment; Strong drive for achieving and exceeding targets; Desire to learn and to research; To work as a team member; Experience with Jira/CRM/Google; Knowledge of English; Fluent English — spoken and written. Your position will include Act as the main point of contact and develop a trusted advisor relationship with existing customers; Ensure games launch, marketing and promotional activities across brands; Problem resolution of technical/management/financial/business issues on a regular basis; Attend and represent the company at events and exhibitions; Provide Account Team Lead with monthly / quarterly reports on the work results; Conducting a regular analysis of the iGaming market. What we offer Corporate psychologist; Gifts for significant occasions; Legal support; Flexible working hours; Direct access to C-level and opportunity to suggest new business ideas and drive changes. If you are ready to work in a dynamic team, passionate about the product, technology, and the world of entertainment, we’re waiting for your CV and portfolio to schedule an online/offline meeting and get to know each other better! Your CV will be carefully reviewed by our TA department, and if it meets the requirements of the position, we will contact you within 3 business days to discuss the possibility of scheduling an interview. Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 22 вересня · Оновлено 19 листопада За 30 днів: 5 переглядів · 1 відгук За весь час: 124 перегляди · 53 відгуки Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        3 років досвіду Тільки віддалено Весь світ Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Account Manager Зайнятість: Fulltime Домен: Gambling Продуктова компанія 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-19T15:05:00.850099+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.nl/jobs/companies/exotec/remote-senior-account-manager-warehouse-automation-benelux-netherlands-21998": {
     "title": "Senior Account Manager - Warehouse Automation - BENELUX",
@@ -5372,7 +5000,8 @@
     "location": "Netherlands",
     "posted_at": "2026-11-20T04:20:15+00:00",
     "first_seen": "2026-11-20T05:16:55.107988+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00",
+    "hidden": true
   },
   "https://jobs.lever.co/jobgether/30cba1ff-a193-4fb3-9912-d075b6c64238": {
     "title": "Developer Support Engineer",
@@ -5774,7 +5403,8 @@
     "location": "Remote job",
     "posted_at": "2026-11-22T09:51:50+00:00",
     "first_seen": "2026-11-22T13:55:36.014253+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00",
+    "hidden": true
   },
   "https://jobicy.com/jobs/163818-technical-account-manager-c-uas": {
     "title": "Technical Account Manager - C-UAS",
@@ -5784,7 +5414,8 @@
     "location": "Belgium",
     "posted_at": "2026-11-22T05:57:20+00:00",
     "first_seen": "2026-11-22T13:55:36.014253+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00",
+    "hidden": true
   },
   "https://jobicy.com/jobs/163817-technical-account-manager-15": {
     "title": "Technical Account Manager",
@@ -5794,7 +5425,8 @@
     "location": "Germany",
     "posted_at": "2026-11-22T05:57:18+00:00",
     "first_seen": "2026-11-22T13:55:36.014253+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00",
+    "hidden": true
   },
   "https://jobicy.com/jobs/163850-account-manager-france-benelux-m-f-x": {
     "title": "Account Manager, France & Benelux (M/F/X)",
@@ -5954,7 +5586,7 @@
     "description": "Team Leader – Technical Support L1/L2 в WOW 24-7 – Djinni Помилка Відкрити в застосунку Djinni WOW24-7, a global BPO for international tech brands, is hiring a Team Leader for a live technical support project with IoT hardware and cloud software products. You'll lead a team of 6 technical support agents (growing) who work by email (Zendesk) and phone. You'll focus on leading the team, not handling tickets, and you'll be the main contact for the client. You'll: Keep SLA, AHT, QA, CSAT and FRT on target Coach agents, run 1:1s and support new hires in training Lead client calls, monthly reports and performance presentations Handle escalations and improve processes and knowledge bases You have: 3+ years as a Team Leader or Supervisor in customer or technical support C1 English, confident presenting to clients Hands-on KPI management experience Experience leading a multi-product or multi-client team Zendesk (or similar), Jira, Google Sheets Nice to have: L1/L2 tech support background, networking basics, MS SQL, IoT/hardware, BPO experience. Only candidates based in Ukraine will be considered. Вимоги до володіння мовами Англійська C1 – Просунутий Опубліковано 27 листопада 23 перегляди · 2 відгуки Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        3 років досвіду Тільки віддалено Україна Країни, де розглядаємо кандидатів Англійська C1 – Просунутий Customer/Technical Support Зайнятість: Fulltime Домен: Hardware / IoT Сервісна компанія 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-11-27T06:12:30.227814+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/bf8d21d3-d2e6-4e5a-b030-ea2efb13972a": {
     "title": "Account Manager",
@@ -6116,7 +5748,7 @@
     "location": "Zürich",
     "posted_at": "2026-11-29T22:30:49+00:00",
     "first_seen": "2026-11-30T05:41:01.961073+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855": {
     "title": "Front End RTL Designer / SoC integration",
@@ -6126,7 +5758,7 @@
     "location": "Remote job",
     "posted_at": "2026-11-30T15:31:29+00:00",
     "first_seen": "2026-11-30T18:03:47.204668+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/spctr-gmbh/account-manager-performance-marketing-berlin-392929": {
     "title": "Account Manager Performance Marketing (m/w/d)",
@@ -6136,7 +5768,7 @@
     "location": "Berlin",
     "posted_at": "2026-11-30T08:30:48+00:00",
     "first_seen": "2026-11-30T18:03:47.204668+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobicy.com/jobs/164997-mid-market-account-manager-german-speaking": {
     "title": "Mid-Market Account Manager (German Speaking)",
@@ -6146,7 +5778,7 @@
     "location": "Poland",
     "posted_at": "2026-11-30T13:42:43+00:00",
     "first_seen": "2026-11-30T18:03:47.204668+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobicy.com/jobs/164991-account-manager-nordics-2": {
     "title": "Account Manager - Nordics",
@@ -6167,7 +5799,7 @@
     "location": "Taiwan",
     "posted_at": "2026-11-30T17:05:51+00:00",
     "first_seen": "2026-11-30T18:03:47.204668+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.lever.co/jobgether/99bacbd0-4f28-46e8-9494-2a9791d2d20e": {
     "title": "Channel Account Manager",
@@ -6611,7 +6243,7 @@
     "location": "Remote",
     "posted_at": "2026-12-05T03:43:08+00:00",
     "first_seen": "2026-12-05T05:38:53.647201+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-technical-integration-specialist-emea-460462": {
     "title": "Technical Integration Specialist (EMEA)",
@@ -6621,7 +6253,7 @@
     "location": "Remote",
     "posted_at": "2026-12-05T03:43:08+00:00",
     "first_seen": "2026-12-05T05:38:53.647201+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-343391": {
     "title": "Technical Support Engineer, L2",
@@ -6631,7 +6263,7 @@
     "location": "Poste à distance",
     "posted_at": "2026-12-05T00:31:37+00:00",
     "first_seen": "2026-12-05T05:38:53.647201+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-98021": {
     "title": "Strategic Account Manager Public Sector (m/w/d)",
@@ -6815,7 +6447,7 @@
     "description": "Compensation: $900–1000 . Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON) в QA Madness, віддалено | DOU × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію QA Madness Всі вакансії компанії QA Madness is a European IT service company with a strong focus on QA and cyber security. Company’s mission is to help businesses around the world release better digital products. Всі вакансії / Support / віддалено 11 листопада 2026 Technical Support & Integration Specialist (Magento, PunchOut, cXML & JSON) віддалено We’re open to candidates with an Integration QA background who have hands-on experience with Magento, APIs, and B2B integrations. This role combines integration testing, technical troubleshooting, and customer support — it is not a classic manual or automation QA position. Candidates with experience in Integration QA, Magento QA, or technical support for e-commerce platforms are welcome to apply. Work type: Remote Technical level: Middle Job category: Technical Support / Integrations English level: Advanced (C1) Responsibilities Troubleshoot PunchOut, order, and invoice integration issues by analyzing cXML/JSON messages, HTTP responses, and system logs. Support and test integrations between Magento-based supplier catalogs and customer eProcurement systems. Analyze API requests and responses to identify integration errors. Reproduce technical issues, identify root causes, and document findings for the development team. Manage customer support tickets from initial triage through resolution. Explain technical issues and solutions to customers in clear, professional English. Answer technical questions from prospects and support sales conversations and RFP responses. Maintain accurate customer records, support notes, and activity in CRM and ticketing systems. Coordinate with Engineering and other internal teams to resolve complex issues. Required Skills Hands-on experience with Magento / Adobe Commerce . Practical experience with JSON and cXML , including reading, writing, and debugging messages independently. Working knowledge of PunchOut and eProcurement workflows . Experience in technical support, QA, integration support, solutions engineering, implementation, or a similar technical role. Understanding of REST APIs, HTTP status codes, headers, and authentication. Experience using Postman or curl to test API requests. Ability to investigate issues using logs, reproduce bugs, and document findings for developers. Advanced written English (C1), with the ability to explain technical issues clearly to customers. Experience working with CRM and ticketing systems. Nice to Have Experience with SAP Ariba, Coupa, or Taulia. Experience with Shopify or BigCommerce. Familiarity with software licensing and customer agreements. Experience in a B2B SaaS, e-commerce, or marketplace environment. What We Offer: Competitive salary in USD or EUR and good compensation package; Corporate English courses; Personal time off (20 calendar days of paid vacation, 12 paid sick leaves); Health insurance; Remote work opportunity; Necessary equipment to perform work tasks; The ability to focus on your work: a lack of bureaucracy and micromanagement (no tracking tools). Interview Process Step 1: Screening interview with a Tech Recruiter Step 2: Interview with technical specialists Step 3: Client interview Please note, this job is a full-time position, and it is relevant only if you meet all requirements. Any candidate who fails to meet the requirements will not be considered for the job. Your application will be considered only once you have completed the questionnaire and uploaded your CV in English. (Click on the hyperlink or copy link into your Internet browser.) *By submitting to this position, you give consent to the processing of your uploaded data under the terms and conditions of QA Madness Privacy Policy (Processing of Candidates Personal Data). Facebook Twitter LinkedIn Відгукнутися",
     "region": "Україна",
     "first_seen": "2026-12-09T09:01:50.889257+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442": {
     "title": "AI Operations Monitor – Digital Operations & Incident Response",
@@ -6825,7 +6457,7 @@
     "location": "Zürich",
     "posted_at": "2026-12-08T11:01:02+00:00",
     "first_seen": "2026-12-09T09:01:50.889257+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://djinni.co/jobs/861985-integration-manager/": {
     "title": "Integration Manager",
@@ -7175,7 +6807,7 @@
     "description": "iOS App Publisher (Technical Support) в Leadsdoit – Djinni Помилка Відкрити в застосунку Djinni Привіт! 👋 Ми Leadsdoit , performance marketing компанія українського походження 🇺🇦 Зараз розширюємо нашу технічну команду та шукаємо спеціаліста з публікації iOS-застосунків , який має практичний досвід роботи з App Store Connect, модерацією Apple та реджектами . Нам потрібна людина, яка вже займалася паблішингом мобільних застосунків і розуміє весь процес: від підготовки застосунку до його публікації в App Store. Це не позиція iOS-розробника чи класичної підтримки користувачів. Основна задача — технічний супровід публікації застосунків, робота з модерацією та вирішення питань, які виникають у процесі. З нашого боку — власні застосунки, готова інфраструктура, команда та ресурси. З твого — досвід iOS-паблішингу, уважність до деталей і готовність самостійно вести процес публікації 🚀 🎯 Що буде у фокусі Підготовка та публікація iOS-застосунків через App Store Connect : метадані, графічні матеріали, білди та налаштування релізів. Супровід застосунків на всіх етапах модерації Apple App Review — від відправки до публікації в App Store. Робота з реджектами App Store: аналіз причин відхилення, пошук рішень, усунення зауважень та повторна відправка на модерацію. Комунікація з Apple App Review: підготовка відповідей англійською, пояснень та апеляцій. Контроль відповідності застосунків вимогам Apple: App Review Guidelines, App Privacy, Age Rating та іншим правилам платформи. Робота з оновленнями, повторними публікаціями та трансферами застосунків. Робота з технічними сервісами: AppsFlyer, Firebase, GitHub, Cloudflare, Octopus та іншими інструментами. Моніторинг статусів застосунків та актуалізація інформації у внутрішній системі. Пошук нових підходів для оптимізації та прискорення процесу публікації. ✅ Що для нас важливо Практичний досвід публікації iOS-застосунків через App Store Connect — ти вже самостійно готував і відправляв застосунки на модерацію. Досвід роботи з реджектами Apple App Review — розумієш, чому застосунки відхиляють і які дії потрібні для повторної подачі. Знання основних вимог Apple App Review Guidelines та процесу проходження модерації. Розуміння роботи з метаданими, білдами, налаштуваннями застосунків та їх релізами. Англійська від B1 (письмова) для комунікації з Apple. Уважність до деталей, самостійність та вміння працювати з кількома задачами одночасно. Готовність працювати в iGaming-ніші . Буде плюсом: Досвід паблішингу iGaming або mobile affiliate застосунків. Досвід роботи з кількома Apple Developer Accounts та різними GEO. Досвід роботи з антидетект-браузерами. Знання AppsFlyer, Firebase, GitHub, Cloudflare, Octopus, Binom. 📈 Що ми пропонуємо Власні застосунки та готову технічну інфраструктуру. Можливість працювати з різними GEO та цікавими технічними задачами. Підтримку досвідченої команди на етапі адаптації. Можливість самостійно вести iOS-напрям публікації застосунків . Простір для власних ідей, тестування гіпотез та оптимізації процесів. Професійний розвиток у сфері iOS-паблішингу. Перспективу росту до власника iOS-напряму . 🌍 Full Remote Можна працювати з будь-якої точки світу. Якщо ти вже самостійно публікував iOS-застосунки через App Store Connect, працював із модерацією Apple та вирішував реджекти — будемо раді познайомитися! 🔥 Вимоги до володіння мовами Опубліковано 23 листопада · Оновлено 15 грудня 330 переглядів · 71 відгук Активність рекрутера: Висока Відповідали 1 годину тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду Тільки віддалено Весь світ Країни, де розглядаємо кандидатів iOS Зайнятість: Fulltime Домен: Gambling Продуктова компанія Активність рекрутера: Висока Відповідали 1 годину тому 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
     "first_seen": "2026-12-15T17:57:15.491748+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://djinni.co/jobs/862655-vip-account-manager/": {
     "title": "Vip Account Manager",
@@ -7184,7 +6816,7 @@
     "description": "Compensation: $1500-2000 . VIP Account Manager в Add Talent Solutions – Djinni Помилка Відкрити в застосунку Djinni 🎉 We're Hiring: VIP Account & Retention Manager We're a fast-growing group of iGaming brands operating in Tier-1 markets. Our goal is to give our most valuable players a world-class experience and keep them with us for the long term. We're looking for a VIP Account & Retention Manager to own a personal portfolio of VIP players. You'll build real relationships with them, win back the ones who drift away, and grow the value of your portfolio while keeping play responsible. If you like working with numbers, enjoy talking to people, and want your results to be clearly visible, read on. 🌟 What You'll Do Own your VIP portfolio. Build one-to-one relationships with your players through calls (your main channel), email, SMS, Telegram and WhatsApp. Reactivate lapsed VIPs. Work the daily AWOL list using our structured touch plan and log every contact and its outcome. Create personalised offers. Assign free spins, deposit bonuses and cashback within bonus-rate limits, after checking profitability and bonus-abuse risk. Onboard and grow players. Welcome new VIPs and level-ups, and run VIP events and promotions. Resolve issues fast. Handle VIP requests and escalations together with Support, Payments (withdrawals, KYC) and Risk. Keep data clean. Keep tags, notes and manager assignments up to date in the CRM. Report and improve. Share weekly portfolio results and bring new ideas to improve retention and the VIP experience. 📈 What Success Looks Like First 3 months: You're fully onboarded and managing a portfolio of ~400–500 VIPs. You work the AWOL list every day, with 100% of touches logged on time. By 6 months: Your portfolio retention and AWOL reactivation rates are at or above the team average, and your bonus cost stays within limits. By 9–12 months: Your portfolio's deposits and GGR are growing month over month. You run your own VIP campaigns and events, and you can confidently cover any colleague's portfolio. ✅ What We're Looking For 1+ year as a VIP, Account or Retention Manager in iGaming (online casino or sportsbook). Fluent written and spoken English (C1+). You write personal messages, not templates. A solid understanding of casino economics: deposits, GGR/NGR, wagering, bonus cost and bonus abuse. Strong knowledge of responsible iGaming rules and a commitment to following them without exception. Comfort working in shifts and managing a large portfolio using CRM and back-office tools. The ability to explain the results of your previous VIP portfolios in numbers. ➕ Nice to Have Experience with Tier-1 markets (UK, EU, CA, AU) Experience with CRM, back-office, ticketing and chat tools (e.g. Freshsales, Intercom/Chatwoot, Slack) Basic Excel / Google Sheets skills and confidence reading dashboards A second language: French, German, Dutch or a Scandinavian language Experience with high rollers and poker players 🤝 How We Work Ownership: Your portfolio is yours and so are its results. Proactivity: You reach out to players before they leave. Accuracy: You're careful with data, logging, bonus limits and player IDs. Calm under pressure: You stay calm and professional with frustrated VIPs. Team spirit: You share insights and back up your colleagues. 🌍 Why Join Us Competitive pay: an attractive salary plus performance-based bonuses Fully remote: work from anywhere in an international, diverse team Growth: real opportunities to learn, develop and take on more responsibility Impact: a fast-moving company where your results are seen and valued 🚀 Ready to own your portfolio and make a real impact? Apply today! Необхідні навички VIP Management, VIP Support Необхідний досвід роботи в галузі Gambling 1 рік Вимоги до володіння мовами Англійська C1 – Просунутий Опубліковано 15 грудня 20 переглядів · 3 відгуки Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        2 років досвіду $1",
     "region": "Україна",
     "first_seen": "2026-12-15T17:57:15.491748+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.dou.ua/companies/evo/vacancies/382970/": {
     "title": "Technical Support Engineer (L3) | RozetkaPay",
@@ -7193,7 +6825,7 @@
     "description": "Compensation: $900–1000 . Technical Support Engineer (L3) | RozetkaPay в EVO, віддалено | DOU × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію EVO Всі вакансії компанії EVO — продуктова українська IT-компанія. Ми робимо маркетплейси для онлайн-шопінгу і замовлення послуг — Prom.ua, Satu.kz, Bigl.ua, Kabanchik.ua, Shafa.ua. Також розвиваємо фінтех проєкт RozetkaPay.com та логістику.\n\n\nЦентральний офіс знаходиться в Україні (м.Київ). 700+ співробітників, технічний департамент понад 300 осіб, розробників понад 200 осіб. Всі вакансії / Support / віддалено 15 грудня 2026 Technical Support Engineer (L3) | RozetkaPay віддалено Про роль та команду: Ми в пошуку Technical Support Engineer (L3) у команду, яка забезпечує технічну підтримку та стабільність роботи нашої продуктової екосистеми. Наразі команда складається з 2 фахівців та лідера команди і активно розширюється. Ми працюємо в середовищі, де цінуються самостійність, проактивність, відкритий обмін експертизою та бажання впливати на якість продукту. У цій ролі ти досліджуватимеш технічні інциденти, аналізуватимеш роботу систем у реальному часі, шукатимеш першопричини збоїв та можливості для покращення роботи сервісів. Тісно взаємодіятимеш із продуктовими командами, впливаючи на стабільність платіжних процесів та ефективність роботи наших продуктів. Що ти будеш робити: аналізувати інциденти в production-середовищі, досліджувати логи та метрики, будувати й перевіряти гіпотези для пошуку першопричин збоїв та локалізації їхніх наслідків; оцінювати масштаб технічних інцидентів та їхній вплив на роботу сервісів і бізнес-показники; працювати з моніторинговими алертами: досліджувати причини спрацювання, виявляти аномалії та своєчасно ескалювати інциденти; відстежувати рівень конверсії, аналізувати причини її змін та шукати можливості для покращення; виявляти нетипові помилки, відтворювати сценарії їх виникнення та ескалювати їх на відповідні команди для виправлення; безпосередньо взаємодіяти з продуктовими командами, формувати детальні bug-репорти та ініціювати задачі на покращення функціоналу. Технології та інструменти: OpenSearch; Grafana; SQL / Metabase; Google Cloud Logs Explorer; Postman / Swagger / OpenAPI; ClickUp. Ця роль підійде тобі, якщо ти: маєш досвід роботи на позиції Technical Support Engineer від 2 років; маєш досвід технічної підтримки в продуктових або SaaS-компаніях, які розвивають і підтримують власні продукти; маєш практичний досвід роботи з OpenSearch / Kibana : пошук, агрегація та аналіз даних; впевнено працюєш із базами даних та SQL (вибірки з фільтрацією, JOIN, агрегації, UPDATE); маєш досвід роботи з REST API (аналіз запитів і відповідей, статус-коди, Postman/curl) та розумієш принципи взаємодії між сервісами й зовнішніми системами; маєш досвід роботи з Grafana : аналізуєш дашборди та метрики, виявляєш аномалії; вмієш опрацьовувати сирі та агреговані логи, відтворювати сценарії технічних інцидентів і знаходити першопричини їх виникнення; розумієш основні бізнес- і технічні метрики (обсяг транзакцій, конверсія, середні та сумарні значення) та вмієш їх інтерпретувати; маєш досвід моніторингу стану систем у реальному часі та оперативного реагування на аномалії, деградацію сервісів і зміни метрик; маєш аналітичний та проактивний підхід до роботи: прагнеш не просто зафіксувати проблему, а глибоко розібратися в її причинах та знайти рішення; вмієш працювати автономно, ініціювати взаємодію із суміжними командами та аргументувати свої висновки на основі даних; відкритий(-а) до зворотного зв’язку, гнучкий(-а) до змін у процесах, готовий(-а) самостійно навчатися та ділитися експертизою з колегами. Буде перевагою: досвід роботи у фінтех-сфері, з платіжними сервісами або транзакційними системами. Ми пропонуємо: можливість працювати над масштабним фінтех-продуктом у складі продуктової екосистеми EVO-Rozetka; професійний розвиток, цікаві технічні виклики та обмін досвідом із продуктовими й інженерними командами; можливість безпосе",
     "region": "Україна",
     "first_seen": "2026-12-15T17:57:15.491748+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobs.dou.ua/companies/soul-defence/vacancies/382860/": {
     "title": "Technical Support Engineer (L1)",
@@ -7202,7 +6834,7 @@
     "description": "Compensation: $900–1000 . Technical Support Engineer (L1) в Soul Defence, віддалено | DOU × Вхід і реєстрація Вакансії Перша робота Тренди Компанії Рейтинг Топ-50 Відгуки Додати компанію Soul Defence Всі вакансії компанії ✨ Soul Defence — технологічна інноваційна компанія, що працює над розробкою та виробництвом високотехнологічних інженерних рішень для оборонної галузі.\n\n\nЗ міркувань безпеки та відповідно до політики конфіденційності ми не ведемо активної публічної комунікації щодо наших проєктів, продуктів і клієнтів. Всі вакансії / Support / віддалено 14 грудня 2026 deftech бронювання Technical Support Engineer (L1) віддалено Ми — українська DefTech-компанія, яка розробляє та виробляє інноваційні технологічні рішення для сектору оборони, забезпечуючи повний цикл створення продуктів — від R&D до серійного виробництва. У зв’язку з масштабуванням продуктової лінійки та розвитком напряму технічної підтримки шукаємо Technical Support Engineer (L1) , який долучиться до формування першої лінії підтримки наших продуктів. Ця роль передбачає роботу зі складними апаратно-програмними комплексами, первинну технічну діагностику, вирішення звернень користувачів та тісну взаємодію з інженерними командами. Шукаємо спеціаліста з технічним мисленням, розумінням фізичних принципів роботи обладнання, здатністю самостійно аналізувати проблеми та бажанням поглиблювати свою інженерну експертизу. Ключові обов’язки: Приймати та опрацьовувати звернення кінцевих користувачів відповідно до встановлених SLA. Проводити первинну діагностику апаратно-програмних комплексів. Локалізувати причини несправностей на рівні апаратного забезпечення, програмного забезпечення або умов експлуатації. Самостійно вирішувати технічні звернення в межах компетенції першої лінії підтримки. Аналізувати логи, технічну документацію та інформацію, отриману від користувачів. Формувати структуровані ескалації на L2/L3, сервісні та профільні інженерні команди. Брати участь в опрацюванні критичних інцидентів (S1/S2) відповідно до встановлених процедур. Супроводжувати звернення до моменту їх закриття та інформувати користувачів про статус вирішення. Працювати із Jira Service Management, забезпечувати актуальність інформації щодо звернень. Розвивати внутрішню базу знань, документувати типові проблеми та способи їх вирішення. Забезпечувати якісну передачу інформації між змінами. Вимоги до кандидата: Від 3 років комерційного досвіду роботи в технічній підтримці, телекомунікаціях, електроніці або інших суміжних інженерних напрямах. Розуміння принципів роботи апаратно-програмних комплексів та взаємодії їхніх компонентів. Базові знання електроніки, радіотехніки та/або електромеханіки. Навички системного аналізу та структурованої діагностики технічних несправностей. Розуміння принципів роботи прошивок, версій ПЗ, оновлень та сумісності компонентів. Базові знання мережевих технологій та навички роботи з логами. Вміння працювати з технічною документацією, збирати та систематизувати інформацію. Аналітичне мислення, уважність до деталей та самостійність в ухваленні рішень. Вміння чітко комунікувати з користувачами та інженерними командами, зокрема в критичних ситуаціях. Готовність до позмінного графіка роботи у форматі підтримки 24/7, включно з нічними змінами. Вільне володіння українською мовою. Англійська мова на рівні B2 або вище. Буде перевагою: Вища технічна освіта (радіотехніка, радіоелектроніка, радіолокація, радіонавігація, акустика, телекомунікації або суміжні спеціальності). Досвід роботи з радіоелектронним, супутниковим, телекомунікаційним або мережевим обладнанням. Досвід роботи з IoT-пристроями, робототехнікою або електромеханічними системами. Досвід роботи в технічній підтримці L1/L2. Досвід роботи з Jira Service Management або іншими тікет-системами. Розуміння принципів Incident Management, SLA та процесів ескалації. Досвід роботи у сфері DefTech/MilTech. Що ми пропонуємо: Роботу над технологічними продуктами, які мають реальний вплив на обороноздатність України. Віддалений форма",
     "region": "Україна",
     "first_seen": "2026-12-15T17:57:15.491748+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-484437": {
     "title": "Strategic Account Manager Public Sector (m/w/d)",
@@ -7223,7 +6855,7 @@
     "location": "Remote",
     "posted_at": "2026-12-15T15:40:23+00:00",
     "first_seen": "2026-12-15T17:57:15.491748+00:00",
-    "link_checked_at": "2026-12-20T03:10:25.698020+00:00"
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556": {
     "title": "Customs AI Integration & Automation Engineer (France)",
@@ -7759,7 +7391,8 @@
     "source": "Djinni",
     "description": "Compensation: $1500-2500. Account Manager (Payments / Stripe / EMI / Banking) в LegendBro.top – Djinni Помилка Відкрити в застосунку Djinni Account Manager (Payments / Stripe / EMI / Banking) Компанія: high-risk платіжний провайдер Локація: Варшава Формат: Віддалено Зарплата: $1500-2500( в залежності від досвіду) Графік: Повна зайнятість Основна мета позиції Ми шукаємо досвідченого Account Manager із практичним досвідом роботи зі Stripe, EMI-провайдерами та банківськими установами. Наша мета — посилити експертизу команди, залучити спеціаліста, який зможе самостійно працювати зі складними операційними та фінансовими питаннями, вирішувати нестандартні кейси та передавати свій досвід іншим членам команди. Обов'язки: • Ведення та супровід платіжних акаунтів і партнерських відносин • Взаємодія зі Stripe, EMI-провайдерами, банками та іншими платіжними партнерами • Вирішення складних операційних питань і нестандартних кейсів • Комунікація з провайдерами щодо платежів, лімітів, блокувань, перевірок і комплаєнсу • Контроль стабільності роботи платіжних рішень та своєчасне виявлення ризиків • Аналіз проблемних ситуацій, пошук причин та впровадження рішень • Взаємодія з внутрішніми командами для вирішення складних завдань • Передача експертизи та практичних знань команді, допомога в розвитку компетенцій колег • Участь в оптимізації внутрішніх процесів і покращенні взаємодії з платіжними партнерами Вимоги: • Обов'язковий практичний досвід роботи зі Stripe, EMI-провайдерами та банківськими установами • Розуміння специфіки платіжної індустрії, банківських процесів і платіжної інфраструктури • Досвід вирішення складних кейсів, пов'язаних із платіжними акаунтами та провайдерами • Уміння самостійно знаходити рішення в нестандартних ситуаціях • Сильні комунікативні та переговорні навички • Системність, відповідальність і високий рівень самостійності • Уміння працювати з кількома завданнями та пріоритетами одночасно • Англійська мова — від B2, перевага кандидатам із рівнем C1 (для щоденної комунікації з міжнародними партнерами) Кого ми шукаємо? Нам потрібен не junior-спеціаліст, якого необхідно навчати базових процесів, а досвідчений професіонал із реальною експертизою у платіжній сфері. Важливо, щоб кандидат міг не лише самостійно вести свої напрямки, а й виступати внутрішнім експертом для команди: допомагати розбиратися зі складними ситуаціями, ділитися досвідом, брати на себе найскладніші завдання та підвищувати загальний рівень компетенцій команди. Необхідні навички Analytical skills, Управлінський облік, Stripe Вимоги до володіння мовами Англійська B2 – Вище середнього Українська Носій мови Опубліковано 30 листопада · Оновлено 22 грудня 271 перегляд · 49 відгуків Активність рекрутера: Низька Відповідали 5 днів тому Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        1 року досвіду $1500-2500 Тільки віддалено Весь світ Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Українська Носій мови Account Manager Зайнятість: Fulltime Домен: Gambling Агенція Активність рекрутера: Низька Відповідали 5 днів тому 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
     "region": "Україна",
-    "first_seen": "2026-12-22T13:21:20.174285+00:00"
+    "first_seen": "2026-12-22T13:21:20.174285+00:00",
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobicy.com/jobs/170432-technical-account-manager-i": {
     "title": "Technical Account Manager I",
@@ -7768,7 +7401,8 @@
     "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber…",
     "location": "Ireland",
     "posted_at": "2026-12-22T08:08:12+00:00",
-    "first_seen": "2026-12-22T13:21:20.174285+00:00"
+    "first_seen": "2026-12-22T13:21:20.174285+00:00",
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
   },
   "https://jobicy.com/jobs/170400-principal-threat-intel-incident-commander": {
     "title": "Principal Threat Intel Incident Commander",
@@ -7777,6 +7411,60 @@
     "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber…",
     "location": "Ireland",
     "posted_at": "2026-12-22T08:04:29+00:00",
-    "first_seen": "2026-12-22T13:21:20.174285+00:00"
+    "first_seen": "2026-12-22T13:21:20.174285+00:00",
+    "link_checked_at": "2026-12-23T04:22:44.367642+00:00"
+  },
+  "https://djinni.co/jobs/863479-technical-support-engineer/": {
+    "title": "Technical Support Engineer",
+    "url": "https://djinni.co/jobs/863479-technical-support-engineer/",
+    "source": "Djinni",
+    "description": "Technical Support Engineer в Sigma Software – Djinni Помилка Відкрити в застосунку Djinni We at Sigma Software are looking for a Technical Support Specialist to join our international team supporting innovative automotive connectivity services for future vehicles. In this role, you will collaborate with engineering and development center, helping ensure operational stability, infrastructure monitoring, and high-quality support for business-critical systems. The position is fully remote within Europe and includes occasional weekend on-call rotations. Customer You will have the opportunity to work with world-renowned corporations across various domains, such as AdTech, automotive, IoT, and intellectual property services. Requirements At least 3 years of experience in a technical support or production support role Strong understanding of Microsoft 365 services, including Exchange Online, SharePoint Online, and OneDrive Experience with administration, configuration, and troubleshooting of Microsoft 365 services Experience working with Jira Understanding of web architecture and protocols, including CDN, HTML, DOM, HTTP/HTTPS, and IPv4/IPv6 Experience with at least one programming or scripting language: SQL, JavaScript, Python, or Java Hands-on experience troubleshooting technical issues using logs and diagnostic tools Basic understanding of network configurations Upper-Intermediate or higher English level Upper-Intermediate or higher German level Strong communication and problem-solving skills Will be a plus Experience supporting automotive or IoT-related platforms Familiarity with cloud environments and monitoring systems Understanding of integration support processes Experience with incident management methodologies Knowledge of ITIL practices Personal Profile Open-minded and adaptable Organized and structured Attentive to details Proactive and customer-oriented Able to work independently in a distributed international team Responsibilities Provide second-line technical support for infrastructure and connectivity-related services Handle incidents, troubleshoot issues, and perform escalation management according to SLA requirements Monitor infrastructure health and integrations with external and internal systems Investigate technical issues using logs, monitoring tools, and diagnostic techniques Support Microsoft 365 services, including administration and troubleshooting activities Collaborate with engineering and support teams to ensure stable service operations Maintain accurate incident documentation and reporting Participate in out-of-office and weekend support rotations when required Contribute to process improvements and operational efficiency initiatives Build and maintain positive relationships with Customers and internal stakeholders Необхідний досвід з навичками Технічна підтримка 3 роки Microsoft 365 2 роки Вимоги до володіння мовами Англійська B2 – Вище середнього Німецька C1 – Просунутий Опубліковано 22 грудня 79 переглядів · 6 відгуків Активність рекрутера: Дуже висока Відповідали вчора Подивитись статистику кандидатів що відгукнулись на цю вакансію 👀 Огляд кандидатів Для відгуку на цю та інші вакансії на Djinni увійдіть або зареєструйтеся . Виключно\n      \n      \n        від\n        3 років досвіду Тільки віддалено Країни Європи та Україна Країни, де розглядаємо кандидатів Англійська B2 – Вище середнього Німецька C1 – Просунутий Customer/Technical Support Технічна підтримка 3 роки Microsoft 365 2 роки Зайнятість: Fulltime Домен: Hardware / IoT Сервісна компанія Активність рекрутера: Дуже висока Відповідали вчора 📊 Середня зарплатна вилка схожих вакансій у аналітиці → Завантаження... We use cookies to improve your experience. Learn more Okay",
+    "region": "Україна",
+    "first_seen": "2026-12-23T04:25:10.122355+00:00"
+  },
+  "https://www.arbeitnow.com/jobs/companies/m-files/remote-sap-integration-consultant-m-files-sap-connector-emea-fin-swe-nor-ger-uk-germany-401632": {
+    "title": "SAP Integration Consultant - M-Files SAP Connector | EMEA (FIN/SWE/NOR/GER/UK)",
+    "url": "https://www.arbeitnow.com/jobs/companies/m-files/remote-sap-integration-consultant-m-files-sap-connector-emea-fin-swe-nor-ger-uk-germany-401632",
+    "source": "Arbeitnow",
+    "description": "Who We Are M-Files is redefining how work gets done. Our context-first document management system offers purpose-built business use cases—spanning universal and industry-specific workflows—to enable secure collaboration, automate processes, and ensure governance. Unlike traditional systems, M-Files organizes content around the context of your business, connecting documents to related people, projects, and transactions. With our unique metadata-driven architecture, organizations can model content in line with their business processes, unify information across silos, and apply AI at scale. The result is greater productivity, reduced risk, and smarter, faster decisions for over 6,000 customers in 100+ countries. To learn more about us we encourage you to visit http://www.m-files.com/ About the role M-Files has its own SAP connector. It links SAP business processes with the documents and information that customers manage in M-Files. We are looking for an experienced SAP consultant who will take the connector to customers and enables our customer's business process connection to M-Files ecosystem. If you have background in SAP analytics, data or configuration capabilities, you'll likely find these requirements complimentary to your existing know-how. This is a hands-on M-Files consulting role. You will meet the customer's SAP team members, IT and business users. You ask the technical questions that define the solution. Then you will configure the M-Files SAP Connector in the custo",
+    "location": "Germany",
+    "posted_at": "2026-12-22T21:20:15+00:00",
+    "first_seen": "2026-12-23T04:25:10.122355+00:00"
+  },
+  "https://jobs.lever.co/jobgether/c713f727-019a-4733-b607-81a819138fc2": {
+    "title": "IBM webMethods Integration Developer",
+    "url": "https://jobs.lever.co/jobgether/c713f727-019a-4733-b607-81a819138fc2",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an IBM webMethods Integration Developer based in San Francisco Bay Area, CA.\nThe IBM webMethods Integration Developer will contribute to a major enterprise modernization initiative focused on transforming complex legacy tax processing systems. This role involves designing, developing, and maintaining integration solutions that enable secure and reliable communication across applications, cloud services, and enterprise platforms. You will work with architects, business analysts, and technical teams to build scalable interfaces and streamline critical data exchanges. The position combines hands-on development with troubleshooting, performance optimization, and deployment support across multiple environments. You will also help strengthen integration security, improve development practices, and support automation through DevOps and CI/CD initiatives. This is an opportunity to contribute to a high-impact public-sector technology program while working with enterprise integration technologies.",
+    "location": "San Francisco Bay Area / San Francisco Bay Area",
+    "posted_at": "2026-12-22T16:20:55.306000+00:00",
+    "first_seen": "2026-12-23T04:25:10.122355+00:00"
+  },
+  "https://jobs.lever.co/jobgether/f44a4043-ec2a-4d68-8431-b4926f5f8b63": {
+    "title": "IBM webMethods Integration Developer",
+    "url": "https://jobs.lever.co/jobgether/f44a4043-ec2a-4d68-8431-b4926f5f8b63",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an IBM webMethods Integration Developer based in Chicago, IL.\nThe IBM webMethods Integration Developer will contribute to a major enterprise modernization initiative focused on transforming complex legacy tax processing systems. This role involves designing, developing, and maintaining integration solutions that enable secure and reliable communication across applications, cloud services, and enterprise platforms. You will work with architects, business analysts, and technical teams to build scalable interfaces and streamline critical data exchanges. The position combines hands-on development with troubleshooting, performance optimization, and deployment support across multiple environments. You will also help strengthen integration security, improve development practices, and support automation through DevOps and CI/CD initiatives. This is an opportunity to contribute to a high-impact public-sector technology program while working with enterprise integration technologies.",
+    "location": "Chicago / Chicago",
+    "posted_at": "2026-12-22T16:21:49.239000+00:00",
+    "first_seen": "2026-12-23T04:25:10.122355+00:00"
+  },
+  "https://jobs.lever.co/jobgether/2b9ee438-08cb-472a-8ee8-1d0e54ef7418": {
+    "title": "Wholesale VoIP Operations and Support Engineer",
+    "url": "https://jobs.lever.co/jobgether/2b9ee438-08cb-472a-8ee8-1d0e54ef7418",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Wholesale VoIP Operations and Support Engineer based in Chicago, IL.\nWe are seeking an experienced, customer-focused technical professional to oversee support operations for a wholesale voice platform serving business customers, resellers, and service providers. This role combines advanced troubleshooting, operational leadership, and cross-functional product collaboration. You will take ownership of complex technical escalations, guide customers through service configuration and activation, and help maintain reliable voice communications. You will also mentor support team members, improve operational processes, and translate customer feedback into meaningful platform enhancements. Working closely with Product, Engineering, Sales, and carrier partners, you will contribute to service quality and continuous platform development. Structured onboarding will help you build deeper expertise in wholesale voice technologies and carrier operations.",
+    "location": "Chicago / Chicago",
+    "posted_at": "2026-12-22T17:43:20.163000+00:00",
+    "first_seen": "2026-12-23T04:25:10.122355+00:00"
+  },
+  "https://jobs.lever.co/jobgether/f623b897-742f-4791-91c4-8ce3b5d0a188": {
+    "title": "Wholesale VoIP Operations and Support Engineer",
+    "url": "https://jobs.lever.co/jobgether/f623b897-742f-4791-91c4-8ce3b5d0a188",
+    "source": "Lever",
+    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Wholesale VoIP Operations and Support Engineer based in San Francisco Bay Area, CA.\nWe are seeking an experienced, customer-focused technical professional to oversee support operations for a wholesale voice platform serving business customers, resellers, and service providers. This role combines advanced troubleshooting, operational leadership, and cross-functional product collaboration. You will take ownership of complex technical escalations, guide customers through service configuration and activation, and help maintain reliable voice communications. You will also mentor support team members, improve operational processes, and translate customer feedback into meaningful platform enhancements. Working closely with Product, Engineering, Sales, and carrier partners, you will contribute to service quality and continuous platform development. Structured onboarding will help you build deeper expertise in wholesale voice technologies and carrier operations.",
+    "location": "San Francisco Bay Area / San Francisco Bay Area",
+    "posted_at": "2026-12-22T17:42:57.095000+00:00",
+    "first_seen": "2026-12-23T04:25:10.122355+00:00"
   }
 }
