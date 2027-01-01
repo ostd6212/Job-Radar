@@ -1,7 +1,4 @@
 {
-  "stage": "idle",
-  "updated_at": "2027-01-01T04:57:59.602876+00:00",
-  "found": 2,
-  "scored": 2,
-  "deferred": 0
+  "stage": "fetching",
+  "updated_at": "2027-01-01T14:19:44.016956+00:00"
 }
